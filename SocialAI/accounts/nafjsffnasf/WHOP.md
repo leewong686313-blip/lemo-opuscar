@@ -15,3 +15,8 @@ Ce ne sont pas les guides qui bloquent : personne n'arrive encore sur la boutiqu
 3. Renommer le pack « Les 4 guides » (le nom induit en erreur), ou créer un pack des 14 guides.
 4. Créer un guide gratuit (une checklist Noël) pour obtenir les premiers membres et les premiers avis.
 5. Supprimer ou laisser cachés les 10 packs en double : trop de choix tue la vente.
+
+## Fait le 02/12/2026
+- Pack visible renommé : « Pack Essentiels FutÉco – Factures, Courses, Repas, Voyage » (accroche : 4 guides essentiels, 19,90 € au lieu de 29,60 €).
+- Nouveau guide créé **en caché** : « Logement moins cher : loyer, charges, assurance, déménagement – Guide 2026 », 7,90 €, 8 modules, 24 leçons (contenu : `formations/logement.py`, ids : `formations/whop_ids.json`). À valider par le propriétaire avant de le rendre visible. Image de couverture à ajouter.
+- Choix du sujet : premier poste de dépense des familles, absent de la boutique. Le module 1 commence par un quiz, le format qui a fait le plus de vues sur TikTok.
