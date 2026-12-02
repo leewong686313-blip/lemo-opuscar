@@ -12,3 +12,4 @@
 10. Mode économie : lire seulement le package, la STRATEGIE du compte et ce fichier. Ne pas relire les audits.
 11. **Consigne du propriétaire (02/12/2026) : aucune femme représentée dans les prochaines vidéos.** Les personnages féminins existants (Léa chez Futéco, Ava dans THE HOUR, Mila, Lina…) sont à remplacer avant toute production.
 12. **Consigne du propriétaire : tout en 3D**, en gardant le style de motion design de la vidéo la plus performante de chaque compte.
+13. **Consigne du propriétaire : durée minimale 62 s par vidéo TikTok** (programme de rémunération des créateurs : vidéos de plus d'une minute). Viser 62 à 75 s.
