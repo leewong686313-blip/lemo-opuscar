@@ -1,4 +1,4 @@
-<title>CUBE 60</title>
+<title>Kubi Palace</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;900&family=Jost:wght@400;500;700&display=swap">
 <style>
@@ -81,6 +81,7 @@ button:disabled{cursor:default}
 .title{font-family:var(--display);font-weight:900;font-size:clamp(40px,13.5vw,60px);line-height:1;letter-spacing:.06em;
   background:linear-gradient(100deg,var(--ivoire) 20%,var(--or) 40%,#FFF3D1 50%,var(--or) 60%,var(--ivoire) 80%);background-size:250% 100%;
   -webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.title small{display:block;font-size:.4em;letter-spacing:.56em;padding-left:.56em;margin-top:.2em}
 .zone{flex:1;min-height:100px}
 .sub{font-size:15.5px;line-height:1.45;color:var(--gris);text-wrap:balance;text-shadow:0 1px 10px var(--noir),0 0 2px var(--noir)}.sub b{color:var(--ivoire);font-weight:700}
 .big{font-family:var(--display);font-weight:900;font-size:clamp(22px,7vw,32px);line-height:1.15;letter-spacing:.04em;text-wrap:balance}
@@ -143,7 +144,7 @@ button:disabled{cursor:default}
 
   <section class="screen" id="home">
     <div class="chips"><span class="chip"><i class="coin"></i><span id="hCoins">0</span></span><span class="chip star" id="hStars">★ 0/180</span><span class="chip" id="hRank">Visiteur</span></div>
-    <h1 class="title">CUBE 60</h1>
+    <h1 class="title">KUBI<small>PALACE</small></h1>
     <div class="rule"></div>
     <p class="sub">Le palais a <b>60 salles</b> verrouillées.<br>Guide <b>Kubi</b>, pousse les cubes d'or, ouvre les portes.</p>
     <div class="zone" id="zHome"></div>
@@ -245,17 +246,42 @@ const totalStars=()=>{let t=0;for(let i=0;i<NL;i++)t+=S.stars[i]||0;return t};
 const firstOpen=()=>{for(let i=0;i<NL;i++)if(!S.stars[i])return i;return -1};
 const rank=()=>{const t=totalStars();return t>=160?'Grand Maître':t>=110?'Maître':t>=60?'Architecte':t>=20?'Apprenti':'Visiteur'};
 
-/* ---------- son, ambiance, vibration ---------- */
-let ac,muted=false,padGain=null;
-const actx=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)()}catch(e){}return ac};
-function beep(f,d,type,v,when){if(muted||!actx())return;try{const t=ac.currentTime+(when||0),o=ac.createOscillator(),g=ac.createGain();
-  o.type=type||'sine';o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(v||.07,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d)}catch(e){}}
-function ambience(){if(padGain||!actx())return;try{padGain=ac.createGain();padGain.gain.value=muted?0:.022;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=520;lp.connect(padGain);padGain.connect(ac.destination);
-  [[110,'sine',0],[164.8,'sine',4],[220,'triangle',-5],[277.2,'sine',3]].forEach(([f,t,dt])=>{const o=ac.createOscillator();o.type=t;o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start()});
+/* ---------- son : tout est synthétisé, avec l'écho d'une grande salle ---------- */
+let ac,muted=false,padGain=null,aOff=0,master,wet,nbuf,foot=0;
+function wire(){master=ac.createGain();master.gain.value=.9;master.connect(ac.destination);
+  wet=ac.createGain();wet.gain.value=.3;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=2600;wet.connect(lp);
+  [[.113,.36],[.187,.28]].forEach(([d,f])=>{const dl=ac.createDelay(1),fb=ac.createGain();dl.delayTime.value=d;fb.gain.value=f;lp.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(master)});
+  const n=ac.sampleRate,bf=ac.createBuffer(1,n,n),ch=bf.getChannelData(0);for(let i=0;i<n;i++)ch[i]=Math.random()*2-1;nbuf=bf}
+const actx=()=>{try{if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();wire()}if(ac.state==='suspended'&&ac.resume)ac.resume()}catch(e){}return ac};
+const env=(g,t,d,v,a)=>{g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+d)};
+const send=(g,dry)=>{g.connect(master);if(!dry)g.connect(wet)};
+// Une note : fréquence, durée, {type, v volume, w retard, to glissé, a attaque, dry sans écho}
+function tone(f,d,o){o=o||{};if(muted||!actx())return;try{const t=ac.currentTime+aOff+(o.w||0),os=ac.createOscillator(),g=ac.createGain();os.type=o.type||'sine';os.frequency.setValueAtTime(f,t);
+  if(o.to)os.frequency.exponentialRampToValueAtTime(o.to,t+d);env(g,t,d,o.v||.07,o.a||.005);os.connect(g);send(g,o.dry);os.start(t);os.stop(t+d+.03)}catch(e){}}
+// Un souffle filtré : durée, {f fréquence, to glissé, q, v, w, a, type de filtre}
+function noise(d,o){o=o||{};if(muted||!actx())return;try{const t=ac.currentTime+aOff+(o.w||0),sr=ac.createBufferSource(),fl=ac.createBiquadFilter(),g=ac.createGain();sr.buffer=nbuf;sr.loop=true;
+  fl.type=o.type||'bandpass';fl.Q.value=o.q||1;fl.frequency.setValueAtTime(o.f||1000,t);if(o.to)fl.frequency.exponentialRampToValueAtTime(o.to,t+d);env(g,t,d,o.v||.08,o.a||.004);
+  sr.connect(fl);fl.connect(g);send(g,o.dry);sr.start(t,Math.random()*.5);sr.stop(t+d+.03)}catch(e){}}
+const bell=(f,d,v,w)=>{tone(f,d,{v,w});tone(f*2.76,d*.55,{v:v*.3,w});tone(f*5.4,d*.3,{v:v*.12,w})};
+function ambience(){if(padGain||!actx())return;try{padGain=ac.createGain();padGain.gain.value=muted?0:.03;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=520;lp.connect(padGain);padGain.connect(master);
+  [[110,'sine',0],[164.8,'sine',4],[220,'triangle',-5],[277.2,'sine',3],[55,'sine',0]].forEach(([f,t,dt])=>{const o=ac.createOscillator();o.type=t;o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start()});
   const lfo=ac.createOscillator(),lg=ac.createGain();lfo.frequency.value=.07;lg.gain.value=180;lfo.connect(lg);lg.connect(lp.frequency);lfo.start()}catch(e){}}
-const sfx={tap:()=>beep(520,.07,'triangle',.05),step:()=>beep(300+Math.random()*60,.05,'triangle',.03),turn:()=>beep(420,.04,'triangle',.025),push:()=>beep(150,.12,'sawtooth',.035),bump:()=>beep(110,.08,'square',.03),
-  plate:()=>{beep(784,.12,'sine',.06);beep(1175,.2,'sine',.06,.08)},sink:()=>{beep(220,.25,'sine',.06);beep(110,.3,'sine',.06,.1)},open:()=>[523,659,784].forEach((f,i)=>beep(f,.2,'triangle',.05,i*.07)),
-  win:()=>[0,4,7,12,16].forEach((s,i)=>beep(523*Math.pow(2,s/12),.25,'sine',.06,i*.08)),coin:()=>{beep(1318,.08,'square',.03);beep(1760,.14,'square',.03,.07)},star:i=>beep(880+i*220,.18,'triangle',.06,.5+i*.18)};
+const sfx={
+  tap:()=>{tone(950,.05,{type:'triangle',v:.035,dry:1});noise(.03,{f:3200,v:.03,dry:1})},
+  step:()=>{foot^=1;noise(.07,{f:foot?1750:1450,q:2.5,v:.085});tone(foot?185:160,.08,{v:.06,to:85});tone(700,.05,{type:'square',v:.006,to:1000,w:.02})},   // talon sur le marbre + petit servo
+  turn:()=>{noise(.13,{f:500,to:1900,q:3,v:.03});tone(280,.11,{type:'sawtooth',v:.012,to:520})},
+  push:()=>{noise(.24,{f:300,to:170,q:.9,v:.14});tone(72,.22,{type:'sawtooth',v:.035,to:54});noise(.05,{f:900,q:2,v:.07,w:.16});tone(105,.1,{v:.08,to:58,w:.16})},  // raclement lourd puis arrêt net
+  bump:()=>{tone(125,.14,{v:.12,to:48});noise(.06,{f:420,q:1.5,v:.08})},
+  plate:()=>{noise(.03,{f:2500,v:.05});bell(784,.7,.06);bell(1175,.9,.05,.09)},
+  sink:()=>{tone(420,.26,{v:.05,to:95});tone(72,.4,{v:.16,to:36,w:.2});noise(.3,{f:210,q:.8,v:.13,w:.2});noise(.5,{f:1400,to:500,q:2,v:.025,w:.24})},   // chute, choc sourd, poussière
+  open:()=>{noise(.7,{f:300,to:2600,q:4,v:.04,a:.2});[523,659,784,1047].forEach((f,i)=>bell(f,.8,.045,.05+i*.08))},
+  win:()=>{tone(130.8,1.6,{type:'triangle',v:.06,a:.05});tone(196,1.6,{type:'triangle',v:.04,a:.05});[0,4,7,12,16,19,24].forEach((n,i)=>bell(523.25*Math.pow(2,n/12),.9,.055,i*.085))},
+  coin:()=>{bell(1568,.25,.035);bell(2093,.4,.035,.07)},
+  star:i=>bell(880*[1,1.25,1.5][i],.6,.06,.55+i*.18),
+  drop:()=>{tone(95,.18,{v:.1,to:50});noise(.08,{f:600,q:1.2,v:.07})},
+  undo:()=>{noise(.16,{f:1900,to:420,q:3,v:.04});tone(520,.14,{type:'triangle',v:.02,to:300})},
+  hint:()=>{bell(1318,.5,.04);bell(1760,.6,.035,.1)},
+  enter:()=>noise(.6,{f:180,to:1300,q:2,v:.04,a:.25})};
 const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 
 /* ---------- scène 3D ---------- */
@@ -370,7 +396,7 @@ function buildBoard(L,drop){
   const top=new THREE.Mesh(new THREE.TorusGeometry(.62,.035,4,4),brassMat);top.rotation.set(PI/2,0,PI/4);top.position.set(X(ex),1.3,Z(ex));world.add(top);
   B.beam=new THREE.Mesh(new THREE.CylinderGeometry(.34,.34,1.3,24,1,true),new THREE.MeshBasicMaterial({color:0x5FFFC8,transparent:true,opacity:.22,side:THREE.DoubleSide,depthWrite:false}));B.beam.position.set(X(ex),.65,Z(ex));B.beam.visible=false;world.add(B.beam);
   L.start.boxes.forEach((c,k)=>{const m=new THREE.Mesh(geoCube,skinMat);m.castShadow=m.receiveShadow=true;m.scale.setScalar(.9);m.position.set(X(c),.44,Z(c));world.add(m);B.boxes.push({mesh:m,cell:c,sunk:false});
-    if(drop){m.position.y=6;tw(.5,e=>m.position.y=.44+5.56*(1-e),{delay:.15+k*.09,ease:back})}});
+    if(drop){m.position.y=6;tw(.5,e=>m.position.y=.44+5.56*(1-e),{delay:.15+k*.09,ease:back,done:()=>state==='play'&&sfx.drop()})}});
   if(kubi){world.add(kubi.g);kubi.g.visible=true;kubi.yaw=YAW[0];kubi.g.position.set(X(G.p),0,Z(G.p));kubi.g.scale.setScalar(.001);tw(.45,e=>kubi.g.scale.setScalar(Math.max(.001,e)),{delay:.25,ease:back});setMood('idle')}
   B.rad=Math.hypot(w,h)/2;
   refresh(true);
@@ -420,8 +446,8 @@ function turn(s){if(state!=='play'||busy)return;G.face=(G.face+s+4)%4;sfx.turn()
 // Une touche : en vue plan, direction absolue ; à la 1re et 3e personne, avancer, reculer, pivoter.
 function input(k){if(state!=='play')return;if(S.view==='plan')return step(k);
   if(k==='U')step(DIRS[G.face],true);else if(k==='D')step(DIRS[(G.face+2)%4],true);else turn(k==='R'?1:-1)}
-function undo(){if(state!=='play'||busy||!hist.length)return;sfx.tap();hintDir=null;showHint();restore(hist.pop());say('')}
-function reset(){if(state!=='play'||busy||!hist.length)return;sfx.tap();hintDir=null;showHint();restore(hist[0]);hist=[];refresh(true);say('')}
+function undo(){if(state!=='play'||busy||!hist.length)return;sfx.undo();hintDir=null;showHint();restore(hist.pop());say('')}
+function reset(){if(state!=='play'||busy||!hist.length)return;sfx.undo();hintDir=null;showHint();restore(hist[0]);hist=[];refresh(true);say('')}
 function say(html,cls){$('fb').className='fb '+(cls||'');$('fb').innerHTML=html}
 function hint(){
   if(state!=='play'||busy)return;
@@ -429,7 +455,7 @@ function hint(){
   if(res===false)return say('<b>Bloqué d\'ici.</b> Annule un pas ou rejoue la salle.','bad');
   if(res===null)return say('Pas d\'indice depuis cette position. Annule quelques pas.');
   if(S.coins<20)return say('Il te faut <b>20 pièces</b> pour un indice.');
-  S.coins-=20;save();drawCoins();sfx.coin();hintDir=res.path[0];showHint();
+  S.coins-=20;save();drawCoins();sfx.hint();hintDir=res.path[0];showHint();
   say(`Encore <b>${res.path.length} pas</b> au mieux. Suis la touche qui brille.`);
 }
 const VIEWS={tp:'3ᵉ personne',fp:'1ʳᵉ personne',plan:'plan'};
@@ -471,6 +497,7 @@ function frame(now){
       camera.position.set(0,Math.sin(el)*d,Math.cos(el)*d);camera.lookAt(0,0,0);camera.fov=30;colon.visible=false;kLight.intensity=1.1;scene.fog.near=d+4;scene.fog.far=d+34;
       camera.setViewOffset(w,h,a.left-z.left,a.top-z.top,W,H);camSnap=true;
     }
+    if(window.__cam)window.__cam(camera);
     renderer.render(scene,camera);
   }
   requestAnimationFrame(frame);
@@ -521,7 +548,7 @@ function startLevel(n){if(!FULL&&n>=FREE)return paywall();mode='level';lvl=n;con
 function dailyIndex(){const d=new Date(),seed=d.getFullYear()*372+d.getMonth()*31+d.getDate();return 8+(seed*7919)%(NL-8)}
 function startDaily(){if(S.dd===today())return;mode='daily';lvl=dailyIndex();play(lvl)}
 function play(n){
-  const w=Math.min(2,n/PER|0);show(null);zone=$('stage');setAccent(w);hist=[];busy=false;queued=null;hintDir=null;ambience();
+  const w=Math.min(2,n/PER|0);show(null);zone=$('stage');setAccent(w);hist=[];busy=false;queued=null;hintDir=null;ambience();sfx.enter();
   buildBoard(parseLevel(LEVELS[n].g),true);state='play';camYaw=YAW[0];applyView();
   $('lvlN').textContent=mode=='daily'?'Défi du jour':'Salle '+(n+1);$('lvlT').textContent=WN[w][0];$('par').textContent=S.best[n]&&mode!='daily'?`record ${S.best[n]}`:'pas';
   drawCoins();$('pad').hidden=false;$('foot').hidden=true;
@@ -556,8 +583,8 @@ $('skinList').onclick=e=>{const b=e.target.closest('.sk');if(b){sfx.tap();skSel=
 $('skinAct').onclick=()=>{const k=SKINS.find(s=>s.id==skSel);
   if(!S.owned.includes(k.id)){if(!FULL&&k.p>80)return paywall();if(S.coins<k.p)return;S.coins-=k.p;S.owned.push(k.id);sfx.coin();burst(18,0,1,0)}
   S.skin=k.id;save();drawSkins()};
-$('mute').onclick=()=>{muted=!muted;$('mute').classList.toggle('off',muted);if(padGain)padGain.gain.value=muted?0:.022};
+$('mute').onclick=()=>{muted=!muted;$('mute').classList.toggle('off',muted);if(padGain)padGain.gain.value=muted?0:.03};
 goHome();requestAnimationFrame(frame);
-if(location.hash==='#test')window.__t={S,step,input,goHome,startLevel,play,hint,undo,get G(){return G},get state(){return state},solveNow:()=>solve(B.L,{p:G.p,boxes:B.boxes.filter(b=>!b.sunk).map(b=>b.cell),filled:G.filled},400000),busy:()=>busy,LEVELS,DIRS};
+if(location.hash==='#test')window.__t={S,step,input,goHome,startLevel,play,hint,undo,get G(){return G},get state(){return state},sfx,ambience,setAudio:(c,o)=>{ac=c;aOff=o||0;padGain=null;wire()},setOff:v=>{aOff=v},get B(){return B},get kubi(){return kubi},setFace:f=>{G.face=f},solveNow:()=>solve(B.L,{p:G.p,boxes:B.boxes.filter(b=>!b.sunk).map(b=>b.cell),filled:G.filled},400000),busy:()=>busy,LEVELS,DIRS};
 })();
 </script>
