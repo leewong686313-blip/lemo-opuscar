@@ -10,3 +10,5 @@
 8. Musique : uniquement des sources dont la licence est vérifiable (voir `MUSIQUE.md`). Compte Business TikTok : Bibliothèque de musique commerciale obligatoire.
 9. Après écriture : lancer `CONTROLE_QUALITE`. Un paquet passe en `ecrit` quand il n'a plus de défaut bloquant.
 10. Mode économie : lire seulement le package, la STRATEGIE du compte et ce fichier. Ne pas relire les audits.
+11. **Consigne du propriétaire (02/12/2026) : aucune femme représentée dans les prochaines vidéos.** Les personnages féminins existants (Léa chez Futéco, Ava dans THE HOUR, Mila, Lina…) sont à remplacer avant toute production.
+12. **Consigne du propriétaire : tout en 3D**, en gardant le style de motion design de la vidéo la plus performante de chaque compte.
