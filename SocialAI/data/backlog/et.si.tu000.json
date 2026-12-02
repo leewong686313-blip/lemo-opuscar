@@ -1,0 +1,187 @@
+{
+ "series": [
+  {
+   "id": "hour",
+   "nom": "THE HOUR",
+   "concept": "Suite de la meilleure vidéo : 1 h par jour où le monde est figé, et quelqu'un d'autre bouge aussi"
+  },
+  {
+   "id": "rules",
+   "nom": "TINY RULES",
+   "concept": "Une petite règle magique et morale du quotidien"
+  },
+  {
+   "id": "kevin",
+   "nom": "KEVIN'S CURSE",
+   "concept": "Kevin hérite d'un pouvoir absurde, comédie"
+  }
+ ],
+ "idees": [
+  {
+   "id": "et.s-01",
+   "serie": "hour",
+   "episode": "1/5",
+   "titre": "The Hour — Part 2: Someone else is moving",
+   "hook": "Day 42. The world froze at 3:00… and a coffee cup kept falling.",
+   "concept": "Ava suit la tasse qui tombe encore : quelqu'un a bougé. Elle trouve une empreinte fraîche dans la neige figée. Fin : une voix derrière elle, « You're late. »",
+   "duree_cible_s": 65,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-03_et.si.tu000_tiktok"
+  },
+  {
+   "id": "et.s-02",
+   "serie": "rules",
+   "episode": "1/5",
+   "titre": "Imagine if every compliment turned into a bird",
+   "hook": "You said 'nice shoes'… and a blue bird flew out of your mouth.",
+   "concept": "Mila découvre que chaque compliment sincère devient un oiseau qui suit la personne. Une vieille dame seule n'en a aucun ; Mila lui en offre un ciel entier.",
+   "duree_cible_s": 62,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-03",
+   "serie": "kevin",
+   "episode": "1/5",
+   "titre": "Kevin's Curse: every hiccup swaps him with an animal",
+   "hook": "Hic. Kevin is a goose. Hic. Kevin is a goose's boss.",
+   "concept": "Kevin a le hoquet pendant un entretien d'embauche ; chaque hoquet l'échange avec un animal. Chute : il est embauché… par l'oie.",
+   "duree_cible_s": 61,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-04",
+   "serie": "rules",
+   "episode": "2/5",
+   "titre": "Imagine if every promise you broke became a crack in your phone",
+   "hook": "Your screen cracked. You didn't drop it. You lied.",
+   "concept": "Theo voit son écran se fissurer à chaque promesse rompue. Pour le réparer, il doit tenir une promesse oubliée faite à son petit frère.",
+   "duree_cible_s": 64,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-05",
+   "serie": "hour",
+   "episode": "2/5",
+   "titre": "The Hour — Part 3: The boy who never unfreezes",
+   "hook": "He's been frozen mid-laugh for 41 days. Today he blinked at me.",
+   "concept": "L'inconnu est un garçon figé au milieu d'un rire, qui cligne une fois par jour. Ava compte les clignements : c'est un code. Fin : il dit son prénom.",
+   "duree_cible_s": 66,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-06",
+   "serie": "kevin",
+   "episode": "2/5",
+   "titre": "Kevin's Curse: his shadow does whatever he thinks",
+   "hook": "Kevin thought 'I hate Mondays.' His shadow punched the alarm clock.",
+   "concept": "L'ombre de Kevin exécute ses pensées. Rendez-vous galant catastrophique jusqu'à ce que son ombre écrive à sa place ce qu'il n'ose pas dire.",
+   "duree_cible_s": 62,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-07",
+   "serie": "rules",
+   "episode": "3/5",
+   "titre": "Imagine if you could hear how much people miss you",
+   "hook": "A low hum. Getting louder. That's your grandma.",
+   "concept": "Noah entend un bourdonnement proportionnel au manque qu'on ressent pour lui. Le plus fort vient de quelqu'un qu'il n'appelle plus.",
+   "duree_cible_s": 63,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-08",
+   "serie": "kevin",
+   "episode": "3/5",
+   "titre": "Kevin's Curse: every lie makes him 1 cm shorter",
+   "hook": "Kevin said 'I'm on my way.' He lost a centimetre.",
+   "concept": "Kevin rétrécit à chaque mensonge ; il est minuscule le jour du mariage de sa sœur et doit dire une vérité énorme pour retrouver sa taille.",
+   "duree_cible_s": 61,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-09",
+   "serie": "hour",
+   "episode": "3/5",
+   "titre": "The Hour — Part 4: Why only us?",
+   "hook": "Two people awake in a frozen city. One rule we didn't know.",
+   "concept": "Ava et le garçon découvrent la règle : l'Heure n'existe que pour ceux qui ont perdu du temps avec quelqu'un. Chacun révèle son regret.",
+   "duree_cible_s": 67,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-10",
+   "serie": "rules",
+   "episode": "4/5",
+   "titre": "Imagine if every 'sorry' fixed something broken nearby",
+   "hook": "She said sorry. The vase on the floor un-shattered.",
+   "concept": "Une excuse sincère répare un objet cassé autour de soi. Une ville entière se répare le jour où deux voisins fâchés se parlent.",
+   "duree_cible_s": 62,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-11",
+   "serie": "kevin",
+   "episode": "4/5",
+   "titre": "Kevin's Curse: his fridge gives life advice",
+   "hook": "'Eat the broccoli, Kevin. And call your mom.'",
+   "concept": "Le frigo de Kevin donne des conseils impitoyables et justes. Kevin l'emmène à un rendez-vous ; le frigo a raison.",
+   "duree_cible_s": 61,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-12",
+   "serie": "hour",
+   "episode": "4/5",
+   "titre": "The Hour — Part 5: The last hour",
+   "hook": "Tomorrow, the Hour ends forever. We have 60 minutes left.",
+   "concept": "Dernière Heure : Ava et le garçon choisissent de la passer avec les personnes figées qu'ils ont négligées. Le monde repart ; quelqu'un sourit pour la première fois.",
+   "duree_cible_s": 68,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-13",
+   "serie": "rules",
+   "episode": "5/5",
+   "titre": "Imagine if your bed kept every dream you forgot",
+   "hook": "Under your pillow: 3,412 dreams you never remembered.",
+   "concept": "Lina trouve sous son oreiller une boîte de rêves oubliés. Le plus ancien est un rêve d'enfance qu'elle peut enfin réaliser.",
+   "duree_cible_s": 63,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-14",
+   "serie": "kevin",
+   "episode": "5/5",
+   "titre": "Kevin's Curse: he can pause other people, but only while sneezing",
+   "hook": "Kevin sneezed. The whole bus stopped. He had 2 seconds.",
+   "concept": "Retour du premier Kevin : son éternuement fige les gens 2 secondes. Il l'utilise pour sauver un chat ; finale où il apprend à éternuer à volonté.",
+   "duree_cible_s": 62,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "et.s-15",
+   "serie": "hour",
+   "episode": "bonus",
+   "titre": "The Hour — Season 2 teaser: Someone new is awake",
+   "hook": "The Hour is back. And this time, it's YOUR city.",
+   "concept": "Teaser de saison 2 qui invite les spectateurs à proposer en commentaire la ville où se passera la suite.",
+   "duree_cible_s": 61,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  }
+ ]
+}

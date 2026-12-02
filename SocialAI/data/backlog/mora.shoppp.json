@@ -1,0 +1,192 @@
+{
+ "series": [
+  {
+   "id": "3d",
+   "nom": "TON PRÉNOM EN 3D",
+   "concept": "Un prénom proposé en commentaire est imprimé en vidéo"
+  },
+  {
+   "id": "siwak",
+   "nom": "LE SIWAK, CE BÂTON INCONNU",
+   "concept": "Culture et gestes autour du siwak, sans allégation santé"
+  },
+  {
+   "id": "page",
+   "nom": "UNE PAGE PAR JOUR",
+   "concept": "Remplir une page de journal avec un carnet de stickers, en ASMR"
+  },
+  {
+   "id": "zulf",
+   "nom": "ZULFIKAR, L'OBJET",
+   "concept": "Fabrication et détails du pendentif"
+  }
+ ],
+ "idees": [
+  {
+   "id": "mora-01",
+   "serie": "3d",
+   "episode": "1/5",
+   "titre": "Ton prénom en 3D #1 : on imprime le premier prénom des commentaires",
+   "hook": "Ce prénom n'existait pas il y a 40 minutes.",
+   "concept": "Time-lapse de l'impression couche par couche du prénom, gros plan sur la buse, révélation finale dans la main. Écran final : « Écris ton prénom en commentaire, le prochain sera peut-être le tien. »",
+   "duree_cible_s": 20,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-03_mora.shoppp_tiktok"
+  },
+  {
+   "id": "mora-02",
+   "serie": "siwak",
+   "episode": "1/4",
+   "titre": "Le siwak : ce que c'est, en 15 secondes",
+   "hook": "Ce n'est pas une brindille. C'est une tradition de plusieurs siècles.",
+   "concept": "Gros plan sur le bâton, sachet sous vide qui s'ouvre (son), 3 mots à l'écran : bois d'arak · tradition · 15 cm. Pas d'allégation santé.",
+   "duree_cible_s": 15,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-03",
+   "serie": "page",
+   "episode": "1/4",
+   "titre": "Une page par jour #1 : thème rétro tech",
+   "hook": "Une page vide. 60 secondes. Que des stickers rétro.",
+   "concept": "Plan zénithal, mains seules, décollage des stickers en ASMR, page remplie en accéléré. Question : thème de demain (snacks ou animaux) ?",
+   "duree_cible_s": 22,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-04",
+   "serie": "3d",
+   "episode": "2/5",
+   "titre": "Ton prénom en 3D #2 : le prénom le plus long des commentaires",
+   "hook": "Tu as écrit un prénom de 11 lettres. Défi accepté.",
+   "concept": "Impression d'un prénom long, petit suspense (« ça va tenir ? »), montage rythmé, résultat accroché à des clés.",
+   "duree_cible_s": 20,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-05",
+   "serie": "zulf",
+   "episode": "1/2",
+   "titre": "Zulfikar : la gravure vue de très près",
+   "hook": "Regarde la calligraphie à 2 cm.",
+   "concept": "Macro du pendentif tournant lentement sous une lumière rasante, doré puis argenté. Ton respectueux, pas de promesse. Question : doré ou argenté ?",
+   "duree_cible_s": 15,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-06",
+   "serie": "siwak",
+   "episode": "2/4",
+   "titre": "Le siwak : les 3 gestes",
+   "hook": "Première fois avec un siwak ? Ne fais pas ça.",
+   "concept": "Retirer 1 cm d'écorce, mâchonner le bout, laisser sécher ; erreur courante : couper trop. Démonstration mains seules.",
+   "duree_cible_s": 18,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-07",
+   "serie": "page",
+   "episode": "2/4",
+   "titre": "Une page par jour #2 : snacks japonais",
+   "hook": "Cette page sent presque le ramen.",
+   "concept": "Même format que le #1, thème snacks, une petite histoire racontée par la disposition (un pique-nique).",
+   "duree_cible_s": 22,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-08",
+   "serie": "3d",
+   "episode": "3/5",
+   "titre": "Ton prénom en 3D #3 : idée cadeau de Noël",
+   "hook": "Le cadeau à moins de 10 € qui porte son prénom.",
+   "concept": "Impression de 3 prénoms d'une même famille, emballage cadeau, sapin flou en fond. Prix dans le panier, pas à l'écran.",
+   "duree_cible_s": 20,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-09",
+   "serie": "siwak",
+   "episode": "3/4",
+   "titre": "Le siwak : d'où vient-il ?",
+   "hook": "Ce bâton a voyagé plus que toi.",
+   "concept": "Carte stylisée (Moyen-Orient, Afrique, Asie du Sud), arbre arak, tradition historique. Faits sourcés, sans santé.",
+   "duree_cible_s": 18,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-10",
+   "serie": "page",
+   "episode": "3/4",
+   "titre": "Une page par jour #3 : animaux, voté par vous",
+   "hook": "Vous avez voté. Voici la page animaux.",
+   "concept": "Réponse directe au vote des commentaires, épingler le commentaire gagnant à l'écran.",
+   "duree_cible_s": 22,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-11",
+   "serie": "3d",
+   "episode": "4/5",
+   "titre": "Ton prénom en 3D #4 : prénom + motif",
+   "hook": "Ton prénom, plus le dessin que tu veux. Ici : un chat.",
+   "concept": "Impression d'un prénom avec motif (option à 7,99 € dans la fiche), comparaison simple et motif.",
+   "duree_cible_s": 20,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-12",
+   "serie": "zulf",
+   "episode": "2/2",
+   "titre": "Zulfikar : du métal au bijou",
+   "hook": "Une plaque d'acier. 4 étapes. Ce pendentif.",
+   "concept": "Montage des étapes de fabrication (images du fournisseur si les droits le permettent, sinon reconstitution animée clairement indiquée).",
+   "duree_cible_s": 18,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-13",
+   "serie": "siwak",
+   "episode": "4/4",
+   "titre": "Le siwak : 3 idées reçues",
+   "hook": "« C'est une racine sale. » Non.",
+   "concept": "3 idées reçues corrigées sur l'emballage, la conservation et l'usage, sans allégation santé. CTA : question en commentaire.",
+   "duree_cible_s": 18,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-14",
+   "serie": "page",
+   "episode": "4/4",
+   "titre": "Une page par jour #4 : la page de Noël",
+   "hook": "La dernière page de l'année.",
+   "concept": "Page de journal bilan de l'année avec les 4 thèmes mélangés, ambiance guirlande. Idée cadeau.",
+   "duree_cible_s": 22,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "mora-15",
+   "serie": "3d",
+   "episode": "5/5",
+   "titre": "Ton prénom en 3D #5 : on a imprimé vos 10 prénoms",
+   "hook": "10 prénoms des commentaires. Tu es dedans ?",
+   "concept": "Compilation rapide des prénoms imprimés pour les commentateurs, remerciements, annonce de la suite.",
+   "duree_cible_s": 22,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  }
+ ]
+}

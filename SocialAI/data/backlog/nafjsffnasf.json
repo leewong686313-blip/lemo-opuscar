@@ -1,0 +1,187 @@
+{
+ "series": [
+  {
+   "id": "lea",
+   "nom": "LÉA & FUTÉ",
+   "concept": "Léa traque ses fuites d'argent avec le renard Futé"
+  },
+  {
+   "id": "quiz",
+   "nom": "LE QUIZ DU CADDIE",
+   "concept": "3 questions de courses, score en commentaire"
+  },
+  {
+   "id": "chiffre",
+   "nom": "1 CHIFFRE, 1 MÉTHODE",
+   "concept": "Un chiffre choc et la méthode pour le réduire"
+  }
+ ],
+ "idees": [
+  {
+   "id": "nafj-01",
+   "serie": "lea",
+   "episode": "S1 P4/4",
+   "titre": "Léa et Futé — Partie 4 : le panier en ligne",
+   "hook": "3 clics, 0 réflexion… et 27 € de plus que prévu.",
+   "concept": "Fin de saison 1 : Futé montre à Léa les 3 pièges du drive (articles ajoutés en recommandation, frais de créneau, format familial plus cher au kilo). Bilan des 4 épisodes : Léa a retrouvé de l'argent.",
+   "duree_cible_s": 50,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-03_nafjsffnasf_tiktok"
+  },
+  {
+   "id": "nafj-02",
+   "serie": "quiz",
+   "episode": "S1 Q2",
+   "titre": "Le Quiz du Caddie #2 : spécial Noël",
+   "hook": "3 questions. Si tu as 3/3, ton Noël te coûtera moins cher.",
+   "concept": "Q1 : boîte de chocolats ou vrac au kilo ? Q2 : jouet en promo -30 % ou prix normal ailleurs ? Q3 : sapin le 1er ou le 20 décembre ? Réponses commentées par Futé.",
+   "duree_cible_s": 35,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-03",
+   "serie": "chiffre",
+   "episode": "1/6",
+   "titre": "Le chiffre : combien coûte une liste de cadeaux sans budget",
+   "hook": "Sans budget fixé, on dépense en général plus que prévu à Noël.",
+   "concept": "Méthode des 3 enveloppes (famille, amis, imprévu) + règle du plafond par personne écrit avant d'entrer en magasin. Chiffres présentés comme exemple, pas comme statistique.",
+   "duree_cible_s": 40,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-04",
+   "serie": "lea",
+   "episode": "S2 P1/4",
+   "titre": "Léa et Futé, saison 2 « Noël sans se ruiner » — P1 : la liste",
+   "hook": "Léa a 14 cadeaux à faire et 200 € pour tout le mois.",
+   "concept": "Nouveau cap pour la saison. Futé fait trier la liste en 3 colonnes : indispensable, fait maison, tirage au sort dans la famille. Prochaine cible : les promos.",
+   "duree_cible_s": 50,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-05",
+   "serie": "chiffre",
+   "episode": "2/6",
+   "titre": "Le prix au kilo : la ligne que personne ne lit",
+   "hook": "Le gros paquet n'est pas toujours le moins cher.",
+   "concept": "Montrer comment lire l'étiquette prix au kilo/litre en rayon ; exemple fictif chiffré à l'écran. Défi : vérifier 3 produits lors des prochaines courses.",
+   "duree_cible_s": 38,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-06",
+   "serie": "quiz",
+   "episode": "S1 Q3",
+   "titre": "Le Quiz du Caddie #3 : les fausses promos",
+   "hook": "Une de ces 3 promos est un piège. Laquelle ?",
+   "concept": "3 étiquettes stylisées (2 achetés = 1 offert, -40 % sur le 2e, lot géant). Calcul du vrai prix unitaire par Futé. Score en commentaire.",
+   "duree_cible_s": 35,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-07",
+   "serie": "lea",
+   "episode": "S2 P2/4",
+   "titre": "Léa et Futé S2 — P2 : les promos du Black Friday sont finies… vraiment ?",
+   "hook": "« Dernier jour ! » Ça fait 3 semaines que c'est le dernier jour.",
+   "concept": "Futé apprend à Léa à repérer l'urgence artificielle et à comparer avec un historique de prix. Méthode : attendre 48 h avant tout achat non prévu.",
+   "duree_cible_s": 50,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-08",
+   "serie": "chiffre",
+   "episode": "3/6",
+   "titre": "Le repas de fête à moins de 8 € par personne",
+   "hook": "Un repas de fête pour 6 à moins de 50 € : voilà le menu.",
+   "concept": "Menu de fête simple et de saison, coût estimé par plat affiché comme estimation (« selon ton magasin »). Lien : guide Repas en image de fin.",
+   "duree_cible_s": 45,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-09",
+   "serie": "quiz",
+   "episode": "S1 Q4",
+   "titre": "Le Quiz du Caddie #4 : spécial restes de fêtes",
+   "hook": "Ce que tu jettes le 26 décembre, tu l'as payé le 24.",
+   "concept": "3 questions anti-gaspi (dinde, bûche, pain). Réponses : règles de conservation générales et idées de recettes de restes.",
+   "duree_cible_s": 35,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-10",
+   "serie": "lea",
+   "episode": "S2 P3/4",
+   "titre": "Léa et Futé S2 — P3 : le cadeau fait maison qui fait plaisir",
+   "hook": "Le cadeau qui a le plus touché sa mère lui a coûté 6 €.",
+   "concept": "3 idées de cadeaux faits maison à faible coût (pot de cookies en couches, album photo imprimé, bons « je t'offre du temps »). Prochaine cible : janvier.",
+   "duree_cible_s": 50,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-11",
+   "serie": "chiffre",
+   "episode": "4/6",
+   "titre": "Les soldes d'hiver : la règle des 3 questions",
+   "hook": "Avant de payer en soldes : 3 questions, 10 secondes.",
+   "concept": "En aurais-je eu besoin sans solde ? Ai-je comparé ? Vais-je l'utiliser dans le mois ? Rappel : dates des soldes à vérifier sur service-public.fr.",
+   "duree_cible_s": 38,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-12",
+   "serie": "lea",
+   "episode": "S2 P4/4",
+   "titre": "Léa et Futé S2 — P4 : le bilan de janvier",
+   "hook": "1er janvier. Léa ouvre son appli bancaire. Elle sourit.",
+   "concept": "Bilan de saison : budget tenu, ce qui a marché, et teaser de la saison 3 (les abonnements de l'année). Appel : « quelle fuite en saison 3 ? »",
+   "duree_cible_s": 50,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-13",
+   "serie": "chiffre",
+   "episode": "5/6",
+   "titre": "Le défi 52 semaines version janvier",
+   "hook": "Commencer le 1er janvier avec 1 €. Ou à l'envers.",
+   "concept": "Rappel du format qui a eu la meilleure rétention : tableau des 52 semaines, version inversée pour commencer fort quand la motivation est haute. Fiche à enregistrer.",
+   "duree_cible_s": 45,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-14",
+   "serie": "quiz",
+   "episode": "S2 Q1",
+   "titre": "Le Quiz du Caddie #5 : spécial résolutions",
+   "hook": "Tu tiendras ta résolution budget ? Le quiz te le dit.",
+   "concept": "3 situations de janvier (salle de sport, abonnement streaming, courses en ligne), choix A ou B, Futé commente.",
+   "duree_cible_s": 35,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  },
+  {
+   "id": "nafj-15",
+   "serie": "chiffre",
+   "episode": "6/6",
+   "titre": "Les abonnements : la check-list de janvier",
+   "hook": "Tes abonnements se renouvellent même quand tu ne t'en sers plus.",
+   "concept": "Check-list : relevé bancaire, abonnements dans les stores, résiliation (rappel : résiliation en 3 clics obligatoire en France depuis 2023, à vérifier). Teaser saison 3.",
+   "duree_cible_s": 40,
+   "format": "vidéo 9:16",
+   "statut": "libre"
+  }
+ ]
+}
