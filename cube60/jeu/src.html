@@ -10,8 +10,8 @@
   --halo-or:#FFC27A; --halo-emeraude:#7FE6D2; --halo-rubis:#FFA3D0;
   --verre:rgba(70,48,170,.42); --trait:rgba(255,255,255,.55); --ombre:0 12px 22px -10px rgba(34,18,104,.7);
   --c:var(--or); --glow:var(--halo-or);
-  --display:"Fredoka","Baloo 2","Trebuchet MS",system-ui,sans-serif;
-  --body:"Nunito","Fredoka",system-ui,sans-serif;
+  --display:"Fredoka","Baloo 2","Hiragino Maru Gothic ProN","Yu Gothic","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito","Fredoka","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
 }
 [hidden]{display:none!important}
 *{box-sizing:border-box}
@@ -75,7 +75,7 @@ button:disabled{cursor:default}
 
 .screen{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:stretch;gap:11px;text-align:center;
   padding-block:18px 16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-#map{background:linear-gradient(180deg,rgba(60,44,170,.94),rgba(120,82,210,.94))}
+#map,#set{background:linear-gradient(180deg,rgba(60,44,170,.94),rgba(120,82,210,.94))}
 .chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
 .chip{padding:5px 13px;border-radius:999px;font-weight:800;font-size:13.5px;font-variant-numeric:tabular-nums}
 .chip.star{color:var(--or)}
@@ -129,6 +129,14 @@ button:disabled{cursor:default}
 .stats{display:flex;justify-content:space-around;gap:8px}.stats b{display:block;font:700 26px/1 var(--display);font-variant-numeric:tabular-nums}.stats span{font-size:12px;color:var(--gris)}
 .win .sub{font-size:14px;min-height:1.4em}
 .row{display:flex;gap:10px;margin-top:4px}.row .cta{flex:1}.row .ghost{padding:0 16px;font-size:15px}
+.lab{font:600 15px var(--display);color:var(--gris);text-align:left;margin-top:8px}
+.langs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tog{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.langs .pill.sel{border-color:var(--or);color:var(--or)}
+.code{display:flex;gap:10px}.code .cta{width:86px;flex:none}
+.code input{flex:1;min-width:0;height:56px;border-radius:28px;border:1.5px solid var(--trait);background:rgba(46,34,112,.6);color:var(--ivoire);font:800 17px var(--body);letter-spacing:.08em;text-align:center;text-transform:uppercase}
+.code input::placeholder{color:rgba(237,230,255,.6);letter-spacing:0;text-transform:none}
+button.chip{animation:bob 3.2s ease-in-out infinite}
+.vig{position:absolute;inset:0;z-index:0;pointer-events:none;box-shadow:inset 0 0 110px 24px rgba(30,14,96,.5)}
 @keyframes jelly{0%,58%,100%{transform:none}68%{transform:scale(1.2,.78) translateY(8%)}80%{transform:scale(.9,1.16) translateY(-12%)}91%{transform:scale(1.05,.96)}}
 @keyframes cardIn{from{opacity:0;transform:translateY(60%) scale(.8)}}
 @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -4px}}
@@ -143,17 +151,17 @@ button:disabled{cursor:default}
   <canvas id="gl" aria-hidden="true"></canvas>
   <header class="hud">
     <div class="lvl"><b id="lvlN">Salle 1</b><span id="lvlT">Le Hall miel</span></div>
-    <div class="moves"><b id="mv">0</b><span id="par">pas</span><span class="ms" id="mvStars"></span></div>
+    <div class="moves"><b id="mv">0</b><span id="par" data-t="steps"></span><span class="ms" id="mvStars"></span></div>
     <div class="sc" id="scBox"><b><i class="coin"></i><span id="coinsHud">0</span></b><span id="plates">Dalles 0/1</span></div>
   </header>
   <div class="stage" id="stage" aria-label="Salle de jeu. Glisse le doigt pour déplacer Kubi."><canvas id="mini" width="176" height="176" aria-hidden="true"></canvas></div>
   <p class="fb" id="fb" aria-live="polite"></p>
   <div class="pad" id="pad">
     <div class="acts">
-      <button class="pill" id="bMenu">Menu</button>
-      <button class="pill" id="bHint">Indice<small>20</small></button>
-      <button class="pill" id="bUndo">Annuler</button>
-      <button class="pill" id="bReset">Rejouer</button>
+      <button class="pill" id="bMenu" data-t="menu"></button>
+      <button class="pill" id="bHint"><span data-t="hint"></span><small>20</small></button>
+      <button class="pill" id="bUndo" data-t="undo"></button>
+      <button class="pill" id="bReset" data-t="retry"></button>
       <button class="pill wide" id="bView">Vue : 3ᵉ personne</button>
     </div>
     <div class="dpad" id="dpad">
@@ -165,32 +173,32 @@ button:disabled{cursor:default}
       <p class="eyebrow" id="wE">Salle 1</p>
       <h2 class="big" id="wT">Réussi !</h2>
       <div class="stars" id="wS"></div>
-      <div class="stats"><div><b id="wM">0</b><span>pas</span></div><div><b id="wP">0</b><span>au mieux</span></div><div><b id="wC">+0</b><span>pièces</span></div></div>
+      <div class="stats"><div><b id="wM">0</b><span data-t="steps"></span></div><div><b id="wP">0</b><span data-t="par"></span></div><div><b id="wC">+0</b><span data-t="coins"></span></div></div>
       <p class="sub" id="wB"></p>
-      <div class="row"><button class="ghost" id="menu">Menu</button><button class="ghost" id="again" aria-label="Rejouer la salle">↻</button><button class="cta" id="next">Salle suivante</button></div>
+      <div class="row"><button class="ghost" id="menu" data-t="menu"></button><button class="ghost" id="again" aria-label="Rejouer la salle">↻</button><button class="cta" id="next">Salle suivante</button></div>
     </div>
   </div>
 
   <section class="screen" id="home">
-    <div class="chips"><span class="chip"><i class="coin"></i><span id="hCoins">0</span></span><span class="chip star" id="hStars">★ 0/180</span><span class="chip" id="hRank">Visiteur</span></div>
+    <div class="chips"><span class="chip"><i class="coin"></i><span id="hCoins">0</span></span><span class="chip star" id="hStars">★ 0/180</span><span class="chip" id="hRank"></span><button class="chip" id="bSet" aria-label="Settings">⚙</button></div>
     <h1 class="title"><span>K</span><span>U</span><span>B</span><span>I</span><small>PALACE</small></h1>
     <div class="rule"></div>
-    <p class="sub">Un palais dans les nuages.<br>Pousse les cubes de gelée, ouvre les <b>60 salles</b>.</p>
+    <p class="sub" data-t="tag"></p>
     <div class="prog" aria-hidden="true"><i id="hProg"></i></div>
     <div class="zone" id="zHome"></div>
     <button class="cta" id="play">Entrer</button>
     <div class="tiles">
-      <button class="tile" id="tMap"><b>Salles</b><span id="tMapS">0/60</span></button>
-      <button class="tile" id="tDaily"><b>Défi du jour</b><span id="tDailyS">+50 pièces</span></button>
-      <button class="tile" id="tSkins"><b>Collection</b><span id="tSkinsS">1/8 cubes</span></button>
+      <button class="tile" id="tMap"><b data-t="rooms"></b><span id="tMapS">0/60</span></button>
+      <button class="tile" id="tDaily"><b data-t="daily"></b><span id="tDailyS">+50 pièces</span></button>
+      <button class="tile" id="tSkins"><b data-t="coll"></b><span id="tSkinsS">1/8 cubes</span></button>
     </div>
   </section>
   <section class="screen" id="map" hidden>
-    <div class="head"><button class="ghost" data-home>Retour</button><h2>Salles</h2><span class="chip star" id="mStars">★ 0/180</span></div>
+    <div class="head"><button class="ghost" data-home data-t="back"></button><h2 data-t="rooms"></h2><span class="chip star" id="mStars">★ 0/180</span></div>
     <div class="scroll" id="mapList"></div>
   </section>
   <section class="screen" id="skins" hidden>
-    <div class="head"><button class="ghost" data-home>Retour</button><h2>Collection</h2><span class="chip"><i class="coin"></i><span id="sCoins">0</span></span></div>
+    <div class="head"><button class="ghost" data-home data-t="back"></button><h2 data-t="coll"></h2><span class="chip"><i class="coin"></i><span id="sCoins">0</span></span></div>
     <div class="zone" id="zSkin"></div>
     <div class="skins" id="skinList"></div>
     <button class="cta" id="skinAct">Équiper</button>
@@ -201,33 +209,47 @@ button:disabled{cursor:default}
     <div class="rule"></div>
     <div class="zone" id="zIntro"></div>
     <p class="tip" id="inTip"></p>
-    <button class="cta" id="go">Entrer</button>
+    <button class="cta" id="go" data-t="enter"></button>
   </section>
   <section class="screen" id="pay" hidden>
-    <p class="eyebrow">Jeu complet</p>
-    <h2 class="big">Ouvre tout le palais</h2>
+    <p class="eyebrow" data-t="full"></p>
+    <h2 class="big" data-t="pay_t"></h2>
     <div class="rule"></div>
     <div class="zone" id="zPay"></div>
-    <p class="sub"><b>60 salles</b>, les 3 ailes et les <b>8 cubes</b> de collection. Un seul achat, pas de pub.</p>
-    <a class="cta" id="buy" target="_blank" rel="noopener" hidden>Débloquer</a>
-    <p class="tip" id="soon">Bientôt disponible.</p>
-    <button class="ghost" data-home>Retour</button>
+    <p class="sub" data-t="pay_s"></p>
+    <a class="cta" id="buy" target="_blank" rel="noopener" hidden data-t="unlock"></a>
+    <p class="tip" id="soon" data-t="soon"></p>
+    <div class="row"><button class="ghost" data-home data-t="back"></button><button class="ghost" id="toCode" data-t="havecode" style="flex:1"></button></div>
   </section>
-  <button class="mute" id="mute" aria-label="Son">♪</button>
+  <section class="screen" id="set" hidden>
+    <div class="head"><button class="ghost" data-home data-t="back"></button><h2 data-t="set"></h2><span style="width:60px"></span></div>
+    <h3 class="lab" data-t="lang"></h3>
+    <div class="langs" id="langList"></div>
+    <div class="tog"><button class="pill" id="tSound"></button><button class="pill" id="tVib"></button></div>
+    <h3 class="lab" data-t="havecode"></h3>
+    <div class="code" id="codeBox"><input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" aria-label="Code"><button class="cta" id="codeOk">OK</button></div>
+    <p class="fb" id="codeMsg" aria-live="polite"></p>
+  </section>
+  <div class="vig" aria-hidden="true"></div>
+  <button class="mute" id="mute" aria-label="Sound">♪</button>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (()=>{
-/* Réglages de vente : FULL=false donne la démo (12 salles + défi du jour) ; BUY_URL = ta page de paiement. */
-const FULL=true, BUY_URL='', FREE=12;
+/* Réglages de vente : FULL=false donne la démo (12 salles + défi du jour), que le code de déblocage ouvre en entier ; BUY_URL = ta page de paiement ; CODE_HASH = empreinte du code vendu. */
+const FULL=/*FULL*/false, BUY_URL='', FREE=12, CODE_HASH=3533072511540023;
+/* Langues : chaque texte dans l'ordre en, fr, es, pt, de, ja. La langue du téléphone est choisie d'office, modifiable dans les réglages. */
+const LANGS={en:'English',fr:'Français',es:'Español',pt:'Português',de:'Deutsch',ja:'日本語'},LI=Object.keys(LANGS);
+const TX={"room":["Room {0}","Salle {0}","Sala {0}","Sala {0}","Raum {0}","ルーム {0}"],"steps":["steps","pas","pasos","passos","Züge","手"],"plates":["Pads {0}/{1}","Dalles {0}/{1}","Losas {0}/{1}","Placas {0}/{1}","Felder {0}/{1}","パネル {0}/{1}"],"menu":["Menu","Menu","Menú","Menu","Menü","メニュー"],"hint":["Hint","Indice","Pista","Dica","Tipp","ヒント"],"undo":["Undo","Annuler","Deshacer","Desfazer","Zurück","戻す"],"retry":["Retry","Rejouer","Reiniciar","Reiniciar","Neustart","やり直す"],"view":["View: {0}","Vue : {0}","Vista: {0}","Vista: {0}","Sicht: {0}","視点：{0}"],"v_tp":["3rd person","3ᵉ personne","3.ª persona","3.ª pessoa","3. Person","三人称"],"v_fp":["1st person","1ʳᵉ personne","1.ª persona","1.ª pessoa","1. Person","一人称"],"v_plan":["top-down","plan","cenital","de cima","von oben","見下ろし"],"best":["best {0}","record {0}","récord {0}","recorde {0}","Rekord {0}","ベスト {0}"],"par":["at best","au mieux","mínimo","mínimo","Minimum","最短"],"coins":["coins","pièces","monedas","moedas","Münzen","コイン"],"next":["Next room","Salle suivante","Siguiente sala","Próxima sala","Nächster Raum","次のルーム"],"done":["Finished","Terminé","Terminado","Concluído","Geschafft","クリア"],"full":["Full game","Jeu complet","Juego completo","Jogo completo","Vollversion","製品版"],"lk":["full","complet","completo","completo","Voll","製品版"],"tag":["A palace in the clouds.<br>Push the jelly cubes, open all <b>60 rooms</b>.","Un palais dans les nuages.<br>Pousse les cubes de gelée, ouvre les <b>60 salles</b>.","Un palacio en las nubes.<br>Empuja los cubos de gelatina y abre las <b>60 salas</b>.","Um palácio nas nuvens.<br>Empurre os cubos de gelatina e abra as <b>60 salas</b>.","Ein Palast in den Wolken.<br>Schiebe die Wackelwürfel, öffne alle <b>60 Räume</b>.","雲の上の宮殿。<br>ゼリーキューブを押して<b>60のルーム</b>を開こう。"],"enter":["Enter","Entrer","Entrar","Entrar","Eintreten","入る"],"replay":["Replay a room","Rejouer une salle","Repetir una sala","Repetir uma sala","Raum wiederholen","もう一度遊ぶ"],"rooms":["Rooms","Salles","Salas","Salas","Räume","ルーム"],"opened":["{0}/{1} open","{0}/{1} ouvertes","{0}/{1} abiertas","{0}/{1} abertas","{0}/{1} offen","{0}/{1} クリア"],"daily":["Daily challenge","Défi du jour","Reto diario","Desafio diário","Tagesrätsel","デイリー"],"daily_r":["+50 coins","+50 pièces","+50 monedas","+50 moedas","+50 Münzen","+50 コイン"],"daily_d":["Done · {0}-day streak","Fait · série {0} j","Hecho · racha {0} d","Feito · série {0} d","Erledigt · {0} Tage","達成・{0}日連続"],"coll":["Collection","Collection","Colección","Coleção","Sammlung","コレクション"],"cubes":["{0}/8 cubes","{0}/8 cubes","{0}/8 cubos","{0}/8 cubos","{0}/8 Würfel","{0}/8 キューブ"],"back":["Back","Retour","Volver","Voltar","Zurück","戻る"],"equip":["Equip","Équiper","Equipar","Equipar","Ausrüsten","装備する"],"equipped":["Equipped","Équipé","Equipado","Equipado","Ausgerüstet","装備中"],"owned":["Owned","Acquis","Tuyo","Seu","Im Besitz","入手済み"],"buyc":["Buy · {0}","Acheter · {0}","Comprar · {0}","Comprar · {0}","Kaufen · {0}","購入・{0}"],"miss":["{0} coins short","Il manque {0} pièces","Faltan {0} monedas","Faltam {0} moedas","{0} Münzen fehlen","あと{0}コイン"],"wing":["Wing {0}","Aile {0}","Ala {0}","Ala {0}","Flügel {0}","ウィング {0}"],"w1":["Honey Hall","Le Hall miel","Salón de miel","Salão de mel","Honighalle","はちみつホール"],"w2":["Mint Gallery","La Galerie menthe","Galería de menta","Galeria de menta","Minzgalerie","ミントギャラリー"],"w3":["Raspberry Lounge","Le Salon framboise","Salón de frambuesa","Salão de framboesa","Himbeersalon","ラズベリーサロン"],"tip1":["Push each cube onto a green pad. The door opens: walk to it.","Pousse chaque cube sur une dalle verte. La porte s'ouvre, rejoins-la.","Empuja cada cubo sobre una losa verde. La puerta se abre: ve hacia ella.","Empurre cada cubo para uma placa verde. A porta abre: vá até ela.","Schiebe jeden Würfel auf ein grünes Feld. Die Tür öffnet sich: geh hin.","キューブを緑のパネルに乗せよう。扉が開いたらそこへ進もう。"],"tip2":["A cube pushed into a pit fills it: it becomes a bridge.","Un cube poussé dans une fosse la comble : il devient un pont.","Un cubo empujado a un foso lo rellena: se convierte en puente.","Um cubo empurrado para um buraco o preenche: vira uma ponte.","Ein Würfel in der Grube füllt sie: Er wird zur Brücke.","穴に落としたキューブは橋になる。"],"tip3":["More cubes, less room. Think about the order before you push.","Plus de cubes, moins de place. Pense à l'ordre avant de pousser.","Más cubos, menos espacio. Piensa el orden antes de empujar.","Mais cubos, menos espaço. Pense na ordem antes de empurrar.","Mehr Würfel, weniger Platz. Überlege die Reihenfolge, bevor du schiebst.","キューブは多く、場所は狭い。押す順番を考えよう。"],"r0":["Visitor","Visiteur","Visitante","Visitante","Gast","ビジター"],"r1":["Apprentice","Apprenti","Aprendiz","Aprendiz","Lehrling","見習い"],"r2":["Architect","Architecte","Arquitecto","Arquiteto","Architekt","建築家"],"r3":["Master","Maître","Maestro","Mestre","Meister","マスター"],"r4":["Grand Master","Grand Maître","Gran Maestro","Grão-Mestre","Großmeister","グランドマスター"],"bonus":["<b>Bonus bubble!</b> +5 coins.","<b>Bulle bonus !</b> +5 pièces.","<b>¡Burbuja extra!</b> +5 monedas.","<b>Bolha bônus!</b> +5 moedas.","<b>Bonusblase!</b> +5 Münzen.","<b>ボーナスバブル！</b> +5 コイン"],"stuck":["<b>Stuck from here.</b> Undo a step or retry the room.","<b>Bloqué d'ici.</b> Annule un pas ou rejoue la salle.","<b>Sin salida desde aquí.</b> Deshaz un paso o reinicia la sala.","<b>Sem saída daqui.</b> Desfaça um passo ou reinicie a sala.","<b>Von hier aus unlösbar.</b> Nimm einen Zug zurück oder starte neu.","<b>ここからは解けません。</b> 一手戻すか、やり直そう。"],"nohint":["No hint from this position. Undo a few steps.","Pas d'indice depuis cette position. Annule quelques pas.","No hay pista desde aquí. Deshaz unos pasos.","Sem dica nesta posição. Desfaça alguns passos.","Kein Tipp von hier. Nimm ein paar Züge zurück.","この位置ではヒントが出せません。数手戻そう。"],"need20":["You need <b>20 coins</b> for a hint.","Il te faut <b>20 pièces</b> pour un indice.","Necesitas <b>20 monedas</b> para una pista.","Você precisa de <b>20 moedas</b> para uma dica.","Du brauchst <b>20 Münzen</b> für einen Tipp.","ヒントには<b>20コイン</b>必要です。"],"hintm":["<b>{0} steps</b> to go at best. Follow the glowing button.","Encore <b>{0} pas</b> au mieux. Suis la touche qui brille.","Quedan <b>{0} pasos</b> como mínimo. Sigue el botón que brilla.","Faltam <b>{0} passos</b> no mínimo. Siga o botão que brilha.","Noch <b>{0} Züge</b> im besten Fall. Folge der leuchtenden Taste.","最短であと<b>{0}手</b>。光るボタンに従おう。"],"how1":["<b>▲ forward, ↶ ↷ turn.</b> Push the cubes onto the green pads, then reach the door.","<b>▲ avance, ↶ ↷ pivote.</b> Pousse les cubes sur les dalles vertes, puis rejoins la porte.","<b>▲ avanza, ↶ ↷ gira.</b> Empuja los cubos a las losas verdes y llega a la puerta.","<b>▲ avança, ↶ ↷ vira.</b> Empurre os cubos para as placas verdes e chegue à porta.","<b>▲ vorwärts, ↶ ↷ drehen.</b> Schiebe die Würfel auf die grünen Felder, dann zur Tür.","<b>▲で前進、↶ ↷で回転。</b> キューブを緑のパネルへ押して、扉へ向かおう。"],"how2":["<b>Push a cube into the pit</b> to get across.","<b>Pousse un cube dans la fosse</b> pour pouvoir passer.","<b>Empuja un cubo al foso</b> para poder pasar.","<b>Empurre um cubo para o buraco</b> para passar.","<b>Schiebe einen Würfel in die Grube</b>, um hinüberzukommen.","<b>キューブを穴に落として</b>渡ろう。"],"t3":["Perfect!","Parfait !","¡Perfecto!","Perfeito!","Perfekt!","パーフェクト！"],"t2":["Well played!","Bien joué !","¡Bien jugado!","Boa!","Gut gespielt!","ナイス！"],"t1":["Cleared!","Réussi !","¡Superada!","Concluída!","Geschafft!","クリア！"],"streak":["Streak: {0} days","Série : {0} j","Racha: {0} días","Série: {0} dias","Serie: {0} Tage","{0}日連続"],"b3":["The shortest path. Nothing to add.","Le chemin le plus court. Rien à redire.","El camino más corto. Nada que añadir.","O caminho mais curto. Nada a dizer.","Der kürzeste Weg. Besser geht es nicht.","最短ルート。文句なし。"],"b12":["Do it in {0} steps for 3 stars.","Refais-la en {0} pas pour les 3 étoiles.","Hazla en {0} pasos para las 3 estrellas.","Faça em {0} passos para 3 estrelas.","Schaffe es in {0} Zügen für 3 Sterne.","{0}手でクリアすると★3。"],"pay_t":["Open the whole palace","Ouvre tout le palais","Abre todo el palacio","Abra o palácio inteiro","Öffne den ganzen Palast","宮殿をすべて開こう"],"pay_s":["<b>60 rooms</b>, all 3 wings and <b>8 cubes</b> to collect. One purchase, no ads.","<b>60 salles</b>, les 3 ailes et les <b>8 cubes</b> de collection. Un seul achat, pas de pub.","<b>60 salas</b>, las 3 alas y los <b>8 cubos</b> de colección. Una sola compra, sin anuncios.","<b>60 salas</b>, as 3 alas e os <b>8 cubos</b> de coleção. Uma compra só, sem anúncios.","<b>60 Räume</b>, alle 3 Flügel und <b>8 Würfel</b> zum Sammeln. Ein Kauf, keine Werbung.","<b>60ルーム</b>、3つのウィング、<b>8種のキューブ</b>。買い切り、広告なし。"],"unlock":["Unlock","Débloquer","Desbloquear","Desbloquear","Freischalten","アンロック"],"soon":["Coming soon.","Bientôt disponible.","Próximamente.","Em breve.","Bald verfügbar.","近日公開"],"code_ph":["Unlock code","Code de déblocage","Código de desbloqueo","Código de desbloqueio","Freischaltcode","アンロックコード"],"code_bad":["That code isn't valid.","Ce code n'est pas valide.","Ese código no es válido.","Esse código não é válido.","Dieser Code ist ungültig.","コードが正しくありません。"],"code_yes":["<b>Full game unlocked.</b> Thank you!","<b>Jeu complet débloqué.</b> Merci !","<b>Juego completo desbloqueado.</b> ¡Gracias!","<b>Jogo completo desbloqueado.</b> Obrigado!","<b>Vollversion freigeschaltet.</b> Danke!","<b>製品版がアンロックされました。</b>ありがとう！"],"set":["Settings","Réglages","Ajustes","Ajustes","Einstellungen","設定"],"lang":["Language","Langue","Idioma","Idioma","Sprache","言語"],"sound":["Sound","Son","Sonido","Som","Ton","サウンド"],"vib":["Vibration","Vibration","Vibración","Vibração","Vibration","バイブ"],"havecode":["I have a code","J'ai un code","Tengo un código","Tenho um código","Ich habe einen Code","コードを持っている"],"n_or":["Honey","Miel","Miel","Mel","Honig","はちみつ"],"n_rose":["Strawberry","Fraise","Fresa","Morango","Erdbeere","いちご"],"n_glace":["Blueberry","Myrtille","Arándano","Mirtilo","Blaubeere","ブルーベリー"],"n_emeraude":["Mint","Menthe","Menta","Menta","Minze","ミント"],"n_amethyste":["Grape","Raisin","Uva","Uva","Traube","ぶどう"],"n_obsidienne":["Licorice","Réglisse","Regaliz","Alcaçuz","Lakritz","リコリス"],"n_chrome":["Milk","Lait","Leche","Leite","Milch","ミルク"],"n_holo":["Rainbow","Arc-en-ciel","Arcoíris","Arco-íris","Regenbogen","レインボー"]};
+let LG='en';
+const t=(k,...a)=>{let v=(TX[k]||[k])[LI.indexOf(LG)];a.forEach((x,i)=>v=v.split('{'+i+'}').join(x));return v};
+
 
 /*SOLVER*/
 const WORLDS=/*LEVELS*/;
 const LEVELS=WORLDS.flat(),NL=LEVELS.length,PER=WORLDS[0].length;
-const WN=[["Le Hall miel",'Pousse chaque cube sur une dalle verte. La porte s\'ouvre, rejoins-la.'],
-          ["La Galerie menthe",'Un cube poussé dans une fosse la comble : il devient un pont.'],
-          ['Le Salon framboise',"Plus de cubes, moins de place. Pense à l'ordre avant de pousser."]];
+const WN=[1,2,3].map(w=>({get 0(){return t('w'+w)},get 1(){return t('tip'+w)}}));
 const ACC=['or','emeraude','rubis'],CAPC=[0xFFD45E,0x6CF5C8,0xFF8DBB];
 
 const $=id=>document.getElementById(id);
@@ -243,10 +265,13 @@ const dstr=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(),today=()=>dst
 const streak=()=>S.dd===today()||S.dd===yest()?S.ds:0;
 const totalStars=()=>{let t=0;for(let i=0;i<NL;i++)t+=S.stars[i]||0;return t};
 const firstOpen=()=>{for(let i=0;i<NL;i++)if(!S.stars[i])return i;return -1};
-const rank=()=>{const t=totalStars();return t>=160?'Grand Maître':t>=110?'Maître':t>=60?'Architecte':t>=20?'Apprenti':'Visiteur'};
+const rank=()=>{const n=totalStars();return t('r'+(n>=160?4:n>=110?3:n>=60?2:n>=20?1:0))};
+const isFull=()=>FULL||S.full===1;
+const hsh=x=>{let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<x.length;i++){const c=x.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return 4294967296*(2097151&b)+(a>>>0)};
+LG=LANGS[S.lang]?S.lang:LI.includes((navigator.language||'en').slice(0,2).toLowerCase())?(navigator.language||'en').slice(0,2).toLowerCase():'en';
 
 /* ---------- son : tout est synthétisé, avec l'écho d'une grande salle ---------- */
-let ac,muted=false,padGain=null,aOff=0,master,wet,nbuf,foot=0;
+let ac,muted=!!S.mute,padGain=null,aOff=0,master,wet,nbuf,foot=0;
 function wire(){master=ac.createGain();master.gain.value=.9;master.connect(ac.destination);
   wet=ac.createGain();wet.gain.value=.3;const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=2600;wet.connect(lp);
   [[.113,.36],[.187,.28]].forEach(([d,f])=>{const dl=ac.createDelay(1),fb=ac.createGain();dl.delayTime.value=d;fb.gain.value=f;lp.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(master)});
@@ -287,10 +312,10 @@ const sfx={
   undo:()=>tone(700,.18,{v:.04,to:300,type:'triangle'}),
   hint:()=>{bell(1318,.5,.04);bell(1760,.6,.035,.1)},
   enter:()=>[0,1,2,3].forEach(i=>tone(300+i*90,.1,{v:.035,to:600+i*140,w:i*.07}))};
-const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+const buzz=p=>{try{S.vib!==0&&navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 
 /* ---------- scène 3D ---------- */
-const SKINS=[{id:'or',n:'Miel',c:0xFFC02E,p:0},{id:'rose',n:'Fraise',c:0xFF7D9C,p:80},{id:'glace',n:'Myrtille',c:0x4F9BFF,p:80},{id:'emeraude',n:'Menthe',c:0x35DFA0,p:150},
+const SKINS=[{id:'or',n:'Miel',c:0xFFAE0D,p:0},{id:'rose',n:'Fraise',c:0xFF7D9C,p:80},{id:'glace',n:'Myrtille',c:0x4F9BFF,p:80},{id:'emeraude',n:'Menthe',c:0x35DFA0,p:150},
   {id:'amethyste',n:'Raisin',c:0xA272FF,p:150},{id:'obsidienne',n:'Réglisse',c:0x4A3F7A,p:250},{id:'chrome',n:'Lait',c:0xFFF6FB,p:400},{id:'holo',n:'Arc-en-ciel',c:0xFF66CC,p:600,holo:1}];
 const app=$('app'),canvas=$('gl');
 let renderer,scene,camera,world,geoCube,skinMat,phys,floorMat,wallMat,capMat,brassMat,darkMat,colon,puffG,floorB,glowT,kLight,dust,curSkin=SKINS[0],ok3d=true;
@@ -323,7 +348,7 @@ try{
   // Nuage : blanc, ombré de rose vers le bas
   const fluted=x=>{const g=x.createLinearGradient(0,0,0,256);g.addColorStop(0,'#FFFFFF');g.addColorStop(1,'#F3D9FF');x.fillStyle=g;x.fillRect(0,0,256,256)};
   const soft=(c,o)=>phys(c,Object.assign({metalness:0,roughness:.3,clearcoat:.5,envMapIntensity:.6},o));
-  skinMat=soft(0xFFC02E,{roughness:.08,clearcoat:1,transparent:true,opacity:.93,envMapIntensity:1});   // gelée
+  skinMat=soft(0xFFC02E,{roughness:.08,clearcoat:1,transparent:true,opacity:.96,envMapIntensity:1.1});   // gelée
   floorMat=soft(0xffffff,{map:tex(marble)});
   wallMat=soft(0xffffff,{map:tex(fluted),roughness:.8,clearcoat:0,envMapIntensity:.3});
   capMat=soft(CAPC[0],{roughness:.15,clearcoat:1});brassMat=soft(0xFF9CC8);darkMat=soft(0xFBF4FF,{roughness:.95,clearcoat:0,envMapIntensity:.25});colon=new THREE.Group();scene.add(colon);
@@ -371,7 +396,7 @@ function kubiUpdate(dt){
   k.hands.forEach((h,i)=>{h.position.y=.45+hy+Math.sin(T*3+i)*.03;h.position.z=.05+k.push*.3});
 }
 if(ok3d){try{kubi=makeKubi()}catch(e){}}
-function applySkin(id){curSkin=SKINS.find(s=>s.id==id)||SKINS[0];if(!ok3d)return;skinMat.color.setHex(curSkin.c).convertSRGBToLinear();skinMat.emissive.copy(skinMat.color).multiplyScalar(.1)}
+function applySkin(id){curSkin=SKINS.find(s=>s.id==id)||SKINS[0];if(!ok3d)return;skinMat.color.setHex(curSkin.c).convertSRGBToLinear();skinMat.emissive.copy(skinMat.color).multiplyScalar(.2)}
 applySkin(S.skin);
 
 const tweens=[];
@@ -445,7 +470,7 @@ function refresh(silent){
     B.ring.material.color.setHex(open?0x2FD6A0:0xFF5C8A).convertSRGBToLinear();B.ring.material.emissive.setHex(open?0x0d6a4a:0x7a1008);B.beam.visible=open}
   if(!silent){if(n>B.cov)sfx.plate();if(open&&!B.open)sfx.open()}
   B.cov=n;B.open=open;
-  $('mv').textContent=G.moves;if(B.par){const st=G.moves<=B.par?3:G.moves<=Math.ceil(B.par*1.4)?2:1;$('mvStars').innerHTML='★'.repeat(st)+'<u>'+'★'.repeat(3-st)+'</u>'}else $('mvStars').textContent='';$('plates').textContent=`Dalles ${n}/${L.nPlates}`;$('bUndo').disabled=!hist.length;$('bReset').disabled=!hist.length;drawMini();
+  $('mv').textContent=G.moves;if(B.par){const st=G.moves<=B.par?3:G.moves<=Math.ceil(B.par*1.4)?2:1;$('mvStars').innerHTML='★'.repeat(st)+'<u>'+'★'.repeat(3-st)+'</u>'}else $('mvStars').textContent='';$('plates').textContent=t('plates',n,L.nPlates);$('bUndo').disabled=!hist.length;$('bReset').disabled=!hist.length;drawMini();
 }
 let hist=[],busy=false,queued=null,hintDir=null;
 const jiggle=(m,a)=>{if(ok3d)tw(.5,e=>{const q=Math.sin(e*PI*4)*(1-e)*(a||.2);m.scale.set(.9*(1+q),.9*(1-q),.9*(1+q))},{ease:lin})};
@@ -467,7 +492,7 @@ function step(d,keepFace){
     if(ok3d){const m=bx.mesh,x0=B.X(q),z0=B.Z(q);tw(.16,e=>m.position.set(x0+dc*e,.44,z0+dr*e),{ease:lin,done:()=>{jiggle(m);if(sink){sfx.sink();shake=.22;puffs(10,B.X(r),.1,B.Z(r),{cols:[0xffffff,0xBFE8FF],s:.07,up:2.2,v:1.4,g:-.6,life:.9});tw(.22,e=>m.position.y=.44-.86*e)}}})}
   }else{hist.push(snap());sfx.step();puffs(2,B.X(from),.06,B.Z(from),{s:.06,up:.6,v:.7,life:.4})}
   G.p=q;G.moves++;busy=true;
-  const fin=()=>{busy=false;refresh();if(B.bonus&&G.p===B.bonus.cell){const o=B.bonus;B.bonus=null;if(ok3d){world.remove(o.mesh);ring(B.X(G.p),B.Z(G.p),0xFFD45E);puffs(12,B.X(G.p),.6,B.Z(G.p),{cols:[0xFFD45E,0xffffff],up:3,v:2.4,s:.06,life:.8})}S.gems[lvl]=1;save();addCoins(5);say('<b>Bulle bonus !</b> +5 pièces.','ok')}if(G.p===L.exit&&B.open)return win();if(queued){const x=queued;queued=null;step(x[0],x[1])}};
+  const fin=()=>{busy=false;refresh();if(B.bonus&&G.p===B.bonus.cell){const o=B.bonus;B.bonus=null;if(ok3d){world.remove(o.mesh);ring(B.X(G.p),B.Z(G.p),0xFFD45E);puffs(12,B.X(G.p),.6,B.Z(G.p),{cols:[0xFFD45E,0xffffff],up:3,v:2.4,s:.06,life:.8})}S.gems[lvl]=1;save();addCoins(5);say(t('bonus'),'ok')}if(G.p===L.exit&&B.open)return win();if(queued){const x=queued;queued=null;step(x[0],x[1])}};
   if(ok3d&&kubi){const x0=B.X(from),z0=B.Z(from);tw(.16,e=>kubi.g.position.set(x0+dc*e,Math.sin(e*PI)*.1,z0+dr*e),{ease:lin,done:fin})}else setTimeout(fin,60);
 }
 function turn(s){if(state!=='play'||busy)return;G.face=(G.face+s+4)%4;sfx.turn();if(kubi)kubi.lean=s*.4;drawMini();showHint()}
@@ -480,15 +505,14 @@ function say(html,cls){$('fb').className='fb '+(cls||'');$('fb').innerHTML=html}
 function hint(){
   if(state!=='play'||busy)return;
   const res=solve(B.L,{p:G.p,boxes:B.boxes.filter(b=>!b.sunk).map(b=>b.cell),filled:G.filled},400000);
-  if(res===false)return say('<b>Bloqué d\'ici.</b> Annule un pas ou rejoue la salle.','bad');
-  if(res===null)return say('Pas d\'indice depuis cette position. Annule quelques pas.');
-  if(S.coins<20)return say('Il te faut <b>20 pièces</b> pour un indice.');
+  if(res===false)return say(t('stuck'),'bad');
+  if(res===null)return say(t('nohint'));
+  if(S.coins<20)return say(t('need20'));
   S.coins-=20;save();drawCoins();sfx.hint();hintDir=res.path[0];showHint();
-  say(`Encore <b>${res.path.length} pas</b> au mieux. Suis la touche qui brille.`);
+  say(t('hintm',res.path.length));
 }
-const VIEWS={tp:'3ᵉ personne',fp:'1ʳᵉ personne',plan:'plan'};
 function applyView(){
-  $('bView').textContent='Vue : '+VIEWS[S.view];const plan=S.view==='plan';
+  $('bView').textContent=t('view',t('v_'+S.view));const plan=S.view==='plan';
   const g={U:'▲',D:'▼',L:plan?'◀':'↶',R:plan?'▶':'↷'};document.querySelectorAll('.dpad [data-d]').forEach(b=>b.textContent=g[b.dataset.d]);
   $('mini').hidden=plan;camSnap=true;showHint();
 }
@@ -500,7 +524,7 @@ function frame(now){
   const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;
   for(let i=tweens.length-1;i>=0;i--){const w=tweens[i];w.t+=dt;if(w.t<0)continue;const k=Math.min(1,w.t/w.dur);w.fn(w.ease(k));if(k>=1){tweens.splice(i,1);w.done&&w.done()}}
   if(ok3d){
-    if(curSkin.holo){skinMat.color.setHSL((T*.12)%1,.9,.55);skinMat.emissive.copy(skinMat.color).multiplyScalar(.1)}
+    if(curSkin.holo){skinMat.color.setHSL((T*.12)%1,.9,.55);skinMat.emissive.copy(skinMat.color).multiplyScalar(.2)}
     if(B&&B.beam)B.beam.material.opacity=.2+Math.sin(T*4)*.07;
     for(let i=parts.length-1;i>=0;i--){const m=parts[i],u=m.userData;u.v[1]-=u.g*dt;m.position.x+=u.v[0]*dt;m.position.y+=u.v[1]*dt;m.position.z+=u.v[2]*dt;m.rotation.x+=u.w[0]*dt;m.rotation.y+=u.w[1]*dt;u.life-=dt;
       if(u.life<.4)m.scale.multiplyScalar(.9);if(u.life<=0){scene.remove(m);parts.splice(i,1)}}
@@ -533,68 +557,68 @@ function frame(now){
 }
 
 /* ---------- interface ---------- */
-const SCREENS=['home','map','skins','intro','pay'];
-function show(id){SCREENS.forEach(s=>$(s).hidden=s!==id);app.classList.toggle('playing',!id);$('foot').hidden=true;$('mute').hidden=id==='map'||id==='skins'}
+const SCREENS=['home','map','skins','intro','pay','set'];
+function show(id){SCREENS.forEach(s=>$(s).hidden=s!==id);app.classList.toggle('playing',!id);$('foot').hidden=true;$('mute').hidden=id==='map'||id==='skins'||id==='set'}
 const setAccent=w=>{app.style.setProperty('--c',`var(--${ACC[w]})`);app.style.setProperty('--glow',`var(--halo-${ACC[w]})`);if(ok3d)capMat.color.setHex(CAPC[w]).convertSRGBToLinear()};
 function drawCoins(){['coinsHud','hCoins','sCoins'].forEach(i=>$(i).textContent=S.coins)}
 function addCoins(n){if(!n)return;S.coins+=n;drawCoins();sfx.coin();const f=document.createElement('i');f.className='float';f.textContent='+'+n;$('scBox').appendChild(f);setTimeout(()=>f.remove(),1200)}
 function showcase(n,z){zone=z;state='menu';hist=[];buildBoard(parseLevel(LEVELS[n].g),true);cam.spin=.22}
 function goHome(){
   const n=firstOpen(),w=Math.min(2,(n<0?NL-1:n)/PER|0);show('home');setAccent(w);applySkin(S.skin);drawCoins();
-  $('hStars').textContent=`★ ${totalStars()}/${NL*3}`;$('hRank').textContent=rank();
-  $('play').textContent=n<0?'Rejouer une salle':n?`Salle ${n+1}`:'Entrer';
-  $('tMapS').textContent=`${S.stars.filter(Boolean).length}/${NL} ouvertes`;
-  const done=S.dd===today();$('tDaily').classList.toggle('new',!done);$('tDailyS').textContent=done?`Fait · série ${streak()} j`:'+50 pièces';
-  $('tSkinsS').textContent=`${S.owned.length}/8 cubes`;$('hProg').style.width=(S.stars.filter(Boolean).length/NL*100)+'%';
+  $('hStars').textContent=`★ ${totalStars()}/${NL*3}`;$('hRank').textContent=rank();$('mute').classList.toggle('off',muted);
+  $('play').textContent=n<0?t('replay'):n?t('room',n+1):t('enter');
+  $('tMapS').textContent=t('opened',S.stars.filter(Boolean).length,NL);
+  const done=S.dd===today();$('tDaily').classList.toggle('new',!done);$('tDailyS').textContent=done?t('daily_d',streak()):t('daily_r');
+  $('tSkinsS').textContent=t('cubes',S.owned.length);$('hProg').style.width=(S.stars.filter(Boolean).length/NL*100)+'%';
   showcase(n<0?NL-1:n,$('zHome'));
 }
 function openMap(){
   show('map');zone=null;state='menu';$('mStars').textContent=`★ ${totalStars()}/${NL*3}`;const cur=firstOpen();
-  $('mapList').innerHTML=WN.map((l,w)=>`<div class="world" style="--c:var(--${ACC[w]})"><h3 style="color:var(--c)">Aile ${w+1} · ${l[0]}</h3><div class="lvs">${
-    Array.from({length:PER},(_,d)=>{const n=w*PER+d,st=S.stars[n]||0,open=n==0||S.stars[n-1]>0,lock=!FULL&&n>=FREE;
-      return `<button class="lv${n==cur?' cur':''}" data-n="${n}" ${open||lock?'':'disabled'}>${n+1}<small>${lock?'complet':'★'.repeat(st)}</small></button>`}).join('')}</div></div>`).join('');
+  $('mapList').innerHTML=WN.map((l,w)=>`<div class="world" style="--c:var(--${ACC[w]})"><h3 style="color:var(--c)">${t('wing',w+1)} · ${l[0]}</h3><div class="lvs">${
+    Array.from({length:PER},(_,d)=>{const n=w*PER+d,st=S.stars[n]||0,open=n==0||S.stars[n-1]>0,lock=!isFull()&&n>=FREE;
+      return `<button class="lv${n==cur?' cur':''}" data-n="${n}" ${open||lock?'':'disabled'}>${n+1}<small>${lock?t('lk'):'★'.repeat(st)}</small></button>`}).join('')}</div></div>`).join('');
 }
 let skSel='or';
 function openSkins(){show('skins');skSel=S.skin;showcase(Math.max(0,firstOpen()),$('zSkin'));drawSkins()}
 function drawSkins(){
   applySkin(skSel);drawCoins();
   $('skinList').innerHTML=SKINS.map(k=>{const own=S.owned.includes(k.id),hex='#'+k.c.toString(16).padStart(6,'0');
-    return `<button class="sk${k.id==skSel?' sel':''}" data-id="${k.id}"><i style="background:${k.holo?'conic-gradient(#f6c,#fc6,#6f9,#6cf,#c6f,#f6c)':hex}"></i>${k.n}<small>${k.id==S.skin?'Équipé':own?'Acquis':k.p}</small></button>`}).join('');
+    return `<button class="sk${k.id==skSel?' sel':''}" data-id="${k.id}"><i style="background:${k.holo?'conic-gradient(#f6c,#fc6,#6f9,#6cf,#c6f,#f6c)':hex}"></i>${t('n_'+k.id)}<small>${k.id==S.skin?t('equipped'):own?t('owned'):k.p}</small></button>`}).join('');
   const k=SKINS.find(s=>s.id==skSel),own=S.owned.includes(k.id),b=$('skinAct');
-  if(k.id==S.skin){b.textContent='Équipé';b.disabled=true}
-  else if(own){b.textContent='Équiper';b.disabled=false}
-  else if(!FULL&&k.p>80){b.textContent='Jeu complet';b.disabled=false}
-  else if(S.coins>=k.p){b.textContent=`Acheter · ${k.p}`;b.disabled=false}
-  else{b.textContent=`Il manque ${k.p-S.coins} pièces`;b.disabled=true}
+  if(k.id==S.skin){b.textContent=t('equipped');b.disabled=true}
+  else if(own){b.textContent=t('equip');b.disabled=false}
+  else if(!isFull()&&k.p>80){b.textContent=t('full');b.disabled=false}
+  else if(S.coins>=k.p){b.textContent=t('buyc',k.p);b.disabled=false}
+  else{b.textContent=t('miss',k.p-S.coins);b.disabled=true}
 }
 function paywall(){show('pay');setAccent(0);showcase(0,$('zPay'));if(BUY_URL){$('buy').href=BUY_URL;$('buy').hidden=false;$('soon').hidden=true}}
 let introCb=null;
-function intro(w,n,cb){setAccent(w);show('intro');$('inE').textContent='Aile '+(w+1);$('inT').textContent=WN[w][0];$('inTip').innerHTML='<b>Kubi :</b> « '+WN[w][1]+' »';introCb=cb;showcase(n,$('zIntro'))}
+function intro(w,n,cb){setAccent(w);show('intro');$('inE').textContent=t('wing',w+1);$('inT').textContent=WN[w][0];$('inTip').innerHTML='<b>Kubi :</b> « '+WN[w][1]+' »';introCb=cb;showcase(n,$('zIntro'))}
 
 /* ---------- partie ---------- */
 let state='menu',mode='level',lvl=0,after=null;
-function startLevel(n){if(!FULL&&n>=FREE)return paywall();mode='level';lvl=n;const w=n/PER|0,go=()=>play(n);n%PER==0&&!S.stars[n]?intro(w,n,go):go()}
+function startLevel(n){if(!isFull()&&n>=FREE)return paywall();mode='level';lvl=n;const w=n/PER|0,go=()=>play(n);n%PER==0&&!S.stars[n]?intro(w,n,go):go()}
 function dailyIndex(){const d=new Date(),seed=d.getFullYear()*372+d.getMonth()*31+d.getDate();return 8+(seed*7919)%(NL-8)}
 function startDaily(){if(S.dd===today())return;mode='daily';lvl=dailyIndex();play(lvl)}
 function play(n){
   const w=Math.min(2,n/PER|0);show(null);zone=$('stage');setAccent(w);hist=[];busy=false;queued=null;hintDir=null;ambience();sfx.enter();
   buildBoard(parseLevel(LEVELS[n].g),true,mode=='level'?n:null);B.par=LEVELS[n].par;refresh(true);state='play';camYaw=YAW[0];applyView();
   if(ok3d&&!RM&&S.view!=='plan'){introT=1.5;camSnap=false;cp.set(B.rad*1.6+2,B.rad*2+5,B.rad*1.9+3);cl.set(0,0,0)}   // la caméra plonge vers Kubi
-  $('lvlN').textContent=mode=='daily'?'Défi du jour':'Salle '+(n+1);$('lvlT').textContent=WN[w][0];$('par').textContent=S.best[n]&&mode!='daily'?`record ${S.best[n]}`:'pas';
+  $('lvlN').textContent=mode=='daily'?t('daily'):t('room',n+1);$('lvlT').textContent=WN[w][0];$('par').textContent=S.best[n]&&mode!='daily'?t('best',S.best[n]):t('steps');
   drawCoins();$('pad').hidden=false;$('foot').hidden=true;
-  say(n==0?'<b>▲ avance, ↶ ↷ pivote.</b> Pousse les cubes sur les dalles vertes, puis rejoins la porte.':n==PER?'<b>Pousse un cube dans la fosse</b> pour pouvoir passer.':'');
+  say(n==0?t('how1'):n==PER?t('how2'):'');
 }
 function win(){
   state='done';const n=lvl,par=LEVELS[n].par,mv=G.moves,st=mv<=par?3:mv<=Math.ceil(par*1.4)?2:1;let gain=0;
   setMood('happy');sfx.win();buzz([30,40,30]);for(let k=0;k<st;k++)sfx.star(k);
   if(ok3d){confetti(B.X(G.p),B.Z(G.p));ring(B.X(G.p),B.Z(G.p),0xFFD45E);B.boxes.forEach((b,k)=>{if(!b.sunk)tw(.01,()=>{},{delay:.12*k,done:()=>jiggle(b.mesh,.32)})})}
-  if(mode=='daily'){S.ds=(S.dd===yest()?S.ds:0)+1;S.dd=today();gain=50;$('next').textContent='Menu';after=goHome;$('menu').hidden=true}
+  if(mode=='daily'){S.ds=(S.dd===yest()?S.ds:0)+1;S.dd=today();gain=50;$('next').textContent=t('menu');after=goHome;$('menu').hidden=true}
   else{const first=!S.stars[n];gain=first?10*st:st>(S.stars[n]||0)?5*(st-S.stars[n]):0;S.stars[n]=Math.max(S.stars[n]||0,st);S.best[n]=Math.min(S.best[n]||999,mv);
-    const lock=!FULL&&n+1>=FREE;$('next').textContent=n+1>=NL?'Terminé':lock?'Jeu complet':'Salle suivante';after=n+1>=NL?goHome:()=>startLevel(n+1);$('menu').hidden=false}
+    const lock=!isFull()&&n+1>=FREE;$('next').textContent=n+1>=NL?t('done'):lock?t('full'):t('next');after=n+1>=NL?goHome:()=>startLevel(n+1);$('menu').hidden=false}
   save();addCoins(gain);$('pad').hidden=true;$('foot').hidden=false;say('');
-  $('wE').textContent=mode=='daily'?'Défi du jour':'Salle '+(n+1);$('wT').textContent=st==3?'Parfait !':st==2?'Bien joué !':'Réussi !';
+  $('wE').textContent=mode=='daily'?t('daily'):t('room',n+1);$('wT').textContent=t('t'+st);
   $('wS').innerHTML='<i>★</i>'.repeat(st)+'<u>'+'★'.repeat(3-st)+'</u>';$('wM').textContent=mv;$('wP').textContent=par;$('wC').textContent='+'+gain;
-  $('wB').textContent=mode=='daily'?`Série : ${S.ds} j`:st==3?'Le chemin le plus court. Rien à redire.':`Refais-la en ${par} pas pour les 3 étoiles.`;
+  $('wB').textContent=mode=='daily'?t('streak',S.ds):st==3?t('b3'):t('b12',par);
 }
 
 $('play').onclick=()=>{sfx.tap();const n=firstOpen();n<0?openMap():startLevel(n)};
@@ -615,9 +639,20 @@ window.addEventListener('keydown',e=>{const k={ArrowUp:'U',ArrowRight:'R',ArrowD
 $('mapList').onclick=e=>{const b=e.target.closest('.lv');if(b&&!b.disabled){sfx.tap();startLevel(+b.dataset.n)}};
 $('skinList').onclick=e=>{const b=e.target.closest('.sk');if(b){sfx.tap();skSel=b.dataset.id;drawSkins()}};
 $('skinAct').onclick=()=>{const k=SKINS.find(s=>s.id==skSel);
-  if(!S.owned.includes(k.id)){if(!FULL&&k.p>80)return paywall();if(S.coins<k.p)return;S.coins-=k.p;S.owned.push(k.id);sfx.coin();burst(18,0,1,0)}
+  if(!S.owned.includes(k.id)){if(!isFull()&&k.p>80)return paywall();if(S.coins<k.p)return;S.coins-=k.p;S.owned.push(k.id);sfx.coin();burst(18,0,1,0)}
   S.skin=k.id;save();drawSkins()};
-$('mute').onclick=()=>{muted=!muted;$('mute').classList.toggle('off',muted)};
+$('mute').onclick=()=>{muted=!muted;S.mute=muted?1:0;save();$('mute').classList.toggle('off',muted)};
+// Réglages : langue, son, vibration, code de déblocage
+function applyLang(){document.documentElement.lang=LG;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=t(e.dataset.t));$('code').placeholder=t('code_ph')}
+function drawSet(){$('langList').innerHTML=LI.map(l=>`<button class="pill${l==LG?' sel':''}" data-l="${l}">${LANGS[l]}</button>`).join('');
+  $('tSound').textContent=t('sound')+(muted?'  ✕':'  ✓');$('tVib').textContent=t('vib')+(S.vib===0?'  ✕':'  ✓');$('codeBox').hidden=isFull();if(isFull()){$('codeMsg').className='fb ok';$('codeMsg').innerHTML=t('code_yes')}}
+function openSet(){show('set');zone=null;state='menu';$('codeMsg').innerHTML='';drawSet()}
+$('bSet').onclick=$('toCode').onclick=()=>{sfx.tap();openSet()};
+$('langList').onclick=e=>{const b=e.target.closest('[data-l]');if(b){sfx.tap();LG=S.lang=b.dataset.l;save();applyLang();drawSet()}};
+$('tSound').onclick=()=>{$('mute').onclick();sfx.tap();drawSet()};
+$('tVib').onclick=()=>{S.vib=S.vib===0?1:0;save();buzz(30);sfx.tap();drawSet()};
+$('codeOk').onclick=()=>{const c=$('code').value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(hsh('kubi'+c)===CODE_HASH){S.full=1;save();sfx.win();buzz([30,40,30]);drawSet()}else{sfx.bump();$('codeMsg').className='fb bad';$('codeMsg').innerHTML='<b>'+t('code_bad')+'</b>'}};
+applyLang();
 goHome();requestAnimationFrame(frame);
 if(location.hash==='#test')window.__t={S,step,input,goHome,startLevel,play,hint,undo,get G(){return G},get state(){return state},sfx,ambience,music,setAudio:(c,o)=>{ac=c;aOff=o||0;padGain=null;wire()},setOff:v=>{aOff=v},get B(){return B},get kubi(){return kubi},setFace:f=>{G.face=f},solveNow:()=>solve(B.L,{p:G.p,boxes:B.boxes.filter(b=>!b.sunk).map(b=>b.cell),filled:G.filled},400000),busy:()=>busy,LEVELS,DIRS};
 })();
