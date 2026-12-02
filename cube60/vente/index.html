@@ -1,0 +1,148 @@
+<title>Kubi Palace</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap">
+<style>
+/* Layout : le ciel du jeu sur toute la page. En haut, le titre et le film dans un téléphone côte à côte ; dessous, trois atouts, les captures qui défilent, puis l'achat en trois gestes. */
+:root{
+  color-scheme:dark;
+  --nuit:#2E2270; --ciel:#4B3FC4; --lilas:#8A62E2; --rose:#FF9CC8;
+  --blanc:#FFFFFF; --brume:#EDE6FF; --miel:#FFD45E; --peche:#FF9A76; --menthe:#6CF5C8;
+  --verre:rgba(70,48,170,.5); --trait:rgba(255,255,255,.5);
+  --display:"Fredoka","Hiragino Maru Gothic ProN","Yu Gothic","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--ciel) 0,var(--lilas) 38%,var(--rose) 100%) var(--ciel);color:var(--blanc);font:700 17px/1.5 var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:64px}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blanc);outline-offset:3px}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--display)}
+.brand img{width:40px;height:40px;border-radius:50%;border:2px solid var(--trait)}
+select{font:700 15px var(--body);color:var(--blanc);background:var(--verre);border:1.5px solid var(--trait);border-radius:999px;padding:8px 14px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
+.hero>div{min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.logo{font:700 clamp(64px,13vw,128px)/.9 var(--display);text-shadow:0 5px 0 #C9B6FF,0 12px 0 rgba(46,34,112,.45),0 22px 34px rgba(46,34,112,.5)}
+.logo span{display:inline-block;animation:jelly 2.6s ease-in-out infinite}
+.logo span:nth-child(2){animation-delay:.14s}.logo span:nth-child(3){animation-delay:.28s}.logo span:nth-child(4){animation-delay:.42s}
+.logo small{display:block;font-size:.42em;letter-spacing:.3em;color:var(--miel);text-shadow:0 4px 0 rgba(46,34,112,.45);margin-top:.25em}
+.lead{font-size:clamp(19px,2.4vw,24px);line-height:1.4;max-width:24em;text-wrap:balance;text-shadow:0 2px 10px rgba(46,34,112,.6)}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-grid;place-items:center;min-height:60px;padding:0 30px;border-radius:30px;font:700 20px var(--display);text-decoration:none;transition:scale .16s cubic-bezier(.3,1.9,.5,1)}
+.btn:active{scale:1.06 .9}
+.btn.gold{color:var(--nuit);background:linear-gradient(180deg,#FFF3B8,var(--miel) 50%,var(--peche));box-shadow:0 6px 0 #E07A5C,0 20px 28px -10px rgba(255,140,120,.9),inset 0 3px 0 rgba(255,255,255,.75)}
+.btn.glass{background:linear-gradient(180deg,rgba(156,128,255,.85),rgba(88,60,196,.9));border:1.5px solid var(--trait);box-shadow:0 6px 0 rgba(42,28,122,.95),0 18px 24px -10px rgba(34,18,104,.75),inset 0 2px 0 rgba(255,255,255,.45)}
+.btn[aria-disabled=true]{opacity:.75;cursor:default}
+.note{font-size:15px;color:var(--brume)}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/16;border-radius:38px;border:8px solid #fff;overflow:hidden;background:var(--nuit);box-shadow:0 12px 0 rgba(42,28,122,.6),0 40px 60px -20px rgba(20,10,80,.8);rotate:3deg}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.feats li{padding:22px;border-radius:28px;background:var(--verre);border:1.5px solid var(--trait);box-shadow:0 8px 0 rgba(42,28,122,.55),inset 0 2px 0 rgba(255,255,255,.3)}
+.feats b{display:block;font:700 44px/1 var(--display);color:var(--miel);font-variant-numeric:tabular-nums}
+.feats h3{font:600 21px var(--display);margin:6px 0 4px}
+.feats p{font-size:16px;color:var(--brume)}
+
+h2{font:700 clamp(28px,4.5vw,40px)/1.1 var(--display);text-wrap:balance;text-shadow:0 4px 0 rgba(46,34,112,.4)}
+section{display:flex;flex-direction:column;gap:22px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;min-width:0}
+.shots img{flex:none;width:min(230px,62vw);aspect-ratio:9/16;border-radius:26px;border:5px solid #fff;scroll-snap-align:center;box-shadow:0 10px 0 rgba(42,28,122,.5);background:var(--nuit)}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;font-size:17px}
+.steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;font:700 22px var(--display);color:var(--nuit);background:var(--menthe);box-shadow:0 5px 0 rgba(42,28,122,.6)}
+.buy{align-items:center;text-align:center;padding:34px 20px;border-radius:36px;background:linear-gradient(180deg,rgba(104,78,214,.92),rgba(62,42,160,.94));border:2px solid var(--trait);box-shadow:0 10px 0 rgba(42,28,122,.9),0 34px 44px -16px rgba(20,10,80,.8)}
+.buy p{max-width:30em;color:var(--brume)}
+footer{text-align:center;font-size:14px;color:var(--nuit)}
+@keyframes jelly{0%,58%,100%{transform:none}68%{transform:scale(1.2,.78) translateY(8%)}80%{transform:scale(.9,1.16) translateY(-12%)}91%{transform:scale(1.05,.96)}}
+@media (max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{align-items:center;text-align:center}.cta{justify-content:center}.phone{rotate:0deg}.wrap{gap:48px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><img src="site/kubi.png" alt="" width="40" height="40">Kubi Palace</div>
+    <select id="lang" aria-label="Language"></select>
+  </header>
+
+  <main style="display:contents">
+  <div class="hero">
+    <div>
+      <h1 class="logo" aria-label="Kubi Palace"><span>K</span><span>U</span><span>B</span><span>I</span><small>PALACE</small></h1>
+      <p class="lead" data-t="lead"></p>
+      <div class="cta">
+        <a class="btn gold" id="demo" target="_blank" rel="noopener" data-t="demo"></a>
+        <a class="btn glass" id="buy" target="_blank" rel="noopener" data-t="buy"></a>
+      </div>
+      <p class="note" data-t="note"></p>
+    </div>
+    <div class="phone"><video src="site/promo.mp4" poster="site/s2.jpg" autoplay muted loop playsinline></video></div>
+  </div>
+
+  <ul class="feats">
+    <li><b>60</b><h3 data-t="f1"></h3><p data-t="f1d"></p></li>
+    <li><b>3</b><h3 data-t="f2"></h3><p data-t="f2d"></p></li>
+    <li><b>0</b><h3 data-t="f3"></h3><p data-t="f3d"></p></li>
+  </ul>
+
+  <section>
+    <h2 data-t="look"></h2>
+    <div class="shots" id="shots" tabindex="0">
+      <img src="site/s1.jpg" alt="" loading="lazy"><img src="site/s2.jpg" alt="" loading="lazy"><img src="site/s3.jpg" alt="" loading="lazy"><img src="site/s4.jpg" alt="" loading="lazy"><img src="site/s5.jpg" alt="" loading="lazy"><img src="site/s6.jpg" alt="" loading="lazy">
+    </div>
+  </section>
+
+  <section class="buy">
+    <h2 data-t="how"></h2>
+    <ol class="steps" style="text-align:left;width:100%">
+      <li data-t="h1"></li><li data-t="h2"></li><li data-t="h3"></li>
+    </ol>
+    <a class="btn gold" id="buy2" target="_blank" rel="noopener" data-t="buy"></a>
+    <p data-t="once"></p>
+  </section>
+  </main>
+  <footer>Kubi Palace · <span data-t="foot"></span></footer>
+</div>
+
+<script>
+/* À régler : BUY = ta page de paiement (vide = « bientôt disponible ») ; DEMO = le lien du jeu. */
+const BUY='', DEMO='https://claude.ai/artifact/PP4f99nw6XPxZ9L9jtb5Lj';
+const LANGS={en:'English',fr:'Français',es:'Español',pt:'Português',de:'Deutsch',ja:'日本語'},LI=Object.keys(LANGS);
+// Chaque texte dans l'ordre en, fr, es, pt, de, ja
+const TX={
+lead:["A palace in the clouds, 60 locked rooms and one small robot. Push the jelly cubes, open the doors.","Un palais dans les nuages, 60 salles verrouillées et un petit robot. Pousse les cubes de gelée, ouvre les portes.","Un palacio en las nubes, 60 salas cerradas y un pequeño robot. Empuja los cubos de gelatina y abre las puertas.","Um palácio nas nuvens, 60 salas trancadas e um pequeno robô. Empurre os cubos de gelatina e abra as portas.","Ein Palast in den Wolken, 60 verschlossene Räume und ein kleiner Roboter. Schiebe die Wackelwürfel, öffne die Türen.","雲の上の宮殿、閉ざされた60のルーム、小さなロボット。ゼリーキューブを押して扉を開こう。"],
+demo:["Play the free demo","Jouer à la démo gratuite","Jugar la demo gratis","Jogar a demo grátis","Kostenlose Demo spielen","無料デモで遊ぶ"],
+buy:["Get the full game","Acheter le jeu complet","Comprar el juego completo","Comprar o jogo completo","Vollversion kaufen","製品版を購入"],
+soon:["Full game coming soon","Jeu complet bientôt disponible","Juego completo próximamente","Jogo completo em breve","Vollversion bald verfügbar","製品版は近日公開"],
+note:["12 rooms free, right in your browser. Nothing to install.","12 salles gratuites, dans ton navigateur. Rien à installer.","12 salas gratis, en tu navegador. Sin instalar nada.","12 salas grátis, no seu navegador. Nada para instalar.","12 Räume gratis, direkt im Browser. Keine Installation.","12ルーム無料、ブラウザですぐ遊べます。インストール不要。"],
+f1:["verified rooms","salles vérifiées","salas comprobadas","salas verificadas","geprüfte Räume","検証済みルーム"],
+f1d:["Every room has a solution, and the game knows the shortest one. Beat it for three stars.","Chaque salle a une solution, et le jeu connaît la plus courte. Égale-la pour trois étoiles.","Cada sala tiene solución y el juego conoce la más corta. Iguálala para tres estrellas.","Cada sala tem solução e o jogo conhece a mais curta. Iguale-a para três estrelas.","Jeder Raum ist lösbar, und das Spiel kennt den kürzesten Weg. Schaffe ihn für drei Sterne.","すべてのルームに解があり、ゲームは最短手を知っています。同じ手数で★3。"],
+f2:["ways to see","façons de voir","formas de ver","formas de ver","Blickwinkel","つの視点"],
+f2d:["Behind the robot, through its eyes, or from above to plan every push.","Derrière le robot, à travers ses yeux, ou vu du dessus pour tout prévoir.","Detrás del robot, a través de sus ojos o desde arriba para planearlo todo.","Atrás do robô, pelos olhos dele ou de cima para planejar tudo.","Hinter dem Roboter, durch seine Augen oder von oben, um jeden Zug zu planen.","ロボットの後ろから、ロボットの目線で、または真上から計画を立てて。"],
+f3:["ads, ever","pub, jamais","anuncios, nunca","anúncios, nunca","Werbung, nie","広告ゼロ"],
+f3d:["One purchase opens everything. No subscription, no timers, no pop-ups.","Un seul achat ouvre tout. Pas d'abonnement, pas de minuteur, pas de fenêtre surgissante.","Una sola compra lo abre todo. Sin suscripción, sin esperas, sin ventanas emergentes.","Uma compra só abre tudo. Sem assinatura, sem espera, sem pop-ups.","Ein Kauf öffnet alles. Kein Abo, keine Wartezeiten, keine Pop-ups.","一度の購入ですべて開放。サブスクなし、待ち時間なし、ポップアップなし。"],
+look:["A soft world with hard puzzles","Un monde tout doux, des casse-têtes corsés","Un mundo suave con acertijos difíciles","Um mundo macio com quebra-cabeças difíceis","Eine weiche Welt mit harten Rätseln","やわらかな世界、手ごわいパズル"],
+how:["Three taps to the full palace","Le palais complet en trois gestes","El palacio completo en tres pasos","O palácio completo em três passos","In drei Schritten zum ganzen Palast","3ステップで宮殿をすべて開放"],
+h1:["Buy the full game on the secure payment page.","Achète le jeu complet sur la page de paiement sécurisée.","Compra el juego completo en la página de pago segura.","Compre o jogo completo na página de pagamento segura.","Kaufe die Vollversion auf der sicheren Zahlungsseite.","安全な決済ページで製品版を購入。"],
+h2:["Your unlock code arrives right after payment.","Ton code de déblocage arrive juste après le paiement.","Tu código de desbloqueo llega justo después del pago.","Seu código de desbloqueio chega logo após o pagamento.","Dein Freischaltcode kommt direkt nach der Zahlung.","支払い後すぐにアンロックコードが届きます。"],
+h3:["In the game, open Settings, type the code. All 60 rooms open.","Dans le jeu, ouvre Réglages et tape le code. Les 60 salles s'ouvrent.","En el juego, abre Ajustes y escribe el código. Se abren las 60 salas.","No jogo, abra Ajustes e digite o código. As 60 salas se abrem.","Öffne im Spiel die Einstellungen und gib den Code ein. Alle 60 Räume öffnen sich.","ゲームの設定を開いてコードを入力。60ルームすべてが開きます。"],
+once:["One payment. Yours to keep, in six languages.","Un seul paiement. Le jeu est à toi, en six langues.","Un solo pago. El juego es tuyo, en seis idiomas.","Um pagamento só. O jogo é seu, em seis idiomas.","Eine Zahlung. Das Spiel gehört dir, in sechs Sprachen.","一度のお支払いで、6言語対応のゲームがあなたのものに。"],
+foot:["A logic game about a robot and some very polite jelly.","Un jeu de logique avec un robot et de la gelée très polie.","Un juego de lógica con un robot y gelatina muy educada.","Um jogo de lógica com um robô e gelatina muito educada.","Ein Logikspiel mit einem Roboter und sehr höflichem Wackelpudding.","ロボットと礼儀正しいゼリーのロジックパズル。"]
+};
+let lg='en';
+try{const s=localStorage.getItem('kubi.site.lang');const n=(navigator.language||'en').slice(0,2).toLowerCase();lg=LANGS[s]?s:LANGS[n]?n:'en'}catch(e){}
+const sel=document.getElementById('lang');
+sel.innerHTML=LI.map(l=>`<option value="${l}">${LANGS[l]}</option>`).join('');
+function draw(){
+  document.documentElement.lang=lg;sel.value=lg;const i=LI.indexOf(lg);
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=TX[e.dataset.t][i]);
+  document.getElementById('demo').href=DEMO;
+  ['buy','buy2'].forEach(id=>{const b=document.getElementById(id);if(BUY){b.href=BUY;b.removeAttribute('aria-disabled')}else{b.removeAttribute('href');b.setAttribute('aria-disabled','true');b.textContent=TX.soon[i]}});
+}
+sel.onchange=()=>{lg=sel.value;try{localStorage.setItem('kubi.site.lang',lg)}catch(e){}draw()};
+document.getElementById('shots').addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();e.currentTarget.scrollBy({left:(e.key=='ArrowRight'?1:-1)*250,behavior:'smooth'})}});
+draw();
+</script>
