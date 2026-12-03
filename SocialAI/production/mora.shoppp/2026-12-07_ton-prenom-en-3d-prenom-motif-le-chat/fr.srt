@@ -1,0 +1,100 @@
+1
+00:00:00,300 --> 00:00:03,224
+Ton prénom, plus le dessin que tu veux.
+
+2
+00:00:03,224 --> 00:00:04,973
+Ici : un chat.
+
+3
+00:00:05,700 --> 00:00:06,897
+Moi, c'est MorAI.
+
+4
+00:00:06,897 --> 00:00:09,222
+Aujourd'hui, le prénom d'exemple
+
+5
+00:00:09,222 --> 00:00:10,908
+c'est le mien.
+
+6
+00:00:11,000 --> 00:00:12,839
+Tout part d'un petit dessin.
+
+7
+00:00:12,839 --> 00:00:16,100
+Une tête, des oreilles, des moustaches.
+
+8
+00:00:17,600 --> 00:00:19,360
+On le pose à côté des lettres.
+
+9
+00:00:19,360 --> 00:00:21,820
+Et l'imprimante fait le reste.
+
+10
+00:00:23,000 --> 00:00:25,643
+D'abord la plaque, couche après couche.
+
+11
+00:00:25,643 --> 00:00:28,580
+Le fil fondu se dépose, tout fin.
+
+12
+00:00:31,000 --> 00:00:33,470
+Ensuite, les lettres.
+
+13
+00:00:33,470 --> 00:00:35,817
+M, O, R, A, I.
+
+14
+00:00:36,300 --> 00:00:38,502
+Et là, on change encore de fil.
+
+15
+00:00:38,502 --> 00:00:41,048
+De l'orange, pour le chat.
+
+16
+00:00:42,100 --> 00:00:43,491
+Les oreilles.
+
+17
+00:00:44,600 --> 00:00:45,818
+Les yeux.
+
+18
+00:00:46,400 --> 00:00:48,046
+Et les moustaches.
+
+19
+00:00:51,300 --> 00:00:54,760
+Et voilà. Un prénom, et son chat.
+
+20
+00:00:56,300 --> 00:00:58,803
+À gauche, le prénom tout simple.
+
+21
+00:00:58,803 --> 00:01:01,381
+À droite, avec le motif.
+
+22
+00:01:01,600 --> 00:01:03,448
+Et toi, tu mets quel dessin ?
+
+23
+00:01:03,448 --> 00:01:07,015
+Écris ton prénom et ton motif en
+commentaire.
+
+24
+00:01:08,300 --> 00:01:10,004
+C'est chez Mora Shoppp.
+
+25
+00:01:10,004 --> 00:01:11,519
+À bientôt !
