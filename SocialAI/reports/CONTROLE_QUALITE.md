@@ -34,7 +34,5 @@ _Généré le 2026-12-03_
 
 ## ✅ production/nafjsffnasf/2026-12-07_le-quiz-du-caddie-3-les-fausses-promos — statut qc_ok
 
-## ❌ production/nafjsffnasf/2026-12-09_la-regle-des-3-questions-en-promo — statut a_ecrire
-- pas de fichier .srt
-- vidéo non encore déposée (normal avant montage)
+## ✅ production/nafjsffnasf/2026-12-09_la-regle-des-3-questions-en-promo — statut qc_ok
 
