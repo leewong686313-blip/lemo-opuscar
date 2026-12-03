@@ -1,0 +1,8 @@
+backups/*.zip
+import/done/*.csv
+import/*.csv
+**/*.mp4
+**/*.mov
+**/*.webm
+**/*.wav
+**/*.mp3

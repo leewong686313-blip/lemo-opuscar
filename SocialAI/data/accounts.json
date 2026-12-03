@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "maj": "2026-12-03",
+ "comptes": [
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "actif",
+   "theme_verifie": true,
+   "niche": "Histoires animées 3D 'Imagine if…' (what-if, fantaisie)",
+   "langue": "en",
+   "pays": null,
+   "connexion": {
+    "tiktok": "zernio (lecture stats OK)"
+   },
+   "source_stats": "zernio",
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-03",
+   "audit": "fait_partiel",
+   "email_ref": null,
+   "notes": "8 vidéos du 18 au 27/11/2026, aucune depuis. Abonnés non lisibles (option analytics Zernio).",
+   "handle": "et.si.tu000"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "ATTENTION : le dernier caractère du pseudo est un 'е' cyrillique (U+0435), pas un 'e' latin. Vérifier le vrai pseudo. Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026). Variante latine 'pawmiie' cherchée aussi : introuvable. Pseudo TikTok réel probablement 'pawmiie' (TikTok n'accepte pas le cyrillique).",
+   "handle": "pawmiiе"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "you.needto.learn"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "actif",
+   "theme_verifie": true,
+   "niche": "Boutique TikTok Shop : siwak, pendentif Zulfikar, carnets de stickers, porte-clés 3D",
+   "langue": "fr",
+   "pays": "FR",
+   "connexion": {
+    "tiktok": "windsor (lecture stats OK, essai 30 jours)"
+   },
+   "source_stats": "windsor",
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-03",
+   "audit": "fait",
+   "email_ref": null,
+   "notes": "22 abonnés, 97 vidéos (snapshot Windsor 02/12/2026). ~80 posts en 29 jours.",
+   "handle": "mora.shoppp"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": "LIVE TikTok interactif (robot animé, commandes chat EN/FA) — d'après le dépôt gavi-sho-live",
+   "langue": "en/fa",
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Seule preuve : page de live dans le dépôt gavi-sho-live. Pas de stats connectées. Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "ghavi.sho"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "actif",
+   "theme_verifie": true,
+   "niche": "Budget / payer moins (courses, repas, factures, voyages) + vente de guides PDF",
+   "langue": "fr",
+   "pays": "FR",
+   "connexion": {
+    "tiktok": "windsor (nom affiché 'Futéco', lecture stats OK, essai 30 jours)"
+   },
+   "source_stats": "windsor",
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-03",
+   "audit": "fait",
+   "email_ref": null,
+   "notes": "Nom affiché Futéco. 3 abonnés, 10 vidéos. Partie 4/4 de la série Léa annoncée mais jamais publiée.",
+   "handle": "nafjsffnasf"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Le nom évoque 'histoires de l'Histoire' en arabe : NON vérifié. Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "qisas.al.tareekh"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "stickwithit1"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "neon.slice.lab"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "globex.world"
+  },
+  {
+   "platforms": [
+    "tiktok"
+   ],
+   "status": "a_verifier",
+   "theme_verifie": false,
+   "niche": null,
+   "langue": null,
+   "pays": null,
+   "connexion": {
+    "tiktok": "non_connecte (absent de Zernio et Windsor au 03/12/2026)"
+   },
+   "source_stats": null,
+   "cadence_jours": 2,
+   "prochaine_publication": "2026-12-04",
+   "audit": "impossible",
+   "email_ref": null,
+   "notes": "Audit 03/12/2026 impossible : absent de Zernio/Windsor, vidIQ à 0 crédit (renouv. 23/12/2026).",
+   "handle": "theunlikelycrew"
+  }
+ ],
+ "comptes_detectes_hors_liste": [
+  {
+   "handle": "mansurarahimi_",
+   "plateforme": "instagram",
+   "connexion": "zernio",
+   "note": "Connecté à Zernio mais absent de ta liste : à confirmer (à toi ? à gérer ?)"
+  }
+ ],
+ "plateformes_supportees": [
+  "tiktok",
+  "youtube",
+  "instagram",
+  "facebook"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-02",
+ "avertissement": "Seuils connus à la date de création, à revérifier sur la source officielle avant toute décision.",
+ "programmes": [
+  {
+   "nom": "TikTok Creator Rewards",
+   "plateforme": "tiktok",
+   "abonnes_min": 10000,
+   "vues_30j_min": 100000,
+   "autres_conditions": "18 ans+, compte personnel en règle, pays éligible, vidéos originales de plus de 1 min",
+   "source": "https://www.tiktok.com/creators/creator-portal/ (rubrique Creator Rewards Program)"
+  },
+  {
+   "nom": "TikTok LIVE (dons/cadeaux)",
+   "plateforme": "tiktok",
+   "abonnes_min": 1000,
+   "autres_conditions": "18 ans+ pour recevoir des cadeaux ; seuil d'accès au LIVE variable selon la région",
+   "source": "https://support.tiktok.com (rechercher 'LIVE eligibility')"
+  },
+  {
+   "nom": "TikTok Shop affilié / vendeur",
+   "plateforme": "tiktok",
+   "autres_conditions": "conditions selon pays et statut (vendeur déjà actif pour mora.shoppp) ; vérifier dans TikTok Shop Seller Center / Affiliate Center",
+   "source": "https://seller-fr.tiktok.com"
+  },
+  {
+   "nom": "YouTube Partner (palier complet)",
+   "plateforme": "youtube",
+   "abonnes_min": 1000,
+   "autres_conditions": "ET 4 000 h de visionnage public sur 12 mois OU 10 M de vues Shorts sur 90 jours",
+   "source": "https://support.google.com/youtube/answer/72851"
+  },
+  {
+   "nom": "YouTube Partner (palier élargi)",
+   "plateforme": "youtube",
+   "abonnes_min": 500,
+   "autres_conditions": "3 vidéos publiques sur 90 j ET 3 000 h OU 3 M de vues Shorts sur 90 j ; selon pays",
+   "source": "https://support.google.com/youtube/answer/72851"
+  },
+  {
+   "nom": "Instagram / Facebook (monétisation de contenu Meta)",
+   "plateforme": "instagram",
+   "autres_conditions": "programmes souvent sur invitation et variables selon pays : vérifier dans Meta Business Suite > Monétisation",
+   "source": "https://www.facebook.com/business/help"
+  }
+ ]
+}
