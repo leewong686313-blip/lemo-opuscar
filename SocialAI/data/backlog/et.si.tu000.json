@@ -3,7 +3,7 @@
   {
    "id": "hour",
    "nom": "THE HOUR",
-   "concept": "Suite de la meilleure vidéo : 1 h par jour où le monde est figé, et quelqu'un d'autre bouge aussi"
+   "concept": "Suite de la meilleure vidéo : Leo a 1 h par jour où le monde est figé, et quelqu'un d'autre bouge aussi"
   },
   {
    "id": "rules",
@@ -21,13 +21,13 @@
    "id": "et.s-01",
    "serie": "hour",
    "episode": "1/5",
-   "titre": "The Hour — Part 2: Someone else is moving",
-   "hook": "Day 42. The world froze at 3:00… and a coffee cup kept falling.",
-   "concept": "Ava suit la tasse qui tombe encore : quelqu'un a bougé. Elle trouve une empreinte fraîche dans la neige figée. Fin : une voix derrière elle, « You're late. »",
+   "titre": "The Hour 2: Leo isn't the only one awake",
+   "hook": "Day 42. Everything froze at 3 PM, except one falling cup.",
+   "concept": "Leo suit la tasse qui tombe encore : quelqu'un a bougé. Il suit des empreintes mouillées depuis la fontaine figée jusqu'à un toit. Fin : une voix d'homme derrière lui, « You're late. »",
    "duree_cible_s": 65,
    "format": "vidéo 9:16",
    "statut": "utilise",
-   "slot": "2026-12-03_et.si.tu000_tiktok"
+   "slot": "2026-12-05_et.si.tu000_tiktok"
   },
   {
    "id": "et.s-02",
@@ -35,7 +35,7 @@
    "episode": "1/5",
    "titre": "Imagine if every compliment turned into a bird",
    "hook": "You said 'nice shoes'… and a blue bird flew out of your mouth.",
-   "concept": "Mila découvre que chaque compliment sincère devient un oiseau qui suit la personne. Une vieille dame seule n'en a aucun ; Mila lui en offre un ciel entier.",
+   "concept": "Milo découvre que chaque compliment sincère devient un oiseau qui suit la personne. Un vieux monsieur seul n'en a aucun ; Milo lui en offre un ciel entier.",
    "duree_cible_s": 62,
    "format": "vidéo 9:16",
    "statut": "libre"
@@ -68,7 +68,7 @@
    "episode": "2/5",
    "titre": "The Hour — Part 3: The boy who never unfreezes",
    "hook": "He's been frozen mid-laugh for 41 days. Today he blinked at me.",
-   "concept": "L'inconnu est un garçon figé au milieu d'un rire, qui cligne une fois par jour. Ava compte les clignements : c'est un code. Fin : il dit son prénom.",
+   "concept": "L'inconnu est un garçon figé au milieu d'un rire, qui cligne une fois par jour. Leo compte les clignements : c'est un code. Fin : il dit son prénom.",
    "duree_cible_s": 66,
    "format": "vidéo 9:16",
    "statut": "libre"
@@ -89,7 +89,7 @@
    "serie": "rules",
    "episode": "3/5",
    "titre": "Imagine if you could hear how much people miss you",
-   "hook": "A low hum. Getting louder. That's your grandma.",
+   "hook": "A low hum. Getting louder. That's your grandpa.",
    "concept": "Noah entend un bourdonnement proportionnel au manque qu'on ressent pour lui. Le plus fort vient de quelqu'un qu'il n'appelle plus.",
    "duree_cible_s": 63,
    "format": "vidéo 9:16",
@@ -101,7 +101,7 @@
    "episode": "3/5",
    "titre": "Kevin's Curse: every lie makes him 1 cm shorter",
    "hook": "Kevin said 'I'm on my way.' He lost a centimetre.",
-   "concept": "Kevin rétrécit à chaque mensonge ; il est minuscule le jour du mariage de sa sœur et doit dire une vérité énorme pour retrouver sa taille.",
+   "concept": "Kevin rétrécit à chaque mensonge ; il est minuscule le jour du mariage de son frère et doit dire une vérité énorme pour retrouver sa taille.",
    "duree_cible_s": 61,
    "format": "vidéo 9:16",
    "statut": "libre"
@@ -112,7 +112,7 @@
    "episode": "3/5",
    "titre": "The Hour — Part 4: Why only us?",
    "hook": "Two people awake in a frozen city. One rule we didn't know.",
-   "concept": "Ava et le garçon découvrent la règle : l'Heure n'existe que pour ceux qui ont perdu du temps avec quelqu'un. Chacun révèle son regret.",
+   "concept": "Leo et le garçon découvrent la règle : l'Heure n'existe que pour ceux qui ont perdu du temps avec quelqu'un. Chacun révèle son regret.",
    "duree_cible_s": 67,
    "format": "vidéo 9:16",
    "statut": "libre"
@@ -122,7 +122,7 @@
    "serie": "rules",
    "episode": "4/5",
    "titre": "Imagine if every 'sorry' fixed something broken nearby",
-   "hook": "She said sorry. The vase on the floor un-shattered.",
+   "hook": "He said sorry. The vase on the floor un-shattered.",
    "concept": "Une excuse sincère répare un objet cassé autour de soi. Une ville entière se répare le jour où deux voisins fâchés se parlent.",
    "duree_cible_s": 62,
    "format": "vidéo 9:16",
@@ -133,7 +133,7 @@
    "serie": "kevin",
    "episode": "4/5",
    "titre": "Kevin's Curse: his fridge gives life advice",
-   "hook": "'Eat the broccoli, Kevin. And call your mom.'",
+   "hook": "'Eat the broccoli, Kevin. And call your dad.'",
    "concept": "Le frigo de Kevin donne des conseils impitoyables et justes. Kevin l'emmène à un rendez-vous ; le frigo a raison.",
    "duree_cible_s": 61,
    "format": "vidéo 9:16",
@@ -145,7 +145,7 @@
    "episode": "4/5",
    "titre": "The Hour — Part 5: The last hour",
    "hook": "Tomorrow, the Hour ends forever. We have 60 minutes left.",
-   "concept": "Dernière Heure : Ava et le garçon choisissent de la passer avec les personnes figées qu'ils ont négligées. Le monde repart ; quelqu'un sourit pour la première fois.",
+   "concept": "Dernière Heure : Leo et le garçon choisissent de la passer avec les personnes figées qu'ils ont négligées. Le monde repart ; quelqu'un sourit pour la première fois.",
    "duree_cible_s": 68,
    "format": "vidéo 9:16",
    "statut": "libre"
@@ -156,7 +156,7 @@
    "episode": "5/5",
    "titre": "Imagine if your bed kept every dream you forgot",
    "hook": "Under your pillow: 3,412 dreams you never remembered.",
-   "concept": "Lina trouve sous son oreiller une boîte de rêves oubliés. Le plus ancien est un rêve d'enfance qu'elle peut enfin réaliser.",
+   "concept": "Lino trouve sous son oreiller une boîte de rêves oubliés. Le plus ancien est un rêve d'enfance qu'il peut enfin réaliser.",
    "duree_cible_s": 63,
    "format": "vidéo 9:16",
    "statut": "libre"
@@ -183,5 +183,6 @@
    "format": "vidéo 9:16",
    "statut": "libre"
   }
- ]
+ ],
+ "consigne": "Aucune femme représentée (consigne propriétaire 02/12/2026) : personnages masculins ou animaux uniquement."
 }

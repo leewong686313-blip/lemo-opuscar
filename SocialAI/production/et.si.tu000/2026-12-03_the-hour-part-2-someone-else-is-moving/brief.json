@@ -6,5 +6,6 @@
  "idee_id": "et.s-01",
  "titre": "The Hour — Part 2: Someone else is moving",
  "hook": "Day 42. The world froze at 3:00… and a coffee cup kept falling.",
- "statut": "ecrit"
+ "statut": "remplace",
+ "remplace_par": "production/et.si.tu000/2026-12-05_the-hour-part-2-someone-else-is-awake"
 }

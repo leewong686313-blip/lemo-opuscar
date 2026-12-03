@@ -1,0 +1,13 @@
+{
+ "handle": "et.si.tu000",
+ "slot_id": "2026-12-05_et.si.tu000_tiktok",
+ "platform": "tiktok",
+ "date": "2026-12-05",
+ "idee_id": "et.s-01",
+ "titre": "The Hour 2: Leo isn't the only one awake",
+ "hook": "Day 42. Everything froze at 3 PM, except one falling cup.",
+ "statut": "qc_ok",
+ "remplace": "production/et.si.tu000/2026-12-03_the-hour-part-2-someone-else-is-moving (version avec Ava, retirée : consigne aucune femme)",
+ "video": "the-hour-p2.mp4",
+ "source_film": "films/etsitu-the-hour-p2"
+}

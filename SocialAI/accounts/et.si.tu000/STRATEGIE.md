@@ -10,7 +10,7 @@
 ## Séries
 | Série | Concept | Identité | Raison de revenir |
 |---|---|---|---|
-| **THE HOUR** (5 épisodes, un tous les 6 jours) | Suite de la meilleure vidéo : Ava a 1 h par jour où le monde est figé… et quelqu'un d'autre aussi | Bleu nuit figé, particules suspendues, horloge dorée | Qui est « HE » ? Chaque épisode révèle un indice |
+| **THE HOUR** (5 épisodes, un tous les 6 jours) | Suite de la meilleure vidéo : Leo (consigne : aucune femme) a 1 h par jour où le monde est figé… et quelqu'un d'autre aussi | Bleu nuit figé, particules suspendues, horloge dorée | Qui est « HE » ? Chaque épisode révèle un indice |
 | **TINY RULES** (5 épisodes) | Une petite règle magique et morale du quotidien (comme la fleur du merci) | Pastels, lumière du matin | Tu votes en commentaire pour la règle suivante |
 | **KEVIN'S CURSE** (5 épisodes) | Comédie : Kevin hérite chaque fois d'un pouvoir absurde | Couleurs saturées, slapstick | Personnage récurrent ; « quel pouvoir ensuite ? » |
 
