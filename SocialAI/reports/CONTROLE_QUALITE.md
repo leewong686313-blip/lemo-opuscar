@@ -13,6 +13,8 @@ _Généré le 2026-12-03_
 
 ## ✅ production/et.si.tu000/2026-12-11_every-broken-promise-cracks-your-phone — statut qc_ok
 
+## ✅ production/et.si.tu000/2026-12-13_the-hour-part-3-the-boy-who-never-unfreezes — statut qc_ok
+
 ## ✅ production/mansurarahimi_/2026-12-03_why-gold-never-fades — statut produit (vidéo rendue, non publiée)
 - vidéo non encore déposée (normal avant montage)
 
@@ -25,6 +27,9 @@ _Généré le 2026-12-03_
 ## ✅ production/mora.shoppp/2026-12-07_ton-prenom-en-3d-prenom-motif-le-chat — statut qc_ok
 
 ## ✅ production/mora.shoppp/2026-12-09_une-page-par-jour-2-snacks-japonais — statut qc_ok
+
+## ✅ production/mora.shoppp/2026-12-11_une-page-par-jour-3-les-animaux — statut ecrit
+- vidéo non encore déposée (normal avant montage)
 
 ## ✅ production/nafjsffnasf/2026-12-03_lea-et-fute-partie-4-le-panier-en-ligne — statut ecrit
 - avertissement : champ à remplir au tournage ou au montage (______ / [Prénom])

@@ -128,12 +128,13 @@
    "id": "mora-10",
    "serie": "page",
    "episode": "3/4",
-   "titre": "Une page par jour #3 : animaux, voté par vous",
-   "hook": "Vous avez voté. Voici la page animaux.",
-   "concept": "Réponse directe au vote des commentaires, épingler le commentaire gagnant à l'écran.",
+   "titre": "Une page par jour #3 : les animaux",
+   "hook": "Lequel je colle en premier ?",
+   "concept": "La page annoncée à la fin du #2 (aucun vote réel cité). Chaque animal a son coin dans un paysage en papier découpé ; on colle la lune et la page s'endort. Fin : quel thème pour la page 4 ?",
    "duree_cible_s": 22,
    "format": "vidéo 9:16",
-   "statut": "libre"
+   "statut": "utilise",
+   "slot": "2026-12-11_mora.shoppp_tiktok"
   },
   {
    "id": "mora-11",
