@@ -1,18 +1,92 @@
 1
-00:00:00,000 --> 00:00:03,000
-Ce prénom n'existait pas
-il y a 40 minutes.
+00:00:00,300 --> 00:00:02,285
+Ce prénom n'existe pas encore.
 
 2
-00:00:03,000 --> 00:00:10,000
-Prénom choisi
-dans vos commentaires.
+00:00:02,285 --> 00:00:05,700
+Regarde-le apparaître, couche après
+couche.
 
 3
-00:00:14,000 --> 00:00:18,000
-Pour [Prénom] 🔑
+00:00:05,700 --> 00:00:07,186
+Salut, moi c'est MorAI.
 
 4
-00:00:18,000 --> 00:00:20,000
-Écris ton prénom 👇
-Le prochain, c'est peut-être toi.
+00:00:07,186 --> 00:00:10,482
+Bienvenue dans Ton prénom en 3D : à chaque
+épisode
+
+5
+00:00:10,482 --> 00:00:13,454
+on imprime un prénom. Et pour le tout
+premier…
+
+6
+00:00:13,454 --> 00:00:15,605
+on commence par le mien.
+
+7
+00:00:15,800 --> 00:00:18,878
+La buse dépose un fil de plastique fondu,
+très fin.
+
+8
+00:00:18,878 --> 00:00:22,495
+Une couche, puis une autre, puis encore
+une autre.
+
+9
+00:00:23,200 --> 00:00:25,973
+En accéléré, les lettres sortent du
+plateau.
+
+10
+00:00:25,973 --> 00:00:29,410
+Le relief apparaît, et le prénom prend
+forme.
+
+11
+00:00:31,000 --> 00:00:33,099
+Et maintenant… on le décolle.
+
+12
+00:00:36,000 --> 00:00:38,060
+On ajoute l'anneau, on accroche les clés
+
+13
+00:00:38,060 --> 00:00:40,569
+et ton prénom ne quitte plus ta poche.
+
+14
+00:00:42,400 --> 00:00:44,751
+Trois façons de le faire : le prénom seul
+
+15
+00:00:44,751 --> 00:00:47,606
+le prénom avec un motif, ou une version
+sur mesure.
+
+16
+00:00:47,606 --> 00:00:50,669
+Une idée cadeau toute trouvée pour
+décembre.
+
+17
+00:00:52,000 --> 00:00:55,206
+Maintenant, à toi. Écris ton prénom en
+commentaire
+
+18
+00:00:55,206 --> 00:00:57,980
+le prochain épisode, c'est peut-être le
+tien.
+
+19
+00:00:57,980 --> 00:01:01,400
+On te demandera ton accord avant de
+l'imprimer.
+
+20
+00:01:01,400 --> 00:01:05,252
+Le porte-clés prénom est dans le panier. À
+bientôt !
