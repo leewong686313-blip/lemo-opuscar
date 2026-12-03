@@ -25,6 +25,5 @@ _Généré le 2026-12-03_
 - avertissement : champ à remplir au tournage ou au montage (______ / [Prénom])
 - vidéo non encore déposée (normal avant montage)
 
-## ✅ production/nafjsffnasf/2026-12-05_le-prix-au-kilo-la-ligne-que-personne-ne-lit — statut ecrit
-- vidéo non encore déposée (normal avant montage)
+## ✅ production/nafjsffnasf/2026-12-05_le-prix-au-kilo-la-ligne-que-personne-ne-lit — statut qc_ok
 

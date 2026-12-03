@@ -81,7 +81,7 @@ Le gros paquet n'est pas toujours le moins cher 🦊 La réponse est écrite en 
 Commentaire : « quel produit t'a surpris ? » (défi des 3 produits). Abonnement demandé à l'écran et à la voix. Image de fin : « Guide Courses → lien en bio », sans argumentaire de vente.
 
 ## 16. Miniature
-Fichier `miniature.jpg` dans ce dossier (1080×1920) : les deux étiquettes « 6,00 €/kg » en rouge et « 5,00 €/kg » en vert sous les deux paquets, la couronne sur le petit, Futé entre les deux, titre « Le petit paquet gagne ! ». Image tirée de la vidéo (31,9 s).
+Fichier `miniature.jpg` dans ce dossier (1080×1920) : les deux étiquettes « 6,00 €/kg » en rouge et « 5,00 €/kg » en vert sous les deux paquets, la couronne sur le petit, Futé entre les deux, titre « Le petit paquet gagne ! ». Image tirée de la vidéo (33,0 s).
 
 ---
 Étiquette TikTok « contenu généré par IA » : **à cocher** (règle 7), car la voix off est une voix de synthèse réaliste (edge-tts, `fr-FR-HenriNeural`). L'image est du dessin animé 3D, non réaliste.
