@@ -7,8 +7,7 @@ _Généré le 2026-12-03_
 
 ## ✅ production/et.si.tu000/2026-12-05_the-hour-part-2-someone-else-is-awake — statut qc_ok
 
-## ✅ production/et.si.tu000/2026-12-07_every-compliment-becomes-a-bird — statut ecrit
-- vidéo non encore déposée (normal avant montage)
+## ✅ production/et.si.tu000/2026-12-07_every-compliment-becomes-a-bird — statut qc_ok
 
 ## ✅ production/et.si.tu000/2026-12-09_kevins-curse-hiccup-animal-swap — statut qc_ok
 
