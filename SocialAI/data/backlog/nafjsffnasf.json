@@ -134,12 +134,13 @@
    "id": "nafj-11",
    "serie": "chiffre",
    "episode": "4/6",
-   "titre": "Les soldes d'hiver : la règle des 3 questions",
-   "hook": "Avant de payer en soldes : 3 questions, 10 secondes.",
-   "concept": "En aurais-je eu besoin sans solde ? Ai-je comparé ? Vais-je l'utiliser dans le mois ? Rappel : dates des soldes à vérifier sur service-public.fr.",
+   "titre": "La règle des 3 questions avant d'acheter en promo",
+   "hook": "Avant de payer : 3 questions, 10 secondes.",
+   "concept": "Règle valable toute l'année pour tout achat en promotion ou en soldes. Sans la promo, je l'aurais acheté ? Ai-je comparé le prix ailleurs ? Vais-je m'en servir dans le mois ? Un seul non : on repose. Exemple fictif chiffré à l'écran (veste 80 € → 40 €).",
    "duree_cible_s": 38,
    "format": "vidéo 9:16",
-   "statut": "libre"
+   "statut": "utilise",
+   "slot": "2026-12-09_nafjsffnasf_tiktok"
   },
   {
    "id": "nafj-12",
