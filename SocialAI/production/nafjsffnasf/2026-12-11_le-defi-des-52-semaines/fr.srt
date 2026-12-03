@@ -1,0 +1,138 @@
+1
+00:00:00,500 --> 00:00:02,200
+1 € cette semaine.
+
+2
+00:00:02,200 --> 00:00:04,274
+2 € la semaine prochaine.
+
+3
+00:00:04,274 --> 00:00:06,414
+C’est le défi des 52 semaines.
+
+4
+00:00:07,000 --> 00:00:09,400
+La règle : chaque semaine,
+tu mets 1 € de plus
+
+5
+00:00:09,400 --> 00:00:10,942
+que la semaine d’avant.
+
+6
+00:00:10,942 --> 00:00:13,802
+Au début, c’est facile :
+au bout de 4 semaines,
+
+7
+00:00:13,802 --> 00:00:15,348
+tu as mis 10 € en tout.
+
+8
+00:00:16,000 --> 00:00:17,080
+Semaine 10 : 10 €.
+
+9
+00:00:17,080 --> 00:00:19,240
+Semaine 20 : 20 €.
+
+10
+00:00:19,240 --> 00:00:20,520
+Et ainsi de suite,
+
+11
+00:00:20,520 --> 00:00:23,284
+jusqu’à la semaine 52.
+
+12
+00:00:23,934 --> 00:00:25,774
+Si tu tiens les 52 semaines,
+
+13
+00:00:25,774 --> 00:00:28,403
+le bocal contient 1 378 €.
+
+14
+00:00:28,403 --> 00:00:30,563
+C’est un calcul, pas une promesse :
+
+15
+00:00:30,563 --> 00:00:31,818
+tout dépend de toi.
+
+16
+00:00:32,500 --> 00:00:34,287
+Le plus dur, c’est la fin.
+
+17
+00:00:34,287 --> 00:00:35,767
+Les 4 dernières semaines,
+
+18
+00:00:35,767 --> 00:00:38,409
+ça fait 202 € à sortir en un mois.
+
+19
+00:00:39,000 --> 00:00:40,674
+D’où la version à l’envers.
+
+20
+00:00:40,724 --> 00:00:42,384
+Tu commences par 52 €,
+
+21
+00:00:42,384 --> 00:00:43,704
+quand la motivation est là,
+
+22
+00:00:43,704 --> 00:00:45,557
+et tu descends de 1 € par semaine.
+
+23
+00:00:45,557 --> 00:00:48,477
+À la fin, il ne reste que 1 € à mettre.
+
+24
+00:00:48,477 --> 00:00:49,646
+Même total.
+
+25
+00:00:49,646 --> 00:00:52,093
+Le plus lourd est derrière toi
+dès le premier mois.
+
+26
+00:00:53,000 --> 00:00:54,980
+Pour tenir : démarre quand tu veux,
+
+27
+00:00:54,980 --> 00:00:56,680
+pas besoin d’attendre janvier.
+
+28
+00:00:56,830 --> 00:00:58,521
+Coche une case par semaine.
+
+29
+00:00:58,671 --> 00:01:00,451
+Et adapte les montants à ton budget :
+
+30
+00:01:00,451 --> 00:01:02,296
+divise tout par deux si besoin.
+
+31
+00:01:02,296 --> 00:01:04,429
+L’important, c’est de continuer.
+
+32
+00:01:05,000 --> 00:01:07,620
+Tu pars de 1 €, ou de 52 ?
+
+33
+00:01:07,620 --> 00:01:10,075
+Dis-le en commentaire, et abonne-toi.
+
+34
+00:01:10,075 --> 00:01:11,470
+Le guide est en bio.

@@ -157,12 +157,13 @@
    "id": "nafj-13",
    "serie": "chiffre",
    "episode": "5/6",
-   "titre": "Le défi 52 semaines version janvier",
-   "hook": "Commencer le 1er janvier avec 1 €. Ou à l'envers.",
-   "concept": "Rappel du format qui a eu la meilleure rétention : tableau des 52 semaines, version inversée pour commencer fort quand la motivation est haute. Fiche à enregistrer.",
-   "duree_cible_s": 45,
+   "titre": "Le défi des 52 semaines",
+   "hook": "Un euro cette semaine. Deux euros la semaine prochaine.",
+   "concept": "Défi valable toute l'année, à démarrer la semaine que l'on veut : 1 € la semaine 1, 2 € la semaine 2… ou à l'envers en commençant par 52 €. Calendrier de 52 cases, bocal qui se remplit, escalier qui se retourne. Total 1 378 € présenté comme un calcul (« si tu tiens les 52 semaines »), pas comme une promesse.",
+   "duree_cible_s": 72,
    "format": "vidéo 9:16",
-   "statut": "libre"
+   "statut": "utilise",
+   "slot": "2026-12-11_nafjsffnasf_tiktok"
   },
   {
    "id": "nafj-14",

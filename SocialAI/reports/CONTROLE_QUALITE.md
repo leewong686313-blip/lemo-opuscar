@@ -41,3 +41,5 @@ _Généré le 2026-12-03_
 
 ## ✅ production/nafjsffnasf/2026-12-09_la-regle-des-3-questions-en-promo — statut qc_ok
 
+## ✅ production/nafjsffnasf/2026-12-11_le-defi-des-52-semaines — statut qc_ok
+
