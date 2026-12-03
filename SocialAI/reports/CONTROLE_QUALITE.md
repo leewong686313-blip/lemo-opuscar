@@ -11,6 +11,9 @@ _Généré le 2026-12-03_
 
 ## ✅ production/et.si.tu000/2026-12-09_kevins-curse-hiccup-animal-swap — statut qc_ok
 
+## ✅ production/et.si.tu000/2026-12-11_every-broken-promise-cracks-your-phone — statut ecrit
+- vidéo non encore déposée (normal avant montage)
+
 ## ✅ production/mansurarahimi_/2026-12-03_why-gold-never-fades — statut produit (vidéo rendue, non publiée)
 - vidéo non encore déposée (normal avant montage)
 
@@ -19,6 +22,12 @@ _Généré le 2026-12-03_
 - vidéo non encore déposée (normal avant montage)
 
 ## ✅ production/mora.shoppp/2026-12-05_une-page-par-jour-1-theme-retro-tech — statut qc_ok
+
+## ✅ production/mora.shoppp/2026-12-07_ton-prenom-en-3d-prenom-motif-le-chat — statut qc_ok
+
+## ❌ production/mora.shoppp/2026-12-09_une-page-par-jour-2-snacks-japonais — statut ecrit
+- pas de fichier .srt
+- vidéo non encore déposée (normal avant montage)
 
 ## ✅ production/nafjsffnasf/2026-12-03_lea-et-fute-partie-4-le-panier-en-ligne — statut ecrit
 - avertissement : champ à remplir au tournage ou au montage (______ / [Prénom])
