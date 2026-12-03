@@ -26,3 +26,5 @@ _Généré le 2026-12-03_
 
 ## ✅ production/nafjsffnasf/2026-12-05_le-prix-au-kilo-la-ligne-que-personne-ne-lit — statut qc_ok
 
+## ✅ production/nafjsffnasf/2026-12-07_le-quiz-du-caddie-3-les-fausses-promos — statut qc_ok
+
