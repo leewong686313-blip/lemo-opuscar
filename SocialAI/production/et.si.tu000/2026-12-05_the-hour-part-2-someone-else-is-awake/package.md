@@ -90,3 +90,6 @@ The world freezes for 1 hour every day… but today, someone else is moving ⏳ 
 
 ## 16. Miniature
 `miniature.jpg` (image à 44 s : silhouette assise au bord du toit devant la tour de l'horloge, Leo de dos). Texte à ajouter si besoin : « SOMEONE ELSE IS AWAKE ». Voix de synthèse : cocher l'étiquette « contenu généré par IA » à la publication.
+
+## Programmation
+- Programmé via Zernio le 2026-12-03 : publication le 2026-12-05 à 18:00 (heure de Paris), post ID 6b117f1ebab38ed6370eebcb. Validé par le propriétaire.
