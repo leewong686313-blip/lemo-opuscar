@@ -10,7 +10,7 @@ DESCRIPTION = """« Le loyer part le 5, et après il ne reste plus grand-chose. 
 Ce guide vous montre, poste par poste, comment payer le juste prix pour vous loger.
 
 Ce que vous obtenez :
-• 8 modules, 24 leçons courtes et concrètes
+• 8 modules, 25 leçons courtes et concrètes
 • Un quiz de départ : où vous payez trop
 • Louer moins cher : encadrement des loyers, négociation, colocation
 • Frais d'agence, dépôt de garantie, garantie Visale gratuite
@@ -29,7 +29,7 @@ Questions fréquentes
 • C'est un conseil juridique ? Non, ce guide donne des informations générales. Les règles et montants évoluent : vérifiez-les sur service-public.fr.
 • Une question ? Écrivez-nous sur le forum FutÉco."""
 
-V = "\n\n> Les règles et plafonds évoluent : vérifie toujours sur **service-public.fr** avant d'agir."
+V = "\n\n#### À vérifier\n\nLes règles et plafonds évoluent : vérifie-les sur **service-public.fr** avant d'agir."
 
 CHAPTERS = [
 ("1. Bien démarrer", [
@@ -67,7 +67,14 @@ Ce guide donne des **informations générales** sur le logement en France. Ce n'
 
 **(loyer ou mensualité + charges) ÷ revenus nets du foyer × 100**
 
-Exemple : 750 € de loyer + 80 € de charges, pour 2 400 € de revenus → 830 ÷ 2 400 = **35 %**.
+### Exemple fictif : la famille de Karim, 4 personnes
+
+| Élément | Montant |
+|---|---|
+| Loyer hors charges | 750 € / mois |
+| Charges | 80 € / mois |
+| Revenus nets du foyer | 2 400 € / mois |
+| Taux d'effort : 830 ÷ 2 400 | **35 %** |
 
 ### Comment le lire
 
@@ -235,7 +242,22 @@ Repère les 3 plus grosses lignes de ton budget de copropriété et pose une que
 
 ### Compare
 
-Demande 3 devis à garanties identiques. Le contrat le moins cher n'est pas toujours le meilleur : regarde les exclusions et les plafonds."""),
+Demande 3 devis à garanties identiques. Le contrat le moins cher n'est pas toujours le meilleur : regarde les exclusions et les plafonds.
+
+### Exemple fictif : un T3 en location
+
+| Élément | Avant | Après |
+|---|---|---|
+| Capital mobilier | 40 000 € | 20 000 € (valeur réelle) |
+| Assistance (déjà dans la carte bancaire) | incluse | retirée |
+| Franchise | 150 € | 250 € |
+| Cotisation annuelle | 240 € | 170 € |
+
+Économie : **70 € par an**, pour une couverture adaptée à ce que la famille possède vraiment.
+
+#### Astuce
+
+Fais une liste rapide de tes biens de valeur, avec quelques photos : elle t'aide à choisir le bon capital et sert de preuve en cas de sinistre."""),
 ("Changer d'assurance, c'est simple", """*Après un an de contrat, tu peux résilier ton assurance habitation à tout moment, sans frais.*
 
 ### Comment faire
@@ -353,6 +375,8 @@ Pour faire le point sur toutes tes aides, le guide **Aides et droits** de FutÉc
 
 ### L'astuce
 
+#### Astuce
+
 Trie **avant** de déménager : chaque meuble vendu, c'est du volume en moins à transporter et de l'argent en plus (voir le guide **Vendre ce qui dort chez soi**)."""),
 ("Les aides et démarches à ne pas oublier", """*Un déménagement, c'est aussi des aides à demander et des contrats à adapter.*
 
@@ -422,5 +446,24 @@ Le locataire paie l'entretien courant et les menues réparations (liste fixée p
 
 ### Où trouver de l'aide gratuite ?
 L'**ADIL** de ton département donne des conseils juridiques gratuits sur le logement. Les associations de locataires aussi.""" + V),
+("Quelques précisions importantes", """### Contenus indicatifs
+
+Les montants cités sont des exemples fictifs destinés à illustrer les calculs. Les loyers, charges et cotisations réels varient selon les villes, les logements et les contrats.
+
+### Informations réglementaires
+
+Les règles citées (encadrement des loyers, plafonds des frais d'agence, dépôt de garantie, délais de restitution, charges récupérables, résiliation des assurances, préavis) ont été vérifiées en décembre 2026 et peuvent évoluer. Vérifie-les sur service-public.fr ou auprès de l'ADIL de ton département.
+
+### Marques et services
+
+Les organismes et services cités le sont à titre d'exemple, sans partenariat.
+
+### Pas un conseil juridique
+
+Ce guide donne des informations générales. En cas de litige, demande conseil à l'ADIL, à une association de locataires ou à un professionnel du droit.
+
+#### Droits
+
+Futéco · Ce guide est protégé par le droit d'auteur. Toute reproduction, même partielle, est interdite sans autorisation."""),
 ]),
 ]
