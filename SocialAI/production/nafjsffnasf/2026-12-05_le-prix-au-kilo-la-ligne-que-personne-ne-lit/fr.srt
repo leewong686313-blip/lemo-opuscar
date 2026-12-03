@@ -1,0 +1,109 @@
+1
+00:00:00,300 --> 00:00:02,700
+Le gros paquet n'est pas
+toujours le moins cher.
+
+2
+00:00:02,700 --> 00:00:05,307
+Et la preuve est écrite
+en tout petit.
+
+3
+00:00:05,450 --> 00:00:08,500
+Sur chaque étiquette en rayon,
+il y a deux prix.
+
+4
+00:00:08,500 --> 00:00:11,100
+Le gros, que tout le monde
+regarde.
+
+5
+00:00:11,100 --> 00:00:14,650
+Et une petite ligne, que personne
+ne lit : le prix au kilo.
+
+6
+00:00:14,700 --> 00:00:20,300
+Exemple. Le grand paquet :
+750 g, 4,50 €.
+
+7
+00:00:20,300 --> 00:00:23,950
+Le petit :
+500 g, 2,50 €.
+
+8
+00:00:23,950 --> 00:00:25,898
+Lequel est le moins cher ?
+
+9
+00:00:26,750 --> 00:00:29,030
+Ramené au kilo :
+6 € pour le grand,
+
+10
+00:00:29,030 --> 00:00:30,850
+5 € pour le petit.
+
+11
+00:00:30,850 --> 00:00:34,202
+Dans cet exemple, c'est
+le petit paquet qui gagne.
+
+12
+00:00:34,500 --> 00:00:37,600
+Mais attention : parfois,
+c'est l'inverse.
+
+13
+00:00:37,600 --> 00:00:40,950
+Ici, la grande bouteille revient
+moins cher au litre.
+
+14
+00:00:40,950 --> 00:00:44,650
+Aucune règle : seule la petite
+ligne te donne la réponse.
+
+15
+00:00:44,700 --> 00:00:47,050
+La méthode, en 3 gestes.
+
+16
+00:00:47,050 --> 00:00:49,350
+1 : cherche la petite ligne.
+
+17
+00:00:49,350 --> 00:00:52,850
+2 : compare la même unité,
+kilo ou litre.
+
+18
+00:00:52,850 --> 00:00:55,600
+3 : prends le plus petit chiffre.
+
+19
+00:00:55,650 --> 00:00:57,500
+Ton défi : aux prochaines
+courses,
+
+20
+00:00:57,500 --> 00:01:00,050
+vérifie le prix au kilo
+de 3 produits.
+
+21
+00:01:00,050 --> 00:01:02,550
+Et dis-moi en commentaire
+lequel t'a surpris.
+
+22
+00:01:02,400 --> 00:01:03,980
+Abonne-toi pour la suite,
+
+23
+00:01:03,980 --> 00:01:06,394
+et le guide des courses
+est en lien dans la bio !
+
