@@ -1,7 +1,7 @@
 # Ton prénom en 3D, façon néon
 
 - Compte : **mora.shoppp** · Plateforme : tiktok · Créneau : 2026-12-19 18:00 · Série : TON PRÉNOM EN 3D
-- Durée : **0.0 s** · 1080×1920, 24 i/s, entièrement en 3D (code three.js), français
+- Durée : **67.0 s** · 1080×1920, 24 i/s, entièrement en 3D (code three.js), français
 - Vidéo : `films/mora-prenom-neon/mora-prenom-neon.mp4` (sans filigrane : à ajouter avant publication) · sous-titres : `films/mora-prenom-neon/mora-prenom-neon.srt`
 - Cocher l'étiquette **« contenu généré par IA »** (voix fr-FR-HenriNeural et personnage MorAI ; mention à l'écran).
 

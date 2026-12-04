@@ -1,7 +1,7 @@
 # Une page par jour : la page espace
 
 - Compte : **mora.shoppp** · Plateforme : tiktok · Créneau : 2026-12-21 18:00 · Série : UNE PAGE PAR JOUR
-- Durée : **0.0 s** · 1080×1920, 24 i/s, entièrement en 3D (code three.js), français
+- Durée : **66.0 s** · 1080×1920, 24 i/s, entièrement en 3D (code three.js), français
 - Vidéo : `films/mora-page-espace/mora-page-espace.mp4` (sans filigrane : à ajouter avant publication) · sous-titres : `films/mora-page-espace/mora-page-espace.srt`
 - Cocher l'étiquette **« contenu généré par IA »** (voix fr-FR-HenriNeural et personnage MorAI ; mention à l'écran).
 

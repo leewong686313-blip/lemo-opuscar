@@ -1,7 +1,7 @@
 # Ton prénom en 3D : 2 lettres, c'est tout ?
 
 - Compte : **mora.shoppp** · Plateforme : tiktok · Créneau : 2026-12-15 18:00 · Série : TON PRÉNOM EN 3D
-- Durée : **0.0 s** · 1080×1920, 24 i/s, entièrement en 3D (code three.js), français
+- Durée : **68.5 s** · 1080×1920, 24 i/s, entièrement en 3D (code three.js), français
 - Vidéo : `films/mora-prenom-court/mora-prenom-court.mp4` (sans filigrane : à ajouter avant publication) · sous-titres : `films/mora-prenom-court/mora-prenom-court.srt`
 - Cocher l'étiquette **« contenu généré par IA »** (voix fr-FR-HenriNeural et personnage MorAI ; mention à l'écran).
 
