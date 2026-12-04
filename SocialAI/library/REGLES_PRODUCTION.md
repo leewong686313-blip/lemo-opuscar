@@ -13,3 +13,7 @@
 11. **Consigne du propriétaire (02/12/2026) : aucune femme représentée dans les prochaines vidéos.** Les personnages féminins existants (Léa chez Futéco, Ava dans THE HOUR, Mila, Lina…) sont à remplacer avant toute production.
 12. **Consigne du propriétaire : tout en 3D**, en gardant le style de motion design de la vidéo la plus performante de chaque compte.
 13. **Consigne du propriétaire : durée minimale 62 s par vidéo TikTok** (programme de rémunération des créateurs : vidéos de plus d'une minute). Viser 62 à 75 s.
+
+## Filigrane anti-vol (consigne du propriétaire, 04/12/2026)
+Toutes les vidéos livrées portent le pseudo du compte (@handle) en filigrane : blanc à 30 % d'opacité, petite ombre, qui se balade lentement dans tout le cadre sans gêner la lecture.
+Il est ajouté après le rendu par `sh SocialAI/tools/filigrane.sh <video.mp4> @handle` (ou `filigrane_lot.sh` pour une liste) ; les copies filigranées vont dans `films/_livraison/<handle>/`, les originaux ne sont jamais modifiés.
