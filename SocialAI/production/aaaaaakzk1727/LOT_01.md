@@ -2,11 +2,11 @@
 
 | Date | Fichier | Durée |
 |---|---|---|
-| 2026-12-05 | films/gizli-cila/gizli-cila.mp4 | DUR_cila |
-| 2026-12-07 | films/gizli-bambu/gizli-bambu.mp4 | DUR_bambu |
-| 2026-12-09 | films/gizli-bekle/gizli-bekle.mp4 | DUR_bekle |
-| 2026-12-11 | films/gizli-tas/gizli-tas.mp4 | DUR_tas |
-| 2026-12-13 | films/gizli-ruzgar/gizli-ruzgar.mp4 | DUR_ruzgar |
+| 2026-12-05 | films/gizli-cila/gizli-cila.mp4 | 74.000000 |
+| 2026-12-07 | films/gizli-bambu/gizli-bambu.mp4 | 67.667000 |
+| 2026-12-09 | films/gizli-bekle/gizli-bekle.mp4 | 72.791667 |
+| 2026-12-11 | films/gizli-tas/gizli-tas.mp4 | 71.833333 |
+| 2026-12-13 | films/gizli-ruzgar/gizli-ruzgar.mp4 | 68.916667 |
 
 ---
 
