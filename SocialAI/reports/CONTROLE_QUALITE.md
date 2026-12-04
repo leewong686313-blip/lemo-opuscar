@@ -32,6 +32,10 @@ _Généré le 2026-12-04_
 
 ## ✅ production/mora.shoppp/2026-12-11_une-page-par-jour-3-les-animaux — statut qc_ok
 
+## ❌ production/mora.shoppp/2026-12-13_ton-prenom-en-3d-le-prenom-tres-long — statut ecrit
+- pas de fichier .srt
+- vidéo non encore déposée (normal avant montage)
+
 ## ✅ production/nafjsffnasf/2026-12-03_lea-et-fute-partie-4-le-panier-en-ligne — statut ecrit
 - avertissement : champ à remplir au tournage ou au montage (______ / [Prénom])
 - vidéo non encore déposée (normal avant montage)
@@ -43,4 +47,6 @@ _Généré le 2026-12-04_
 ## ✅ production/nafjsffnasf/2026-12-09_la-regle-des-3-questions-en-promo — statut qc_ok
 
 ## ✅ production/nafjsffnasf/2026-12-11_le-defi-des-52-semaines — statut qc_ok
+
+## ✅ production/nafjsffnasf/2026-12-13_les-abonnements-oublies-le-menage-en-3-e — statut qc_ok
 

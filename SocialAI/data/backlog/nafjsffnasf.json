@@ -186,6 +186,18 @@
    "duree_cible_s": 40,
    "format": "vidéo 9:16",
    "statut": "libre"
+  },
+  {
+   "id": "nafj-16",
+   "serie": "chiffre",
+   "episode": "hors-série",
+   "titre": "Les abonnements oubliés : le ménage en 3 étapes",
+   "hook": "Tu paies peut-être un abonnement que tu n'utilises plus.",
+   "concept": "Méthode en 3 étapes : 1) ouvrir son relevé et lister tous les prélèvements réguliers ; 2) pour chacun : je m'en sers ce mois-ci ? ; 3) résilier ou mettre en pause ce qui dort. Montants d'exemple marqués « exemple », aucune statistique, aucun délai de résiliation cité. Fin : Guide Factures → lien en bio.",
+   "duree_cible_s": 72,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-13_nafjsffnasf_tiktok"
   }
  ]
 }
