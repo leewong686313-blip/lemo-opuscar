@@ -1,5 +1,5 @@
 # Contrôle qualité
-_Généré le 2026-12-03_
+_Généré le 2026-12-04_
 
 ## ✅ production/et.si.tu000/2026-12-03_the-hour-part-2-someone-else-is-moving — statut remplace
 - avertissement : champ à remplir au tournage ou au montage (______ / [Prénom])
@@ -15,8 +15,7 @@ _Généré le 2026-12-03_
 
 ## ✅ production/et.si.tu000/2026-12-13_the-hour-part-3-the-boy-who-never-unfreezes — statut qc_ok
 
-## ✅ production/et.si.tu000/2026-12-15_kevins-curse-shadow-does-what-he-thinks — statut ecrit
-- vidéo non encore déposée (normal avant montage)
+## ✅ production/et.si.tu000/2026-12-15_kevins-curse-shadow-does-what-he-thinks — statut qc_ok
 
 ## ✅ production/mansurarahimi_/2026-12-03_why-gold-never-fades — statut produit (vidéo rendue, non publiée)
 - vidéo non encore déposée (normal avant montage)

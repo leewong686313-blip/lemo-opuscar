@@ -1,0 +1,9 @@
+# Style visuel — you.needto.learn (relevé le 04/12/2026 sur la page publique TikTok)
+- Compte : « You Need To Learn », anglais. Bio : « A new language every day 🌍 1-minute lessons. Comment the next one 👇 ». 25 abonnés, 11 vidéos, 212 j'aime.
+- Vidéo la plus vue : « ZULU 🇿🇦 in 60 seconds » (849 vues, 77 s). Suivantes : Inuktitut (822), Korean (812), Italian (740), French (738), Spanish (710), Sanskrit (683), Iranian Azeri (661), Cherokee (635), Iraqi Turkish (315).
+- Image de référence : `ref_meilleure_video.jpg` ; vidéo : `films/_refs/you.needto.learn/top.mp4`.
+- Look : fond crème, grandes lettres fantômes en filigrane, cartes blanches à coins ronds avec ombre portée violet foncé, violet #4B2BB3 + jaune #F5B82E + rose/rouge d'accent, typo ronde très grasse (type Poppins/Baloo).
+- Gabarit fixe de haut en bas : pastille @you.needto.learn ; « YOU NEED TO LEARN… » + nom de la langue en très gros + drapeau ; rangée de puces de chapitres (ex. 15M SPEAKERS · CLICKS · HELLO · THANK YOU · QUIZ · RECAP) dont l'active est jaune ; carte principale (mot, prononciation en syllabes avec l'accent en rouge, traduction) ; légende ; bloc violet « LISTEN » avec onde sonore jaune qui devient « YOUR TURN 🎤 » (compte à rebours) puis « THINK FAST! » (quiz A/B/C minuté) ; fin « TOMORROW'S LANGUAGE? » avec 3 drapeaux et « Which one next? + FOLLOW ».
+- Déroulé : accroche (un fait étonnant) → 2 ou 3 particularités → 2 mots (hello, thank you) avec « à toi » → quiz éclair de 3 questions → récap → langue suivante.
+- Passage en 3D (consigne) : garder ce gabarit et ces couleurs, mais cartes, puces et lettres en volume (extrusion, ombres réelles, légers mouvements de caméra).
+- Langues déjà faites, à ne pas refaire : Zulu, Inuktitut, Korean, Italian, French, Spanish, Sanskrit, Iranian Azeri, Cherokee, Iraqi Turkish.
