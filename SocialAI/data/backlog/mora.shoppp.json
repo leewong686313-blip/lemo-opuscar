@@ -192,6 +192,54 @@
    "duree_cible_s": 22,
    "format": "vidéo 9:16",
    "statut": "libre"
+  },
+  {
+   "id": "mora-16",
+   "serie": "3d",
+   "episode": "hors numéro",
+   "titre": "Ton prénom en 3D : le prénom très court (2 lettres)",
+   "hook": "Un prénom de deux lettres. C'est tout ?",
+   "concept": "Prénom d'exemple JO (2 lettres) : minuscule sur le plateau, recentré, impression en macro couche après couche, comparaison avec la plaque de 11 lettres. Question : ton prénom, court ou long ?",
+   "duree_cible_s": 68,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-15_mora.shoppp_tiktok"
+  },
+  {
+   "id": "mora-17",
+   "serie": "page",
+   "episode": "hors numéro",
+   "titre": "Une page par jour : thème sport",
+   "hook": "Une page vide, un coup de sifflet… et c'est parti.",
+   "concept": "Stickers de sport génériques (ballon, sifflet, chaussure, basket, haltère, puis sprint final), la coupe au centre. Question : prochaine page, espace ou musique ?",
+   "duree_cible_s": 66,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-17_mora.shoppp_tiktok"
+  },
+  {
+   "id": "mora-18",
+   "serie": "3d",
+   "episode": "hors numéro",
+   "titre": "Ton prénom en 3D : façon néon",
+   "hook": "Ton prénom, façon néon. Regarde bien.",
+   "concept": "Prénom d'exemple RAYAN, une couleur par lettre sur base sombre ; on éteint la lumière et l'effet néon (rendu 3D) s'allume. Question : quelles couleurs pour ton prénom ?",
+   "duree_cible_s": 67,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-19_mora.shoppp_tiktok"
+  },
+  {
+   "id": "mora-19",
+   "serie": "page",
+   "episode": "hors numéro",
+   "titre": "Une page par jour : thème espace",
+   "hook": "Une page vide. Trois, deux, un… décollage !",
+   "concept": "Stickers d'espace génériques (fusée, planète à anneaux, lune, satellite, comète, puis vitesse lumière), la Terre au centre. Question : prochaine page, musique ou mer ?",
+   "duree_cible_s": 66,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-21_mora.shoppp_tiktok"
   }
  ]
 }
