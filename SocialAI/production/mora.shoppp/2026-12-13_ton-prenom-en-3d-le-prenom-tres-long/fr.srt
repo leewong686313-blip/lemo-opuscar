@@ -1,0 +1,116 @@
+1
+00:00:00,300 --> 00:00:02,603
+Un prénom de onze lettres.
+
+2
+00:00:02,603 --> 00:00:04,454
+Défi accepté.
+
+3
+00:00:05,400 --> 00:00:06,637
+Moi, c'est MorAI.
+
+4
+00:00:06,637 --> 00:00:09,039
+Aujourd'hui, un prénom d'exemple
+
+5
+00:00:09,039 --> 00:00:11,485
+bien long : Abderrahman.
+
+6
+00:00:12,900 --> 00:00:14,825
+Premier essai : tout droit.
+
+7
+00:00:14,825 --> 00:00:17,400
+Et là, ça dépasse du plateau.
+
+8
+00:00:17,400 --> 00:00:19,042
+Alors on le tourne.
+
+9
+00:00:19,042 --> 00:00:21,807
+En diagonale, ça devrait passer.
+
+10
+00:00:21,807 --> 00:00:23,889
+Enfin, je crois.
+
+11
+00:00:23,900 --> 00:00:25,527
+On démarre dans le coin.
+
+12
+00:00:25,527 --> 00:00:27,899
+Une lettre, et la plaque s'allonge.
+
+13
+00:00:27,899 --> 00:00:30,600
+Encore une, elle s'allonge encore.
+
+14
+00:00:30,600 --> 00:00:33,609
+Quatre. Cinq. Six.
+
+15
+00:00:33,609 --> 00:00:36,148
+Sept. Huit.
+
+16
+00:00:36,450 --> 00:00:39,147
+Euh, il reste de la place, là ?
+
+17
+00:00:40,000 --> 00:00:41,238
+Neuf.
+
+18
+00:00:42,500 --> 00:00:43,600
+Dix.
+
+19
+00:00:43,600 --> 00:00:44,638
+Plus qu'une.
+
+20
+00:00:44,638 --> 00:00:46,723
+Ça va dépasser ?
+
+21
+00:00:48,350 --> 00:00:49,648
+Et onze !
+
+22
+00:00:50,600 --> 00:00:51,311
+Ça tient !
+
+23
+00:00:51,311 --> 00:00:54,214
+Onze lettres, une seule plaque.
+
+24
+00:00:55,400 --> 00:00:57,193
+À côté d'un prénom de cinq lettres
+
+25
+00:00:57,193 --> 00:00:59,430
+ça fait une sacrée différence.
+
+26
+00:01:01,600 --> 00:01:04,341
+Et toi, ton prénom fait combien de lettres
+?
+
+27
+00:01:04,341 --> 00:01:06,536
+Écris-le en commentaire.
+
+28
+00:01:07,800 --> 00:01:09,504
+C'est chez Mora Shoppp.
+
+29
+00:01:09,504 --> 00:01:11,019
+À bientôt !
