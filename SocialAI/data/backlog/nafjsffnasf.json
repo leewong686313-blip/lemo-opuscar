@@ -198,6 +198,54 @@
    "format": "vidéo 9:16",
    "statut": "utilise",
    "slot": "2026-12-13_nafjsffnasf_tiktok"
+  },
+  {
+   "id": "nafj-17",
+   "serie": "chiffre",
+   "episode": "hors-série",
+   "titre": "La règle des 24 h avant d'acheter",
+   "hook": "Tu as envie d'acheter un truc, là, tout de suite ?",
+   "concept": "Futé regarde cinq envies d'achat avaler ses pièces. Une liste géante se déroule : chaque envie y est notée (prix d'exemple). 24 h après, une seule question passe de ligne en ligne : « encore envie ? ». Deux OUI, trois BOF. Le jeu vidéo est remis à plus tard (pause), le gadget et le tee-shirt sont rayés. Bilan de l'exemple, puis « et sur ta liste ? », récapitulatif et fin.",
+   "duree_cible_s": 70,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-15_nafjsffnasf_tiktok"
+  },
+  {
+   "id": "nafj-18",
+   "serie": "chiffre",
+   "episode": "hors-série",
+   "titre": "Faire le tri dans ses frais bancaires",
+   "hook": "Tu sais vraiment ce que ta banque te prélève ?",
+   "concept": "Cinq tuiles de frais (carte, tenue de compte, assurance, alertes, incident) avalent les pièces de Futé. Une feuille « MES FRAIS » se déroule, sans aucun montant. Question unique : « ça sert à quoi ? ». Deux OUI, trois « ? ». L'assurance est marquée d'un « ? » à vérifier, les deux autres reçoivent le tampon « À DEMANDER ». Renvoi à la plaquette tarifaire, puis « et sur tes relevés ? ».",
+   "duree_cible_s": 70,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-17_nafjsffnasf_tiktok"
+  },
+  {
+   "id": "nafj-19",
+   "serie": "chiffre",
+   "episode": "hors-série",
+   "titre": "Préparer ses courses : une liste et un budget",
+   "hook": "Tu entres pour du pain, et tu ressors avec un caddie plein ?",
+   "concept": "Pain, lait, biscuits, soda, bonbons avalent les pièces de Futé. Étape 1 : la liste et le budget, faits à la maison ; un ticket « MON CADDIE » se déroule (prix d'exemple, 14 € pour un budget de 10). Étape 2 : avant la caisse, « c'est sur ma liste ? » : deux OUI, trois NON. Étape 3 : soda et bonbons sont reposés, les biscuits notés pour la prochaine fois. Bilan : 9 € restés en rayon, le budget tient.",
+   "duree_cible_s": 70,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-19_nafjsffnasf_tiktok"
+  },
+  {
+   "id": "nafj-20",
+   "serie": "chiffre",
+   "episode": "hors-série",
+   "titre": "Le carnet de dépenses d'une semaine",
+   "hook": "Où part ton argent ? Une semaine suffit pour le voir.",
+   "concept": "Courses, transport, cafés, livraisons, snacks avalent les pièces de Futé. Étape 1 : sept jours de notes, une feuille « MA SEMAINE » se déroule (90 € d'exemple). Étape 2 : « ça valait le coup ? » : deux OUI, trois BOF. Étape 3 : les cafés marqués « ½ » (un sur deux, remplacé), livraisons et snacks tamponnés « À RÉDUIRE ». Sans culpabilité. Bilan : 40 € à regarder de plus près.",
+   "duree_cible_s": 70,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-21_nafjsffnasf_tiktok"
   }
  ]
 }
