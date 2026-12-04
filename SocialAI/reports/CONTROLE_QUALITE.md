@@ -17,6 +17,8 @@ _Généré le 2026-12-04_
 
 ## ✅ production/et.si.tu000/2026-12-15_kevins-curse-shadow-does-what-he-thinks — statut qc_ok
 
+## ✅ production/et.si.tu000/2026-12-17_hear-how-much-people-miss-you — statut qc_ok
+
 ## ✅ production/mansurarahimi_/2026-12-03_why-gold-never-fades — statut produit (vidéo rendue, non publiée)
 - vidéo non encore déposée (normal avant montage)
 
