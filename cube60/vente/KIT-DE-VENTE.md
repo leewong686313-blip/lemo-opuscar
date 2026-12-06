@@ -2,6 +2,12 @@
 
 Tout ce qu'il faut coller dans la boutique et sur les réseaux. Les fichiers cités sont dans `cube60/`.
 
+## À lire d'abord : le jeu a changé de style
+
+Le jeu est passé au style « palais de bonbons » (nouveau Kubi, sol en chocolat, murs en guimauve). Les captures, la couverture, la bannière, la photo de profil et la page de vente sont à jour. **Les 10 vidéos de `promo/` montrent encore l'ancien style** : ne les publie pas avant qu'elles soient refaites.
+
+Nouveautés à citer dans tes publications : une main qui montre les gestes dans les deux premières salles, 8 tenues pour Kubi, 13 succès, une série de jours qui fait grimper la récompense du défi du jour, une image de score à partager, une musique par aile.
+
 ## 1. Ce que tu vends
 
 | | |
@@ -39,7 +45,7 @@ A palace floats above the clouds. Its 60 rooms are locked. Kubi, a small robot, 
 - Every room is verified solvable, and the game knows the shortest path: match it for three stars
 - Three ways to see: behind Kubi, through its eyes, or from above
 - Undo any move, ask for a hint, replay for a better score
-- A daily room, coins, and eight cube skins to collect
+- A daily room, coins, eight cube skins and eight outfits for Kubi, thirteen achievements
 - Plays in your browser on phone, tablet or computer. Nothing to install
 - English, French, Spanish, Portuguese, German, Japanese
 - One purchase. No ads, no subscription, no timers
@@ -56,7 +62,7 @@ Un palais flotte au-dessus des nuages. Ses 60 salles sont verrouillées. Kubi, u
 - Chaque salle a une solution vérifiée, et le jeu connaît le chemin le plus court : égale-le pour trois étoiles
 - Trois façons de voir : derrière Kubi, à travers ses yeux, ou vu du dessus
 - Annule un coup, demande un indice, rejoue pour un meilleur score
-- Une salle du jour, des pièces et huit habillages de cubes à collectionner
+- Une salle du jour, des pièces, huit habillages de cubes, huit tenues pour Kubi et treize succès
 - Se joue dans le navigateur, sur téléphone, tablette ou ordinateur. Rien à installer
 - Français, anglais, espagnol, portugais, allemand, japonais
 - Un seul achat. Pas de pub, pas d'abonnement, pas de minuteur
