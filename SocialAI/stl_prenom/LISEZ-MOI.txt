@@ -1,0 +1,25 @@
+PORTE-CLÉS PRÉNOM — MORA SHOPPP (même modèle que les vidéos « Ton prénom en 3D »)
+Plaque orange arrondie 20 mm de haut, 3 mm d'épaisseur, trou d'anneau Ø 4,5 mm à gauche,
+prénom en relief blanc de 2 mm (lettres de 11 mm). Longueur automatique selon le prénom (40 à 110 mm).
+
+1) MÉTHODE RAPIDE DANS BAMBU STUDIO (sans rien installer)
+   - Ouvre plaques_vierges/plaque_vierge_moyen_70mm.stl (court = 3-4 lettres, long = 8 lettres et +).
+   - Clic droit sur la plaque > Ajouter une partie > Texte (Text).
+   - Tape le prénom de la commande, police en gras, hauteur ~11 mm, profondeur 2 mm, pose-le sur le dessus.
+   - Pour changer de prénom : double-clic sur le texte, tu modifies, c'est tout.
+   - Couleurs : plaque = filament orange, texte = filament blanc (AMS). Sans AMS : pause/changement
+     de filament à 3,0 mm de hauteur (clic sur la couche dans l'aperçu > « Ajouter une pause »).
+
+2) FICHIERS PRÊTS (exemples/)
+   - <PRENOM>_plaque.stl + <PRENOM>_lettres.stl : sélectionne les DEUX et importe-les ensemble,
+     réponds « Oui » à « charger comme un seul objet avec plusieurs parties » > 2 couleurs.
+   - <PRENOM>_complet.stl : une seule pièce (impression 1 couleur).
+   - _etoile = version « prénom + motif ».
+
+3) GÉNÉRER N'IMPORTE QUEL PRÉNOM (ordinateur avec Python)
+   pip install trimesh shapely fonttools manifold3d mapbox_earcut numpy
+   python porte_cle_prenom.py CAMILLE            > CAMILLE_plaque.stl, _lettres.stl, _complet.stl
+   python porte_cle_prenom.py CAMILLE --etoile   > avec l'étoile
+   Accents gérés (É, È, Ï, Ç...). Majuscules ou minuscules : tape le prénom comme sur la commande.
+
+Réglages conseillés : PLA, buse 0,4, couche 0,2 mm, 3 parois, remplissage 15 %, pas de support.
