@@ -6,7 +6,7 @@ Tout ce qu'il faut coller dans la boutique et sur les réseaux. Les fichiers cit
 
 Le jeu est passé au style « palais de bonbons » (nouveau Kubi, sol en chocolat, murs en guimauve). Les captures, la couverture, la bannière, la photo de profil et la page de vente sont à jour. **Les 10 vidéos de `promo/` montrent encore l'ancien style** : ne les publie pas avant qu'elles soient refaites.
 
-Nouveautés à citer dans tes publications : une main qui montre les gestes dans les deux premières salles, 8 tenues pour Kubi, 13 succès, une série de jours qui fait grimper la récompense du défi du jour, une image de score à partager, une musique par aile.
+Nouveautés à citer dans tes publications : une main qui montre les gestes dans les deux premières salles, 8 tenues pour Kubi, 13 succès, une série de jours qui fait grimper la récompense du défi du jour, une image de score à partager, une musique par aile. Depuis la dernière mise à jour : une règle nouvelle par aile (aile 2 les fosses, aile 3 le glaçage sur lequel les cubes glissent), une carte en chemin, deux salles d'avance toujours ouvertes quand on bloque, un coffre de pièces tous les 15 ★.
 
 ## 1. Ce que tu vends
 
