@@ -18,15 +18,15 @@ class Pub:
     def son(s, t, nom, v=1.): s.sons.append((round(t, 3), nom, v))
     def camera(s, t, x, y, d, roulis=0, e='doux'): s.cam.append((t, (x, y, d, roulis), e))
     def carte(s, nature, t0, t1, texte, x=540, y=430, **k): s.cartes.append(dict(nature=nature, t0=round(t0, 3), t1=round(t1, 3), texte=texte, x=x, y=y, **k))
-    def grille(s, t, e='vif', dt=.05, pre='g_', ech=.5):
-        for i, q in enumerate(SIX): s.va(pre+q, t+i*dt, (25*(1 if i % 2 else -1)+2, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, 7, ech), e, 'pop')
+    def grille(s, t, e='vif', dt=.05, pre='g_', ech=.45):
+        for i, q in enumerate(SIX): s.va(pre+q, t+i*dt, (24*(1 if i % 2 else -1)+3, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, 7, ech), e, 'pop')
     def vague(s, t, pre, sens=1, dt=.06, av=False):
         """Chaque porte-clé de la grille saute et pivote à son tour, puis revient."""
         s.son(t, 'pop')
         for i, q in enumerate(SIX):
             c = s.act[pre+q]['clefs']; p = c[0][1] if av else c[-1][1]; j = i if sens > 0 else 5-i; n = [(t+j*dt, (p[0], p[1]+3, 16, -30, -p[4], p[5]+5, p[6]*1.08), 'vif'), (t+j*dt+.5, p, 'vif')]; s.act[pre+q]['clefs'] = [c[0]]+n+c[1:] if av else c+n
     def six(s, depart=BAS, pre='g_'):
-        for i, q in enumerate(SIX): s.acteur(pre+q, q, depart[:6]+(.5,))
+        for i, q in enumerate(SIX): s.acteur(pre+q, q, depart[:6]+(.45,))
     def sort(s, ks, t, pose=HAUT, dt=.03):
         for i, k in enumerate(ks): e = s.act[k]['clefs'][-1][1][6]; s.va(k, t+i*dt, pose[:6]+(e,), 'doux')
     def message(s, t, t1, noms, ks=None):
@@ -54,14 +54,14 @@ def pub1():
 def pub2():
     s = Pub('2'); m = s.m; s.six(BAS)
     for q in SIX: s.act['g_'+q]['clefs'] = []
-    for i, q in enumerate(SIX): s.act['g_'+q]['clefs'] = [(0, (25*(1 if i % 2 else -1)+2, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, 7, .5), 'pose')]; s.va('g_'+q, m(0, 2)+i*.05, (25*(1 if i % 2 else -1)+2, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, -7 if i % 2 else 12, .54)); s.acteur('p_'+q, q, LOIN_D[:6]+(.99,))
+    for i, q in enumerate(SIX): s.act['g_'+q]['clefs'] = [(0, (24*(1 if i % 2 else -1)+3, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, 7, .45), 'pose')]; s.va('g_'+q, m(0, 2)+i*.05, (24*(1 if i % 2 else -1)+3, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, -7 if i % 2 else 12, .48)); s.acteur('p_'+q, q, LOIN_D[:6]+(.99,))
     s.vague(.05, 'g_', dt=.04, av=True); s.sort(['g_'+q for q in SIX], m(1)-.3, HAUT); s.son(m(1)-.3, 'souffle')
     for i, q in enumerate(SIX):
         t = m(1, i)-.08; f = m(1, i+1)-.1 if i < 5 else m(2)-.1; s.va('p_'+q, t, (3, 2, 0, -22, 22 if i % 2 else -20, 12 if i % 2 else 9, .99), son='souffle'); s.va('p_'+q, t+.45, (3, 2, 8, -14, -14 if i % 2 else 18, 10, 1.02), 'doux'); s.sort(['p_'+q], f, LOIN_G); s.carte('style', t+.04, f+.02, STYLE[q], 540, 480)
     C = [('noir', 'blanc'), ('bleu', 'blanc'), ('rouge', 'blanc'), ('jaune', 'noir'), ('vert', 'blanc'), ('orange', 'blanc')]; t0 = m(2); pas = (s.fin(2)-t0+.1)/6
     s.couleurs(t0, pas, 'emma', C, (4, 2, 0, -22, 18, 11, .99), m(3)-.12)
     s.message(m(3), s.fin(3)+.2, ['LUCAS']); t = m(4)-.1
-    for i, q in enumerate(SIX): s.va('g_'+q, t+i*.05, (25*(1 if i % 2 else -1)+2, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, 7, .5), 'vif', 'pop')
+    for i, q in enumerate(SIX): s.va('g_'+q, t+i*.05, (24*(1 if i % 2 else -1)+3, 29-28*(i//2), 0, -14, 16 if i % 2 else -16, 7, .45), 'vif', 'pop')
     s.vague(m(4, 1), 'g_'); s.vague(s.T-1.35, 'g_', -1); s.prix(t+.3, s.T-.12, '6,99 €', 'anneau métal inclus', 335); return s
 
 def pub3():
