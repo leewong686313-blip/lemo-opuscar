@@ -1,0 +1,7 @@
+1. Installer Python 3.10 ou plus, puis :  pip install numpy pillow scipy onnxruntime
+   (carte NVIDIA sous Windows : onnxruntime-directml à la place de onnxruntime)
+2. Mettre les photos dans  02-photos-a-transformer/<annonce>/   ex. repose-the, porte-savon, signets, support-telephone, enrouleur, toupie
+3. Lancer :  python outil/harmoniser.py            (toutes)   ou   python outil/harmoniser.py repose-the   (une seule)
+Premier lancement : 490 Mo téléchargés une fois. Il faut environ 9 Go de mémoire libre. Environ 45 s par photo sans carte graphique.
+Objet blanc pris sous une lampe colorée : ajouter  "objet_blanc": true  pour l'annonce dans reglages.json.
+Testé sous Linux, pas sous Windows. Tu peux aussi m'envoyer les photos ici, je le lance pour toi.

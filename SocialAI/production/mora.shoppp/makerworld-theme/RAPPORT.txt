@@ -1,0 +1,39 @@
+PHOTOS MAKERWORLD @mora686 : RAPPORT
+
+FAIT
+- flocons : couvertures 4:3 et 3:4 + 2 photos de galerie, à partir de tes 3 vraies photos (flocons blancs).
+- porte-savon, repose-thé, signets : ta couverture 4:3 reprise telle quelle, version 3:4 ajoutée.
+- Outil prêt pour la suite (outil/harmoniser.py) : détourage gratuit BiRefNet, même fond, même MORA, rejet automatique des photos coupées ou sales.
+
+CHOIX
+- Flocons blancs : la couleur bleu-violet vient de la lampe. J'ai retiré la teinte et égalisé la lumière. Forme, relief et défauts d'impression ne sont pas touchés.
+- IMG_9066 est tournée d'un quart de tour pour la couverture paysage. IMG_9065 sert à la couverture portrait.
+
+VÉRIFIÉ
+- Objet entier, rien de coupé en 4:3 ni en 3:4, pas de halo visible à taille réelle, MORA à la même place, lisible en miniature.
+DÉDUIT
+- Plastique blanc : ça se voit sur les photos, mais elles sont prises sous lampe bleue. Si ta bobine n'est pas blanche, dis-le-moi.
+INVÉRIFIABLE ICI
+- Que les photos correspondent au fichier 3D en ligne, et ce que contiennent aujourd'hui tes annonces.
+
+REJETÉ
+- IMG_9067 (flocons) : objet coupé à gauche et à droite.
+- Ancienne couverture flocons rose : mauvaise couleur, coupée des deux côtés. À ne plus utiliser.
+- Ancienne couverture support téléphone : reste de fond violet à droite, écran et couleurs teintés par la lampe. À refaire.
+
+PHOTOS À M'ENVOYER (vraies photos, paysage, objet entier avec du vide autour, lumière du jour, fond uni qui tranche)
+- flocons : 1 photo
+- porte-savon spirale : 2 photos (il en existe 1)
+- repose-thé : 2 photos (il en existe 1)
+- signets Lissajous : 2 photos (il en existe 1)
+- support téléphone : 3 photos
+- enrouleur de câble : 3 photos
+- toupie : 3 photos
+Évite la lampe violette : elle change la couleur du plastique.
+
+ANNONCES EN ATTENTE
+- Toutes les 7 : moins de 3 vraies photos valables chacune.
+- Pusheen : bloquée pour copyright, jamais traitée. L'outil la refuse.
+
+Rien n'a été publié, modifié en ligne ni dépensé.
+fait : 4 annonces en 4:3 et 3:4 / vérifié : bords, cadrage, couleur, logo / reste : 16 photos

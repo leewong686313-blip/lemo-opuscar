@@ -1,0 +1,45 @@
+{
+  "formats": {
+    "4x3": [
+      1600,
+      1200
+    ],
+    "3x4": [
+      1200,
+      1600
+    ]
+  },
+  "largeur_max": {
+    "4x3": 0.775,
+    "3x4": 0.84
+  },
+  "hauteur_max": {
+    "4x3": 0.69,
+    "3x4": 0.66
+  },
+  "sol": 0.9,
+  "zone_contact": 0.05,
+  "luminosite_cible": 0.55,
+  "reglage_lumiere_max": 0.1,
+  "nettete_mini": 1.2,
+  "taille_mini_px": 700,
+  "bloquees": [
+    "pusheen"
+  ],
+  "niveau_blanc": 0.905,
+  "annonces": {
+    "flocons": {
+      "objet_blanc": true,
+      "ordre": [
+        "IMG_9066.jpg",
+        "IMG_9065.jpg",
+        "IMG_9067.jpg"
+      ],
+      "tour_paysage": {
+        "IMG_9066.jpg": 90
+      }
+    }
+  },
+  "lampe_rayon": 0.03,
+  "lampe_uniforme": 0.75
+}
