@@ -1,0 +1,67 @@
+CONTRÔLES - PORTE-CLÉS PRÉNOM
+Mesuré sur les fichiers, pas sur des pièces imprimées. Unité : mm.
+
+LES SIX MODÈLES DE LA PLANCHE
+Bulle    EMMA   65.0 x 23.9 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 3.65, solide fermé d'un seul tenant : oui, environ 4,67 g
+Éclair   LUCAS  64.9 x 22.9 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 1.29, solide fermé d'un seul tenant : oui, environ 3,51 g
+Coeur    LÉA    64.9 x 31.2 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 2.44, solide fermé d'un seul tenant : oui, environ 5,34 g
+Gaming   HUGO   64.9 x 29.1 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 2.42, solide fermé d'un seul tenant : oui, environ 5,33 g
+Vintage  NOAH   64.8 x 36.5 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 2.03, solide fermé d'un seul tenant : oui, environ 5,98 g
+Vague    INÈS   64.8 x 36.4 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 2.15, solide fermé d'un seul tenant : oui, environ 6,35 g
+
+Les grammes viennent d'une découpe d'essai avec PrusaSlicer (4 parois, 40 %, densité 1,27), sans tour ni purge.
+Le poids, la durée et la purge réels se lisent dans Bambu Studio : NON RELEVÉS ICI.
+
+OUTIL AUTOMATIQUE : ESSAIS (modèle, prénom, longueur x hauteur, trait mini)
+Bulle    MIA         59.4 x 30.7  trait 5.69  OK
+Bulle    CHLOÉ       83.8 x 29.1  trait 3.5  OK
+Bulle    EMMA        64.9 x 23.9  trait 3.66  OK
+Bulle    MAXIME      88.4 x 23.3  trait 3.56  OK
+Bulle    FRANÇOISE   88.5 x 17.6  trait 2.34  OK
+Bulle    CHRISTELLE  88.6 x 13.8  trait 2.12  OK
+Eclair   MIA         57.5 x 30.2  trait 1.7  OK
+Eclair   CHLOÉ       66.0 x 22.9  trait 1.29  OK
+Eclair   EMMA        60.3 x 22.9  trait 1.29  OK
+Eclair   MAXIME      75.5 x 22.9  trait 1.29  OK
+Eclair   FRANÇOISE   88.5 x 21.3  trait 1.39  OK
+Eclair   CHRISTELLE  88.6 x 20.2  trait 1.32  OK
+Coeur    MIA         65.7 x 29.9  trait 2.43  OK
+Coeur    CHLOÉ       88.1 x 29.7  trait 2.26  OK
+Coeur    EMMA        81.8 x 29.4  trait 2.43  OK
+Coeur    MAXIME      88.0 x 25.0  trait 2.03  OK
+Coeur    FRANÇOISE   87.9 x 18.4  trait 1.48  OK
+Coeur    CHRISTELLE  87.3 x 17.3  trait 1.38  OK
+Gaming   MIA         64.9 x 29.1  trait 2.08  OK
+Gaming   CHLOÉ       68.2 x 29.8  trait 1.79  OK
+Gaming   EMMA        66.7 x 30.4  trait 2.03  OK
+Gaming   MAXIME      81.7 x 32.1  trait 1.65  OK
+Gaming   FRANÇOISE   89.4 x 27.6  trait 1.38  OK
+Gaming   CHRISTELLE  89.4 x 26.8  trait 1.67  OK
+Vintage  MIA         61.2 x 39.5  trait 2.02  OK
+Vintage  CHLOÉ       79.2 x 42.6  trait 2.02  OK
+Vintage  EMMA        71.9 x 41.5  trait 2.02  OK
+Vintage  MAXIME      89.6 x 40.8  trait 1.97  OK
+Vintage  FRANÇOISE   89.1 x 30.8  trait 1.47  OK
+Vintage  CHRISTELLE  89.4 x 27.2  trait 1.33  OK
+Vague    MIA         64.8 x 39.0  trait 2.15  OK
+Vague    CHLOÉ       83.5 x 41.9  trait 2.12  OK
+Vague    EMMA        72.7 x 40.8  trait 2.15  OK
+Vague    MAXIME      89.2 x 37.1  trait 2.05  OK
+Vague    FRANÇOISE   89.3 x 27.5  trait 1.48  OK
+Vague    CHRISTELLE  89.0 x 24.9  trait 1.4  OK
+Bulle    LÉA         79.9 x 51.8  trait 6.24  OK
+Eclair   LÉA         79.8 x 44.0  trait 2.47  OK
+Coeur    LÉA         80.0 x 39.1  trait 3.05  OK
+Gaming   LÉA         79.8 x 36.9  trait 2.27  OK
+Vintage  LÉA         79.8 x 53.2  trait 2.72  OK
+Vague    LÉA         79.9 x 49.9  trait 2.73  OK
+
+FICHIERS PAR NOMBRE DE LETTRES : 438 essais de prénoms, 6 remarques
+Coeur LOLA : point ouvert de 0,08 mm² dans le fond, invisible à l'impression attendue
+Vintage EMMA : deux lettres larges à moins de 0,25 mm, utiliser l'outil automatique
+Vintage MAXIME : deux lettres larges à moins de 0,25 mm, utiliser l'outil automatique
+Vintage CLÉMENCE : deux lettres larges à moins de 0,25 mm, utiliser l'outil automatique
+Vintage ALEXANDRE : deux lettres larges à moins de 0,25 mm, utiliser l'outil automatique
+Vintage GUILLAUME : deux lettres larges à moins de 0,25 mm, utiliser l'outil automatique
+
+Longueur sous 60 mm : 22 prénoms courts (minimum 51.1 mm). L'outil automatique peut les agrandir.

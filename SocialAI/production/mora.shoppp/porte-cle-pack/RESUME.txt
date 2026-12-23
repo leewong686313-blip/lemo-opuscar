@@ -1,0 +1,44 @@
+PACK PORTE-CLÉ PRÉNOM - MORA SHOPPP
+Livré ici : les 6 modèles Bambu Lab et les guides. Les 5 pubs ne sont pas faites : elles attendent la carte graphique.
+
+FAIT
+- 6 modèles d'après 01-Face.png : Bulle EMMA, Éclair LUCAS, Coeur LÉA, Gaming HUGO, Vintage NOAH, Vague INÈS.
+- Pour chaque modèle : le fichier de la photo (.3mf), 8 fichiers réutilisables (3 à 10 lettres), les STL complet et par couleur, un aperçu.
+- Un plateau d'essai P2S avec les 6 modèles, groupés par couleurs sur 3 plateaux. Aucune impression lancée.
+- Un outil Windows qui change prénom, couleurs et longueur en une fois.
+- Guide, contrôle qualité, réglages PETG, mesures, vues face / profil / trois-quarts / dos, scène Blender.
+
+VÉRIFIÉ (sur les fichiers)
+- Les 6 modèles : solides fermés, d'un seul tenant, trou de 5 mm ouvert, 2,6 mm de matière autour, trait mini 1,29 mm.
+- 42 essais de l'outil, de 3 à 10 lettres, avec accents : tous bons.
+- 438 essais de prénoms sur les fichiers réutilisables : 6 remarques (voir 09-controles/MESURES.txt).
+- Découpe d'essai avec PrusaSlicer : 20 couches, 3,5 à 6,4 g par porte-clé, sans purge.
+
+PAS VÉRIFIÉ
+- Aucun fichier n'a été ouvert dans Bambu Studio. À tester en premier avec EMMA.
+- Poids, durée et purge réels du trancheur Bambu : non relevés.
+- Aucune pièce imprimée : solidité, couleurs réelles et tenue de l'anneau inconnues.
+- Le lanceur Windows (.bat) n'a pas été essayé sous Windows. Le programme qu'il lance, oui, sous Linux.
+
+CHOIX
+- Largeur sans anneau : 65 mm pour les 6 modèles de la photo, 90 mm maximum pour les longs prénoms.
+- NOAH et INÈS font 36,5 mm de haut au lieu de 32 : les proportions de la photo sont gardées.
+- Fond 3 mm + relief 1 mm. Gaming : jaune, noir, jaune, donc 2 changements de couleur.
+- Bulle, Éclair et Coeur : le prénom se change dans 2 textes, car le contour suit les lettres.
+- Vintage : une pièce par lettre, car les lettres suivent un arc.
+- Les lettres absentes des photos viennent de polices libres proches (licences OFL jointes).
+
+LIMITES
+- Installer les polices une fois, sinon Bambu Studio remplacera les lettres.
+- Après un changement de texte dans Bambu Studio, le dessus des lettres devient plat au lieu d'être arrondi.
+- Prénoms de 3 lettres : certains modèles font 51 à 60 mm. L'outil peut les agrandir.
+- Violet et crème : à confirmer en stock.
+- Aucun classement fiable des meilleurs porte-clés 2026 trouvé. Les formes suivent tes planches.
+- 06-affiche-prix-video.jpg montre 4,90 € au lieu de 6,99 € : ne pas l'utiliser.
+
+ACTION NÉCESSAIRE
+1. Installer les polices.
+2. Ouvrir EMMA_modele-photo.3mf dans Bambu Studio, changer le prénom, trancher.
+3. Imprimer un seul EMMA et essayer l'anneau.
+
+Fait : 6 modèles, outil, guides / Vérifié : géométrie et fichiers / Reste : essai Bambu Studio, impression, 5 pubs.

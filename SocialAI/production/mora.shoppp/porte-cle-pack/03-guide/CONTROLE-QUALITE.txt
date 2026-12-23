@@ -1,0 +1,17 @@
+CONTRÔLE QUALITÉ - à cocher pour chaque porte-clé
+
+AVANT D'IMPRIMER
+[ ] Prénom identique au message du client, accents compris.
+[ ] Modèle et 2 couleurs vérifiés.
+[ ] Bulle, Éclair, Coeur : les 2 textes sont changés.
+[ ] Trou ouvert dans l'aperçu.
+[ ] Bobines PETG sèches et bien placées dans l'AMS.
+
+APRÈS IMPRESSION
+[ ] Aucune lettre décollée, aucun fil, aucun bord coupant.
+[ ] Couleurs nettes entre fond et relief.
+[ ] L'anneau métallique passe dans le trou et tourne.
+[ ] Traction à la main sur l'anneau : rien ne plie, rien ne craque.
+[ ] Photo du porte-clé fini avant l'envoi.
+
+À RAPPELER : ce n'est pas un jouet. Petites pièces : ne pas donner à un enfant de moins de 3 ans.

@@ -1,0 +1,44 @@
+PORTE-CLÉ PRÉNOM - MORA SHOPPP
+Changer le prénom et imprimer (Bambu Studio en français, P2S + AMS)
+
+UNE SEULE FOIS : LES POLICES
+1. Ferme Bambu Studio.
+2. Ouvre le dossier 02-modeles-bambu, puis 00-polices-a-installer.
+3. Sélectionne tous les fichiers .ttf.
+4. Clic droit, puis « Installer ».
+5. Rouvre Bambu Studio.
+
+POUR CHAQUE COMMANDE
+1. Compte les lettres du prénom (3 à 10).
+2. Ouvre le dossier du modèle choisi.
+3. Ouvre le fichier qui a ce nombre de lettres. Exemple : BULLE_05-lettres.3mf pour CHLOÉ.
+4. Dans la liste « Objets », clique sur la pièce à changer (voir plus bas).
+5. Ouvre l'outil « Forme du texte ».
+6. Remplace le prénom dans la case « Texte ».
+7. Choisis les 2 couleurs dans la liste « Filament ».
+8. Clique sur « Trancher le plateau ».
+9. Regarde l'aperçu : trou ouvert, lettres entières.
+10. Clique sur « Imprimer plateau » quand tout est bon.
+
+QUELLE PIÈCE CHANGER ?
+Bulle, Éclair, Coeur : 2 pièces, avec le MÊME prénom.
+   - PRENOM LETTRES (le relief)
+   - PRENOM FOND (la forme derrière les lettres)
+Gaming, Vague : 1 pièce, PRENOM.
+Vintage : 1 pièce par lettre, LETTRE 1, LETTRE 2, etc. (les lettres suivent l'arc).
+
+À NE PAS TOUCHER
+- La police, la taille et l'alignement à gauche du texte.
+- La pièce « Trou anneau 5 mm » : c'est elle qui garde le trou ouvert.
+
+PLUS SIMPLE : L'OUTIL AUTOMATIQUE (toutes les pièces d'un coup)
+1. Installe Python depuis python.org (une seule fois).
+2. Ouvre 02-modeles-bambu, puis 08-changer-un-prenom.
+3. Double-clique sur CHANGER-UN-PRENOM.bat.
+4. Écris le prénom, le numéro du modèle, les couleurs, la longueur.
+5. Ouvre le fichier .3mf qui sort dans le dossier « resultats ».
+Cet outil règle aussi l'espace entre les lettres. Il est conseillé pour le modèle Vintage.
+
+COULEURS
+En stock : noir, blanc, bleu, rouge, jaune, vert, orange, gris.
+Violet et crème : à confirmer en stock avant de les promettre.

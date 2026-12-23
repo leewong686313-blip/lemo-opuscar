@@ -1,0 +1,14 @@
+RÉGLAGES (déjà dans chaque fichier .3mf) - Bambu Lab P2S, buse 0,4, PETG
+Base : profils officiels « 0.20mm Standard @BBL P2S » et « Generic PETG @BBL P2S ».
+Hauteur de couche      0,20 mm (20 couches, 4 mm au total : fond 3 mm + relief 1 mm)
+Parois                 4
+Remplissage            40 % gyroïde
+Couches du dessous     4
+Buse / plateau         255 °C / 70 °C, plateau PEI texturé (à valider avec ta bobine)
+Bordure                automatique
+Position               à plat, relief vers le haut, sans support
+Changements de couleur 1 par plateau pour cinq modèles, 2 pour Gaming (jaune, noir, jaune)
+Tour de nettoyage      laissée active, réglage officiel
+
+PURGE : le nombre de changements reste le même pour 1 ou 10 porte-clés du même couple de couleurs.
+Imprime donc par lots de même couple de couleurs.
