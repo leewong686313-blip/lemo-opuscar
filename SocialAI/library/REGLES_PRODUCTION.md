@@ -13,3 +13,4 @@
 11. **Consigne du propriétaire (02/12/2026) : aucune femme représentée dans les prochaines vidéos.** Les personnages féminins existants (Léa chez Futéco, Ava dans THE HOUR, Mila, Lina…) sont à remplacer avant toute production.
 12. **Consigne du propriétaire : tout en 3D**, en gardant le style de motion design de la vidéo la plus performante de chaque compte.
 13. **Consigne du propriétaire : durée minimale 62 s par vidéo TikTok** (programme de rémunération des créateurs : vidéos de plus d'une minute). Viser 62 à 75 s.
+14. **Consigne du propriétaire (23/12/2026) : Blender est l'outil 3D par défaut, pour tous les comptes et toutes les tâches 3D.** Scène en code dans le dossier du paquet (`scene_cle.py`, outils communs dans `SocialAI/blender/commun.py`), aperçu, puis `image_cle.png` à faire valider avant toute animation. Vidéos finales : rendu sur le PC (carte graphique). Cette consigne ne débloque pas un compte dont la stratégie est « Bloquée ».
