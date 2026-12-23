@@ -1,0 +1,135 @@
+{
+ "emma": {
+  "fichiers": {
+   "blanc": "../../02-modeles-bambu/01-bulle/stl/EMMA_blanc.stl",
+   "noir": "../../02-modeles-bambu/01-bulle/stl/EMMA_noir.stl"
+  },
+  "base": "noir",
+  "trou": [
+   -3.225,
+   0.0
+  ],
+  "centre": [
+   24.149999618530273,
+   -0.1379999965429306
+  ],
+  "taille": [
+   65.0,
+   23.899999618530273
+  ]
+ },
+ "lucas": {
+  "fichiers": {
+   "blanc": "../../02-modeles-bambu/02-eclair/stl/LUCAS_blanc.stl",
+   "bleu": "../../02-modeles-bambu/02-eclair/stl/LUCAS_bleu.stl"
+  },
+  "base": "bleu",
+  "trou": [
+   -14.682,
+   2.435
+  ],
+  "centre": [
+   12.67199993133545,
+   0.8640000224113464
+  ],
+  "taille": [
+   64.9000015258789,
+   22.799999237060547
+  ]
+ },
+ "lea": {
+  "fichiers": {
+   "blanc": "../../02-modeles-bambu/03-coeur/stl/LÉA_blanc.stl",
+   "rouge": "../../02-modeles-bambu/03-coeur/stl/LÉA_rouge.stl"
+  },
+  "base": "rouge",
+  "trou": [
+   -18.304,
+   4.594
+  ],
+  "centre": [
+   9.034000396728516,
+   -0.02800000086426735
+  ],
+  "taille": [
+   64.9000015258789,
+   31.200000762939453
+  ]
+ },
+ "hugo": {
+  "fichiers": {
+   "jaune": "../../02-modeles-bambu/04-gaming/stl/HUGO_jaune.stl",
+   "noir": "../../02-modeles-bambu/04-gaming/stl/HUGO_noir.stl"
+  },
+  "base": "jaune",
+  "trou": [
+   -30.125,
+   -0.858
+  ],
+  "centre": [
+   -2.7690000534057617,
+   -0.8579999804496765
+  ],
+  "taille": [
+   64.9000015258789,
+   29.100000381469727
+  ]
+ },
+ "noah": {
+  "fichiers": {
+   "vert": "../../02-modeles-bambu/05-vintage/stl/NOAH_vert.stl",
+   "creme": "../../02-modeles-bambu/05-vintage/stl/NOAH_creme.stl"
+  },
+  "base": "vert",
+  "trou": [
+   -30.373,
+   -2.38
+  ],
+  "centre": [
+   -3.0889999866485596,
+   -1.1200000047683716
+  ],
+  "taille": [
+   64.80000305175781,
+   36.5
+  ]
+ },
+ "ines": {
+  "fichiers": {
+   "violet": "../../02-modeles-bambu/06-vague/stl/INÈS_violet.stl",
+   "creme": "../../02-modeles-bambu/06-vague/stl/INÈS_creme.stl"
+  },
+  "base": "violet",
+  "trou": [
+   -31.525,
+   1.282
+  ],
+  "centre": [
+   -4.23799991607666,
+   1.281999945640564
+  ],
+  "taille": [
+   64.80000305175781,
+   36.400001525878906
+  ]
+ },
+ "dix": {
+  "fichiers": {
+   "blanc": "modeles/CHRISTOPHE_blanc.stl",
+   "bleu": "modeles/CHRISTOPHE_bleu.stl"
+  },
+  "base": "bleu",
+  "trou": [
+   -3.624,
+   0.0
+  ],
+  "centre": [
+   35.426998138427734,
+   -0.10000000149011612
+  ],
+  "taille": [
+   88.30000305175781,
+   13.0
+  ]
+ }
+}

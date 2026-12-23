@@ -1,5 +1,5 @@
 PACK PORTE-CLÉ PRÉNOM - MORA SHOPPP
-Livré ici : les 6 modèles Bambu Lab et les guides. Les 5 pubs ne sont pas faites : elles attendent la carte graphique.
+Livré ici : les 6 modèles Bambu Lab, les guides et le projet complet des 5 pubs (01-pubs). Les MP4 des pubs restent à rendre sur la carte graphique.
 
 FAIT
 - 6 modèles d'après 01-Face.png : Bulle EMMA, Éclair LUCAS, Coeur LÉA, Gaming HUGO, Vintage NOAH, Vague INÈS.
@@ -42,4 +42,4 @@ ACTION NÉCESSAIRE
 2. Ouvrir EMMA_modele-photo.3mf dans Bambu Studio, changer le prénom, trancher.
 3. Imprimer un seul EMMA et essayer l'anneau.
 
-Fait : 6 modèles, outil, guides / Vérifié : géométrie, fichiers, Bambu Studio / Reste : impression d'essai, 5 pubs.
+Fait : 6 modèles, outil, guides, projet des 5 pubs / Vérifié : géométrie, fichiers, Bambu Studio, voix, son, chaîne vidéo / Reste : impression d'essai, rendu des 5 MP4.

@@ -1,0 +1,242 @@
+{
+ "numero": "4",
+ "nom": "macro-relief",
+ "accroche": [
+  "Approche",
+  "regarde ce relief"
+ ],
+ "duree": 17.208333333333332,
+ "images": 413,
+ "phrases": [
+  {
+   "texte": "Approche. Encore un peu. Voilà le relief.",
+   "debut": 0.16,
+   "fin": 3.998,
+   "mots": [
+    [
+     0.16,
+     0.779,
+     "Approche"
+    ],
+    [
+     1.566,
+     1.91,
+     "Encore"
+    ],
+    [
+     1.922,
+     1.979,
+     "un"
+    ],
+    [
+     1.991,
+     2.243,
+     "peu"
+    ],
+    [
+     3.034,
+     3.321,
+     "Voilà"
+    ],
+    [
+     3.332,
+     3.413,
+     "le"
+    ],
+    [
+     3.424,
+     3.998,
+     "relief"
+    ]
+   ]
+  },
+  {
+   "texte": "Chaque lettre dépasse d'un millimètre au-dessus de la base.",
+   "debut": 4.318,
+   "fin": 6.806,
+   "mots": [
+    [
+     4.318,
+     4.604,
+     "Chaque"
+    ],
+    [
+     4.616,
+     4.879,
+     "lettre"
+    ],
+    [
+     4.891,
+     5.235,
+     "dépasse"
+    ],
+    [
+     5.246,
+     5.373,
+     "d'un"
+    ],
+    [
+     5.384,
+     5.831,
+     "millimètre"
+    ],
+    [
+     5.843,
+     6.164,
+     "au-dessus"
+    ],
+    [
+     6.175,
+     6.256,
+     "de"
+    ],
+    [
+     6.267,
+     6.359,
+     "la"
+    ],
+    [
+     6.37,
+     6.806,
+     "base"
+    ]
+   ]
+  },
+  {
+   "texte": "Deux couleurs, en PETG, imprimées couche après couche.",
+   "debut": 7.126,
+   "fin": 9.947,
+   "mots": [
+    [
+     7.126,
+     7.344,
+     "Deux"
+    ],
+    [
+     7.355,
+     7.78,
+     "couleurs"
+    ],
+    [
+     8.055,
+     8.124,
+     "en"
+    ],
+    [
+     8.135,
+     8.502,
+     "PETG"
+    ],
+    [
+     8.709,
+     9.03,
+     "imprimées"
+    ],
+    [
+     9.041,
+     9.282,
+     "couche"
+    ],
+    [
+     9.294,
+     9.5,
+     "après"
+    ],
+    [
+     9.511,
+     9.947,
+     "couche"
+    ]
+   ]
+  },
+  {
+   "texte": "Choisis ton style, commande, puis envoie le prénom par message.",
+   "debut": 10.267,
+   "fin": 13.662,
+   "mots": [
+    [
+     10.267,
+     10.646,
+     "Choisis"
+    ],
+    [
+     10.657,
+     10.806,
+     "ton"
+    ],
+    [
+     10.818,
+     11.231,
+     "style"
+    ],
+    [
+     11.517,
+     11.942,
+     "commande"
+    ],
+    [
+     12.182,
+     12.331,
+     "puis"
+    ],
+    [
+     12.343,
+     12.549,
+     "envoie"
+    ],
+    [
+     12.561,
+     12.653,
+     "le"
+    ],
+    [
+     12.664,
+     12.951,
+     "prénom"
+    ],
+    [
+     12.962,
+     13.123,
+     "par"
+    ],
+    [
+     13.134,
+     13.662,
+     "message"
+    ]
+   ]
+  },
+  {
+   "texte": "6,99 €, anneau en métal inclus.",
+   "debut": 13.982,
+   "fin": 16.379,
+   "mots": [
+    [
+     13.982,
+     15.289,
+     "6,99 €"
+    ],
+    [
+     15.518,
+     15.713,
+     "anneau"
+    ],
+    [
+     15.725,
+     15.771,
+     "en"
+    ],
+    [
+     15.782,
+     16.069,
+     "métal"
+    ],
+    [
+     16.08,
+     16.379,
+     "inclus"
+    ]
+   ]
+  }
+ ]
+}

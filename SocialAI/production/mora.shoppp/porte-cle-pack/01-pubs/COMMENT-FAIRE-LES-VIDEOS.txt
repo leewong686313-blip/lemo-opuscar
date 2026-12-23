@@ -1,0 +1,19 @@
+LES 5 VIDÉOS NE SONT PAS ENCORE RENDUES : elles attendent ta carte graphique (RTX 5060).
+
+LE PLUS SIMPLE
+1. Garde le dossier porte-cle-pack entier (les pubs lisent les modèles dans 02-modeles-bambu).
+2. Il faut Blender 5 (gratuit, blender.org). Rien d'autre à installer.
+3. Double-clique sur  01-pubs\projet\LANCER-LES-5-PUBS.bat
+4. Les MP4 arrivent dans  01-pubs\videos
+Si tu coupes en route, relance : il reprend où il s'était arrêté.
+
+COMMANDES EXACTES (dans 01-pubs\projet, une seule pub, ici la 1)
+blender -b --factory-startup --python 3_rendu.py -- 1 --moteur eevee
+blender -b --factory-startup --python 4_montage.py -- 1
+Plus réaliste mais plus lent :  --moteur cycles --echantillons 64  à la place de  --moteur eevee  (utilise aussi la carte).
+
+CHANGER UN TEXTE
+Modifie textes.json, puis :  pip install edge-tts pillow numpy   puis  python 1_voix.py   et   python 2_textes.py   (il faut ffmpeg).
+
+TESTÉ ICI : les scripts sous Blender 5.3 (Linux), la chaîne complète jusqu'au MP4, le son, les sous-titres, les boucles.
+PAS TESTÉ : le lanceur .bat sous Windows et le temps de rendu sur ta carte.
