@@ -1,54 +1,101 @@
 1
-00:00:00,000 --> 00:00:03,000
+00:00:00,000 --> 00:00:04,000
 Trois clics, zéro réflexion…
 et 27 euros de plus.
 
 2
-00:00:03,000 --> 00:00:08,000
-Partie 4, la dernière.
-Le Collecteur adore ça.
+00:00:04,000 --> 00:00:08,500
+Partie 4, la dernière. Aujourd'hui,
+c'est Léo qui remplit son panier en ligne.
 
 3
-00:00:08,000 --> 00:00:13,000
+00:00:08,500 --> 00:00:11,000
+Et le Collecteur adore ça.
+
+4
+00:00:11,000 --> 00:00:13,500
 Piège numéro 1 :
 les suggestions.
 
-4
-00:00:13,000 --> 00:00:18,000
-Chaque petit article ajouté,
-c'est le Collecteur qui encaisse.
-
 5
-00:00:18,000 --> 00:00:22,000
-Piège numéro 2 : le créneau.
-Le soir, il est souvent payant.
+00:00:13,500 --> 00:00:17,000
+« Vous aimerez aussi »…
+et hop, quatre articles en plus.
 
 6
-00:00:22,000 --> 00:00:27,000
-Le matin ou en semaine,
-regarde s'il est gratuit.
+00:00:17,000 --> 00:00:20,500
+Mon réflexe : écris ta liste
+avant d'ouvrir l'appli,
 
 7
-00:00:27,000 --> 00:00:32,000
+00:00:20,500 --> 00:00:23,000
+et n'ajoute rien d'autre.
+
+8
+00:00:23,000 --> 00:00:25,500
+Piège numéro 2 :
+le créneau.
+
+9
+00:00:25,500 --> 00:00:29,000
+À 18 heures,
+le retrait peut être payant.
+
+10
+00:00:29,000 --> 00:00:32,000
+Mon réflexe :
+regarde les autres horaires.
+
+11
+00:00:32,000 --> 00:00:35,000
+Dans notre exemple,
+le matin est gratuit.
+
+12
+00:00:35,000 --> 00:00:37,500
 Piège numéro 3 :
 le format familial.
 
-8
-00:00:32,000 --> 00:00:38,000
-Plus gros, pas forcément moins cher.
-Regarde le prix au kilo.
+13
+00:00:37,500 --> 00:00:41,000
+Plus gros ne veut pas dire
+moins cher.
 
-9
-00:00:38,000 --> 00:00:42,000
-Dans notre exemple :
-27 euros de gardés.
+14
+00:00:41,000 --> 00:00:44,500
+Mon réflexe : compare toujours
+le prix au kilo.
 
-10
-00:00:42,000 --> 00:00:45,000
-Saison 1 terminée :
-Léa a repris le contrôle.
+15
+00:00:44,500 --> 00:00:48,000
+Il est écrit en petit,
+près du prix.
 
-11
-00:00:45,000 --> 00:00:50,000
-Saison 2 : Noël sans se ruiner.
-Abonne-toi.
+16
+00:00:48,000 --> 00:00:52,500
+On refait le panier :
+moins 11, moins 6, moins 10.
+
+17
+00:00:52,500 --> 00:00:56,000
+Dans notre exemple,
+Léo garde 27 euros.
+
+18
+00:00:56,000 --> 00:00:58,500
+Le Collecteur repart
+les mains vides.
+
+19
+00:00:58,500 --> 00:01:01,000
+Saison 1, terminée !
+
+20
+00:01:01,000 --> 00:01:04,000
+Et toi, quel piège
+te coûte le plus cher ?
+
+21
+00:01:04,000 --> 00:01:07,000
+Abonne-toi :
+la saison 2 arrive.
