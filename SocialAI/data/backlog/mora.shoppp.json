@@ -19,6 +19,30 @@
    "id": "zulf",
    "nom": "ZULFIKAR, L'OBJET",
    "concept": "Fabrication et détails du pendentif"
+  },
+  {
+   "id": "mora-20",
+   "serie": "pub",
+   "episode": "hors numéro",
+   "titre": "Siwak : nature, citron ou menthe ?",
+   "hook": "Ce bâton a 3 goûts",
+   "concept": "Le vrai sachet est transparent et sans étiquette : trois sachets se ressemblent. La pub en fait un jeu. Chaque bâton appelle son décor (feuilles, citron, menthe) et l'écran change de couleur à chaque goût. Fin sur un choix à faire en commentaire.",
+   "duree_cible_s": 64,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-25_mora.shoppp_tiktok"
+  },
+  {
+   "id": "mora-21",
+   "serie": "pub",
+   "episode": "hors numéro",
+   "titre": "4 carnets de stickers : lequel tu gardes ?",
+   "hook": "Tu n'en gardes qu'un. Lequel ?",
+   "concept": "Un jeu de choix : « tu n'en gardes qu'un ». Chaque carnet a son numéro et son univers, avec sa vraie couverture. Répondre tient en un chiffre, donc tout le monde peut commenter.",
+   "duree_cible_s": 64,
+   "format": "vidéo 9:16",
+   "statut": "utilise",
+   "slot": "2026-12-27_mora.shoppp_tiktok"
   }
  ],
  "idees": [
