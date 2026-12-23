@@ -12,9 +12,9 @@ POUR CHAQUE COMMANDE
 1. Compte les lettres du prénom (3 à 10).
 2. Ouvre le dossier du modèle choisi.
 3. Ouvre le fichier qui a ce nombre de lettres. Exemple : BULLE_05-lettres.3mf pour CHLOÉ.
-4. Dans la liste « Objets », clique sur la pièce à changer (voir plus bas).
-5. Ouvre l'outil « Forme du texte ».
-6. Remplace le prénom dans la case « Texte ».
+4. Dans la liste « Objets », clique d'abord sur la pièce à changer (voir plus bas).
+5. Ouvre l'outil « Forme du texte » (icône T, en haut).
+6. Efface l'ancien prénom et tape le nouveau. Minuscules ou majuscules, le résultat est le même.
 7. Choisis les 2 couleurs dans la liste « Filament ».
 8. Clique sur « Trancher le plateau ».
 9. Regarde l'aperçu : trou ouvert, lettres entières.
@@ -26,6 +26,10 @@ Bulle, Éclair, Coeur : 2 pièces, avec le MÊME prénom.
    - PRENOM FOND (la forme derrière les lettres)
 Gaming, Vague : 1 pièce, PRENOM.
 Vintage : 1 pièce par lettre, LETTRE 1, LETTRE 2, etc. (les lettres suivent l'arc).
+
+PIÈGE
+Si la case affiche « Text » au lieu du prénom, la pièce n'était pas sélectionnée.
+Appuie sur Ctrl+Z, clique sur la pièce dans la liste, puis rouvre l'outil.
 
 À NE PAS TOUCHER
 - La police, la taille et l'alignement à gauche du texte.

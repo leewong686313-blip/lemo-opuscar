@@ -12,12 +12,13 @@ VÉRIFIÉ (sur les fichiers)
 - Les 6 modèles : solides fermés, d'un seul tenant, trou de 5 mm ouvert, 2,6 mm de matière autour, trait mini 1,29 mm.
 - 42 essais de l'outil, de 3 à 10 lettres, avec accents : tous bons.
 - 438 essais de prénoms sur les fichiers réutilisables : 6 remarques (voir 09-controles/MESURES.txt).
-- Découpe d'essai avec PrusaSlicer : 20 couches, 3,5 à 6,4 g par porte-clé, sans purge.
+- Vrai Bambu Studio 2.9.2.65 : les 55 fichiers se découpent sans erreur, sans support.
+- Prénom changé à la main dans Bambu Studio sur les 6 modèles, accent compris : une seule pièce, trou ouvert.
+- Un porte-clé : 4,4 à 7,1 g et 21 à 26 min. Par 10 : 3,4 à 6,1 g et 11 à 16 min chacun (09-controles/POIDS-DUREE-PURGE.txt).
 
 PAS VÉRIFIÉ
-- Aucun fichier n'a été ouvert dans Bambu Studio. À tester en premier avec EMMA.
-- Poids, durée et purge réels du trancheur Bambu : non relevés.
 - Aucune pièce imprimée : solidité, couleurs réelles et tenue de l'anneau inconnues.
+- Essais faits avec Bambu Studio sous Linux, en anglais. Pas sous Windows.
 - Le lanceur Windows (.bat) n'a pas été essayé sous Windows. Le programme qu'il lance, oui, sous Linux.
 
 CHOIX
@@ -33,7 +34,7 @@ LIMITES
 - Après un changement de texte dans Bambu Studio, le dessus des lettres devient plat au lieu d'être arrondi.
 - Prénoms de 3 lettres : certains modèles font 51 à 60 mm. L'outil peut les agrandir.
 - Violet et crème : à confirmer en stock.
-- Aucun classement fiable des meilleurs porte-clés 2026 trouvé. Les formes suivent tes planches.
+- Inspiration 2026 : pas de classement officiel trouvé, voir 03-guide/INSPIRATION-2026.txt. Les 6 formes suivent tes planches.
 - 06-affiche-prix-video.jpg montre 4,90 € au lieu de 6,99 € : ne pas l'utiliser.
 
 ACTION NÉCESSAIRE
@@ -41,4 +42,4 @@ ACTION NÉCESSAIRE
 2. Ouvrir EMMA_modele-photo.3mf dans Bambu Studio, changer le prénom, trancher.
 3. Imprimer un seul EMMA et essayer l'anneau.
 
-Fait : 6 modèles, outil, guides / Vérifié : géométrie et fichiers / Reste : essai Bambu Studio, impression, 5 pubs.
+Fait : 6 modèles, outil, guides / Vérifié : géométrie, fichiers, Bambu Studio / Reste : impression d'essai, 5 pubs.

@@ -9,8 +9,7 @@ Gaming   HUGO   64.9 x 29.1 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trai
 Vintage  NOAH   64.8 x 36.5 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 2.03, solide fermé d'un seul tenant : oui, environ 5,98 g
 Vague    INÈS   64.8 x 36.4 x 4.0  trou 5.0 ouvert, 2.6 de matière autour, trait mini 2.15, solide fermé d'un seul tenant : oui, environ 6,35 g
 
-Les grammes viennent d'une découpe d'essai avec PrusaSlicer (4 parois, 40 %, densité 1,27), sans tour ni purge.
-Le poids, la durée et la purge réels se lisent dans Bambu Studio : NON RELEVÉS ICI.
+Grammes : pièce seule, découpe PrusaSlicer. Poids, durée et purge dans Bambu Studio : voir POIDS-DUREE-PURGE.txt.
 
 OUTIL AUTOMATIQUE : ESSAIS (modèle, prénom, longueur x hauteur, trait mini)
 Bulle    MIA         59.4 x 30.7  trait 5.69  OK
@@ -65,3 +64,7 @@ Vintage ALEXANDRE : deux lettres larges à moins de 0,25 mm, utiliser l'outil au
 Vintage GUILLAUME : deux lettres larges à moins de 0,25 mm, utiliser l'outil automatique
 
 Longueur sous 60 mm : 22 prénoms courts (minimum 51.1 mm). L'outil automatique peut les agrandir.
+
+PRÉNOM CHANGÉ À LA MAIN DANS BAMBU STUDIO 2.9.2.65, PUIS ENREGISTRÉ ET DÉCOUPÉ
+Bulle LÉNA 66,4 x 29,1 - Éclair CHLOÉ 66,3 x 22,9 - Coeur CHLOÉ 82,9 x 27,5 - Gaming CHLOÉ 77,7 x 31,7 - Vintage CHLOÉ 88,8 x 42,2 - Vague CHLOÉ 89,5 x 39,6
+Les 6 : une seule pièce, trou de 5 mm ouvert, découpe sans erreur.
